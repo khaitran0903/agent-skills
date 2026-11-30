@@ -3,7 +3,9 @@
 ## Nên làm sớm
 
 - Hoàn thành pilot tiếp nhận [evidence contract/helper QA/QC](evidence-pilot.md) tại task có scope: bản `0.4.0` đã có helper và ca kiểm lỗi trong repo, chưa chứng minh hiệu quả tại ITS/PBC/UND. Lấy acceptance/context/observation từ nguồn được dự án quản lý; đo báo Passed thiếu căn cứ, công sức review/làm lại và xung đột tùy chỉnh trước mở rộng.
-- Pilot tại một task ITS và một task PBC: chọn planning/UI/QA, so thời gian nhận nâng cấp và số lỗi do tùy chỉnh. Chỉ mở rộng khi có bằng chứng dùng tốt.
+- ~~Pilot tại một task PBC: chọn planning~~ ✅ **Hoàn thành 28/11/2026** — `delivery-planning` PASSED trên RBAC UI12 (29 REQ → 9 WP, finding JWT invalidation gap, 4 blocking questions). Xem `docs/pilot-pbc-delivery-planning-result.md`.
+- Pilot `delivery-planning` tại một task ITS: so thời gian nhận nâng cấp và số lỗi do tùy chỉnh. Tiếp theo: `qa-test-design` trên WP-01 RBAC (đã có code committed).
+- Chỉ mở rộng sang `qc-independent-verification` khi `PBC_POSTGRES_ADMIN_CONNECTION` có sẵn từ DevOps.
 - Chốt license phần tự viết và quyền phân phối tài liệu gốc. Giữ attribution riêng cho nguồn bên thứ ba; không gán một license tùy ý cho toàn bộ snapshot.
 - Phát hành tag và release note sau review; dự án pin commit/tag. Có thể dùng PR nhắc cập nhật, để dự án kiểm và tiếp nhận.
 - Profile thứ ba [UND](../profiles/und.md) đã có từ `0.2.0`, cùng 5 phần đóng góp và fixture hư cấu. Tiếp theo pilot một task có scope tại UND để kiểm cách giữ component/contract riêng và xử lý tên skill trùng; chưa ghi nhận pilot ứng dụng.

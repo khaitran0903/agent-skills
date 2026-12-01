@@ -1,0 +1,259 @@
+{
+  "schema_version": 1,
+  "completed_date": "2026-12-01",
+  "timezone": "Asia/Bangkok",
+  "candidate_manifest": "reports/2026-12-01-remediation-candidate-final.json",
+  "source_files_unchanged_after_review": 25,
+  "repository_verdict": "Accepted by PM Codex CLI for supplied snapshot and reviewed delta",
+  "runtime_rollout": "Project validation pending",
+  "checks": [
+    {
+      "check": "repository validator",
+      "exit_code": 0,
+      "packages": 15,
+      "source_files": 60
+    },
+    {
+      "check": "unittest suite before PM corrections",
+      "exit_code": 0,
+      "tests": 47,
+      "seconds": 41.846
+    },
+    {
+      "check": "unittest suite after PM corrections",
+      "exit_code": 0,
+      "tests": 47,
+      "seconds": 34.037
+    },
+    {
+      "check": "isolated package install and local references",
+      "packages": 15,
+      "status": "Passed",
+      "test": "test_each_package_installs_without_siblings_and_keeps_references_portable"
+    },
+    {
+      "check": "skill-creator quick_validate",
+      "status": "Passed",
+      "skills": 7,
+      "post_review_recheck": "requirements-analysis Passed"
+    },
+    {
+      "check": "release metadata",
+      "status": "Passed",
+      "release": "0.6.0",
+      "skills": 15
+    },
+    {
+      "check": "git diff --check",
+      "status": "Passed"
+    },
+    {
+      "check": "PM behavioral interpretation",
+      "cases": 16,
+      "status": "Decisions recorded; fixtures not executed"
+    },
+    {
+      "check": "project runtime and remote GitHub CI",
+      "status": "Not Run"
+    }
+  ],
+  "original_findings": [
+    {
+      "id": "A01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "A02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "G01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "G02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "G03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "G04",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "Q01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "Q02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "Q03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "Q04",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "Q05",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "L01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "L02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "L03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "I01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "I02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "I03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "I04",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "I05",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "S01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "S02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "S03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "V01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "V02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "V03",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "D01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    },
+    {
+      "id": "U01",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": true
+    },
+    {
+      "id": "U02",
+      "repository_status": "Addressed in repository; PM review and corrections recorded",
+      "additional_project_validation": false
+    }
+  ],
+  "pm_findings_round_1": {
+    "P2": 2,
+    "P3": 1,
+    "final_status": "All three closed in PM recheck"
+  },
+  "cli_runs": [
+    {
+      "exit_code": 0,
+      "cli": "codex-cli 0.171.0-alpha.13.2",
+      "mode": "read-only ephemeral; default configured model",
+      "output": "reports/2026-11-30-pm-codex-review.md",
+      "executable_sha256": "2a1ec3f1dd463fd30224be4c0c67d3fe83d3d863a3d7539ccad366952436d2aa",
+      "attempt": "pm-review"
+    },
+    {
+      "exit_code": 0,
+      "cli": "codex-cli 0.171.0-alpha.13.2",
+      "review_method": "source snapshot supplied on stdin; no source tools",
+      "payload_sha256": "e87e87b7d48fc2cffb08e18e7fb1e11e1f57e3b57a11dc84de6ef6c4a1d6150b",
+      "payload_bytes": 232038,
+      "report": "reports/2026-11-30-pm-codex-review.md",
+      "attempt": "pm-snapshot-review"
+    },
+    {
+      "exit_code": 0,
+      "cli": "codex-cli 0.171.0-alpha.13.2",
+      "method": "snapshot review via stdin; read-only ephemeral, default configured model",
+      "payload_sha256": "298d70f4da92d95d60a7791e0da6cb32ca232923be6f0f506df49d009d147e2b",
+      "report": "reports/2026-12-01-pm-codex-recheck.md",
+      "attempt": "pm-recheck"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "reports/2026-12-01-remediation-candidate-final.json",
+      "sha256": "14d3e09bab9f8fc0c71b7cdf11ff18b22e9b5a423264997bca1b70e200dccaaa"
+    },
+    {
+      "path": "reports/2026-11-30-pm-codex-review.md",
+      "sha256": "2a96767ce058a4add11299760b373c114b074d32a24a223c8c5a0b499a41247a"
+    },
+    {
+      "path": "reports/2026-12-01-pm-codex-recheck.md",
+      "sha256": "e835992fd4e2bb71a578ad31c12781ec70651845e11f4c42b85b1799df885a9a"
+    },
+    {
+      "path": "reports/2026-12-01-remediation-result.md",
+      "sha256": "f499076fc0a94bab3a915c70b5f81ec89bd0c0f05c34e3b198c683db973d9df8"
+    }
+  ],
+  "limits": [
+    "PM source snapshot supplied via stdin, not a direct filesystem rehash by reviewer",
+    "Caller verified hashes before and after review",
+    "Default configured model; no model override",
+    "Read-only ephemeral Codex CLI; no human approval implied",
+    "No project adapter installation, deployment or production tests"
+  ]
+}

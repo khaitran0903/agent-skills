@@ -1,17 +1,29 @@
 # Profile dự án sử dụng skill
 
-Giữ tài liệu này trong dự án sử dụng và dẫn chiếu từ AGENTS/adapter, không sửa bản dùng chung chỉ để gắn đường dẫn dự án.
+Giữ profile tại dự án sử dụng và dẫn chiếu từ AGENTS/adapter. Mẫu này không tự cấp quyền hoặc thay chỉ dẫn hiện hành; phần chưa chốt chỉ chặn hành động phụ thuộc. Có thể bootstrap/phân tích trong scope được giao trước khi runtime sẵn sàng.
 
-| Nội dung cần chốt | Nguồn tại dự án |
+| Mục | Nguồn/giá trị tại dự án |
 | --- | --- |
-| Mục tiêu, nghiệp vụ và thuật ngữ | Requirement/contract đã duyệt |
-| Kiến trúc, ownership và dependency | ADR/kiến trúc hiện hành |
-| SDK, DB, package, lệnh kiểm chứng | Cấu hình thực tế, lockfile và CI |
-| UI, thương hiệu, component và nội dung | Design system/theme/component thực tế |
-| Phân vai, CLI/model/effort và launcher | Registry/task hiện hành nếu có |
-| Quyền thực thi, môi trường, giới hạn | Chỉ định trong phiên/task và cấu hình môi trường |
-| Evidence và quy trình bàn giao | Mẫu task, finding, QC của dự án |
-| Skill chung đã nhận | `.agents/agent-skills.lock.json` |
-| Chỉnh sửa riêng | File/đoạn điều chỉnh, lý do, owner, ngày và commit nguồn |
+| Policy áp dụng | Loại công việc, revision, người/quyết định tiếp nhận; task đang chạy |
+| Nghiệp vụ/thuật ngữ | Spec/contract/quyết định có thẩm quyền |
+| Kiến trúc/stack/UI | ADR, lockfile, component/token version, render/build mockup khi cần |
+| Vai trò chuẩn/alias | Host/Lead tổng, Lead kỹ thuật, PM/Owner/BA nếu có; người và worker phân biệt |
+| Approval trước side effect | Loại thay đổi → người duyệt bắt buộc → scope/môi trường → decision reference |
+| Review/acceptance | Reviewer/QC độc lập khi cần; người nhận bàn giao; gate release riêng |
+| Ready | Ready for estimation và Ready for implementation; người duyệt spec/mockup riêng |
+| Expected | Baseline/target theo candidate; resolver khi spec/contract/mockup mâu thuẫn |
+| CR | Phạm vi policy mọi thay đổi baseline nếu đã chọn; draft/chuẩn bị; revision/approval |
+| Waiver | Người nhận rủi ro, gate không được miễn, owner/hạn xem lại; giữ Failed |
+| Điều phối/CLI | Registry/adapter/capability thực, CLI/model/effort theo role và task |
+| Quyền | Tools/môi trường được giao, giới hạn side effect, secret references |
+| Document/report root | Spec/mockup/CR/decision/evidence; kiểm đích thực và quyền truy cập |
+| Ledger | Bền vững, ID/namespace, root issue/attempt, single writer/lock hoặc transaction |
+| Vòng sửa/họp | Ngưỡng, cách đếm, trigger/quorum, hình thức biên bản, deadline/escalation |
+| Dự phòng | Coordinator/approver chính và thay, người kích hoạt/thời hạn quyền, một chủ dispatch |
+| Tiếp nhận package | Version/commit/hash trong lock, compatibility/rollback, adapter riêng |
+| Pilot | Skill version/hash, task/candidate/runtime, expected/actual/evidence/giới hạn |
+| Tùy chỉnh | Vị trí, lý do, owner, ngày, commit nguồn; không giả hash lock |
 
-Profile không tự cấp quyền cho agent hay thay ưu tiên chỉ dẫn của người dùng. Nếu chưa có chính sách ở dự án, làm trong phạm vi yêu cầu hiện hành và ghi quyết định còn thiếu, không dựng một quy trình toàn đội từ mẫu này.
+Ma trận quyền cần tách người chuẩn bị, người duyệt trước, reviewer, người accept và quyền release. Nhãn role CLI không thay chữ ký con người. Người đề xuất không tự duyệt; tự kiểm không thành QC độc lập.
+
+Đọc [tiếp nhận governance](../docs/governance-adoption.md) để review thay đổi ở kho trước khi chốt policy tại dự án. Tài liệu kho không phải dependency của package khi đã cài riêng.

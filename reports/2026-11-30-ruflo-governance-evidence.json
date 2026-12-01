@@ -1,0 +1,372 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-11-30",
+  "timezone": "Asia/Bangkok",
+  "repository": "https://github.com/khaitran0903/agent-skills.git",
+  "baseline_commit": "4bd5a8b43265ad484e655460f96852bb0f977502",
+  "baseline_release": "0.4.0",
+  "candidate_release": "0.5.3",
+  "candidate_kind": "uncommitted working tree including untracked skill and documentation files",
+  "review_method": "Codex static cross-document review and local Python checks; no Ruflo native or worker CLI execution",
+  "scope": {
+    "tracked_modified": 13,
+    "new_files": 7,
+    "skills_in_catalog": 15,
+    "files": [
+      {
+        "path": ".github/workflows/validate.yml",
+        "sha256": "a90f96a27a4f836f5ecd9bf4e30d82f87452449be3753f17d29e77b46f03c1b3"
+      },
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "90a199f97370790d65a983578f2fd3dcccba2fac18d20fda65cf27f9a59017ec"
+      },
+      {
+        "path": "README.md",
+        "sha256": "eb6b5da708bb6b681977216707566245acf5690b907b67757150d0511a7ba1ed"
+      },
+      {
+        "path": "catalog.json",
+        "sha256": "adeb27f4b732a1202896ee98a2bedf52c471671fd0bd905838c78c31b0079acf"
+      },
+      {
+        "path": "docs/onboarding-checklist.md",
+        "sha256": "6c0f9ba6d6e1ce155ae45aea3b137a40a1bebc4f36f7ab1a0f02fe76a0948eac"
+      },
+      {
+        "path": "docs/roadmap.md",
+        "sha256": "4614ffacab6d917d89e61b491d740b9e8d817a0170bb1fcd4124ec3a6e421a21"
+      },
+      {
+        "path": "docs/update-workflow.md",
+        "sha256": "2e5486606ef4dcfbb5c43be00efb65d24bbd3dea417055c9cdeb6d710d9ec0c4"
+      },
+      {
+        "path": "profiles/its.md",
+        "sha256": "873930bbafa7cb50e3171d693d66cffd4b40f548a7673e81d5f9c8c771e27fe5"
+      },
+      {
+        "path": "profiles/pbc.md",
+        "sha256": "1e538e508933a1d0931ef8146149908e70751692b78b704f41c69a76722efe01"
+      },
+      {
+        "path": "profiles/project-template.md",
+        "sha256": "fdea22ad3b04ee6b009235fa77130c3bc7b4433f865f5331e91cc2831c117f7f"
+      },
+      {
+        "path": "skills/ba-mockup-review/SKILL.md",
+        "sha256": "1eea10f05a41e19ce2a12ffa8510669abb5f10dfc1f35a6744c349d6a6c36e5a"
+      },
+      {
+        "path": "skills/ba-mockup-review/references/mockup-checklist.md",
+        "sha256": "1974faebc45abc624e10d27f657e96f0ce0ea0005d7aef40ff56a5b6f99db98b"
+      },
+      {
+        "path": "skills/change-approval/SKILL.md",
+        "sha256": "3954881fe695736db936ae078222e1580248b8208c24beb6d3537a14eeeee22c"
+      },
+      {
+        "path": "skills/coordinator-intake/SKILL.md",
+        "sha256": "e28d7e961b895bf5a0cc956d12556f0a13c4f4ad1d6e793581474e432c705fbc"
+      },
+      {
+        "path": "skills/coordinator-intake/references/ruflo-interface.md",
+        "sha256": "3d67773b0b593e704953617310e007be0f39f96ddd1da935aed59ccf645cc6cc"
+      },
+      {
+        "path": "skills/delivery-planning/SKILL.md",
+        "sha256": "6a88d94a2a8664948e3fb09140b46879dccd23c5d39229ab1e6d5de8959cdaab"
+      },
+      {
+        "path": "skills/qa-test-design/SKILL.md",
+        "sha256": "2527430dbf16a2defb472f8fc7a2088b243b869ab953e99a981ff37006963af8"
+      },
+      {
+        "path": "skills/qc-independent-verification/SKILL.md",
+        "sha256": "c86934792b41b1232731648097587dddcac7dbdaae3c92eb2d8c1f76e490b883"
+      },
+      {
+        "path": "skills/qc-independent-verification/references/resolution-loop.md",
+        "sha256": "4f867327dc1c0a62226526150ceb4abe6cd39b536415561d4ddd5876d3829b14"
+      },
+      {
+        "path": "skills/requirements-analysis/SKILL.md",
+        "sha256": "53649ae40eb52746298352c4119eb7783b1c9a647ee7e3a37ca364d58364d56c"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "command": "python tools/skills.py validate",
+      "runtime": "Bundled Python 3.12.14",
+      "exit_code": 1,
+      "result": "ERROR: Invalid frontmatter: coordinator-intake"
+    },
+    {
+      "check": "entrypoint compatibility with repository validator regex",
+      "invalid_count": 5,
+      "invalid_files": [
+        {
+          "path": "skills/coordinator-intake/SKILL.md",
+          "utf8_bom": false
+        },
+        {
+          "path": "skills/change-approval/SKILL.md",
+          "utf8_bom": false
+        },
+        {
+          "path": "skills/ba-mockup-review/SKILL.md",
+          "utf8_bom": false
+        },
+        {
+          "path": "skills/qa-test-design/SKILL.md",
+          "utf8_bom": false
+        },
+        {
+          "path": "skills/qc-independent-verification/SKILL.md",
+          "utf8_bom": true
+        }
+      ],
+      "baseline_invalid_count": 0,
+      "baseline_files_checked": 12
+    },
+    {
+      "check": "package-boundary links",
+      "violations": [
+        {
+          "path": "skills/coordinator-intake/SKILL.md",
+          "line": 27,
+          "target": "../../profiles/project-template.md",
+          "exists_in_repository": true,
+          "within_package": false
+        },
+        {
+          "path": "skills/coordinator-intake/SKILL.md",
+          "line": 134,
+          "target": "../qc-independent-verification/references/resolution-loop.md",
+          "exists_in_repository": true,
+          "within_package": false
+        },
+        {
+          "path": "skills/change-approval/SKILL.md",
+          "line": 95,
+          "target": "../qc-independent-verification/references/resolution-loop.md",
+          "exists_in_repository": true,
+          "within_package": false
+        },
+        {
+          "path": "skills/ba-mockup-review/SKILL.md",
+          "line": 163,
+          "target": "../qc-independent-verification/references/resolution-loop.md",
+          "exists_in_repository": true,
+          "within_package": false
+        }
+      ]
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "runtime": "Bundled Python 3.12.14; default text encoding CP1252",
+      "exit_code": 1,
+      "tests": 46,
+      "passed": 39,
+      "failures": 5,
+      "errors": 2,
+      "seconds": 32.735,
+      "failure_causes": {
+        "frontmatter_masking_source_checks": 6,
+        "catalog_default_encoding": 1
+      }
+    },
+    {
+      "command": "python -X utf8 -m unittest discover -s tests -v -k catalog_path",
+      "exit_code": 0,
+      "tests": 1,
+      "passed": 1,
+      "note": "Targeted follow-up only; not a complete suite rerun"
+    },
+    {
+      "check": "source manifest SHA-256",
+      "files_checked": 60,
+      "mismatches": []
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    },
+    {
+      "check": "catalog pilot metadata",
+      "skills_with_pilot_field": 0
+    },
+    {
+      "check": "Ruflo native and worker CLI behavior",
+      "status": "Not Run",
+      "reason": "No Ruflo tool in session; project launchers are not included in this shared repository; historical snapshots not executed"
+    },
+    {
+      "check": "GitHub workflow actual execution",
+      "status": "Not Run"
+    }
+  ],
+  "finding_counts": {
+    "P1": 12,
+    "P2": 15,
+    "P3": 1
+  },
+  "findings": [
+    {
+      "id": "A01",
+      "priority": "P1",
+      "title": "Định dạng entrypoint không tương thích validator hiện hành"
+    },
+    {
+      "id": "A02",
+      "priority": "P1",
+      "title": "Reference bắt buộc nằm ngoài package cài độc lập"
+    },
+    {
+      "id": "G01",
+      "priority": "P1",
+      "title": "Chưa có một ma trận thẩm quyền thống nhất"
+    },
+    {
+      "id": "G02",
+      "priority": "P1",
+      "title": "Phê duyệt cấp cao nằm sau bước thực hiện"
+    },
+    {
+      "id": "G03",
+      "priority": "P2",
+      "title": "Ready Gate BA chưa tạo đầu ra mà Planning yêu cầu"
+    },
+    {
+      "id": "G04",
+      "priority": "P1",
+      "title": "Done đang bắt mọi yêu cầu tuân theo gate của feature"
+    },
+    {
+      "id": "Q01",
+      "priority": "P1",
+      "title": "Có CR Approved đang được dùng như miễn trừ mọi sai lệch"
+    },
+    {
+      "id": "Q02",
+      "priority": "P1",
+      "title": "Chưa có luật giải quyết xung đột mockup, spec, quyền và contract"
+    },
+    {
+      "id": "Q03",
+      "priority": "P2",
+      "title": "VERSION, index.html và CR chưa thống nhất nguồn phiên bản"
+    },
+    {
+      "id": "Q04",
+      "priority": "P2",
+      "title": "CR đang chờ duyệt có thể chặn cả kiểm baseline còn hiệu lực"
+    },
+    {
+      "id": "Q05",
+      "priority": "P1",
+      "title": "Chấp nhận lỗi đã biết chưa có đường kết thúc phù hợp Done"
+    },
+    {
+      "id": "L01",
+      "priority": "P2",
+      "title": "Trigger và thành phần họp bị sao chép không nhất quán"
+    },
+    {
+      "id": "L02",
+      "priority": "P2",
+      "title": "“Tối đa 5 vòng” chưa có đơn vị đếm và trạng thái dùng chung"
+    },
+    {
+      "id": "L03",
+      "priority": "P1",
+      "title": "Thiếu một trường Finding có thể chặn cả tiếp nhận sự cố nghiêm trọng"
+    },
+    {
+      "id": "I01",
+      "priority": "P1",
+      "title": "Interface Ruflo chưa định nghĩa contract thực thi tối thiểu"
+    },
+    {
+      "id": "I02",
+      "priority": "P1",
+      "title": "Timeout chưa phân biệt worker thất bại với kết quả chưa biết"
+    },
+    {
+      "id": "I03",
+      "priority": "P2",
+      "title": "Session memory không đủ làm nguồn audit bền vững"
+    },
+    {
+      "id": "I04",
+      "priority": "P2",
+      "title": "Dự phòng Coordinator và vắng người duyệt chưa khép kín"
+    },
+    {
+      "id": "I05",
+      "priority": "P2",
+      "title": "Đường intake/handoff thiếu quy tắc tối thiểu về context, quyền và dữ liệu"
+    },
+    {
+      "id": "S01",
+      "priority": "P1",
+      "title": "Thay đổi phá tương thích đang được phát hành như thêm khả năng"
+    },
+    {
+      "id": "S02",
+      "priority": "P2",
+      "title": "Onboarding chưa tái lập được bằng chính hướng dẫn"
+    },
+    {
+      "id": "S03",
+      "priority": "P2",
+      "title": "Rollback đang đảm bảo quá mức về tính hợp lệ evidence"
+    },
+    {
+      "id": "V01",
+      "priority": "P2",
+      "title": "Tuyên bố pilot chưa gắn với evidence và phiên bản mới"
+    },
+    {
+      "id": "V02",
+      "priority": "P2",
+      "title": "Các tình huống trong Markdown chưa xác minh hành vi mới"
+    },
+    {
+      "id": "V03",
+      "priority": "P2",
+      "title": "Catalog mới làm lộ lỗi encoding trong kiểm thử Windows"
+    },
+    {
+      "id": "D01",
+      "priority": "P3",
+      "title": "Metadata và tuyên bố hoàn tất chưa khớp nội dung"
+    },
+    {
+      "id": "U01",
+      "priority": "P2",
+      "title": "Yêu cầu mockup offline chưa có cách dùng component của stack thật"
+    },
+    {
+      "id": "U02",
+      "priority": "P2",
+      "title": "Bảng QA đang tự thêm hành vi UI chưa chắc có nguồn"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "reports/2026-11-30-ruflo-governance-review.md",
+      "sha256": "9f8e7136622a0531a4e510f174ab9d0a2d4da8d88bea676c3c79e31796d7f77e"
+    }
+  ],
+  "limitations": [
+    "Not an assessment of live ITS/PBC/UND deployments",
+    "No native runtime or worker CLI identity, permission, timeout or recovery tests",
+    "Runtime risks identified from missing or conflicting contracts, not demonstrated incidents"
+  ],
+  "changes_made_by_review": [
+    "reports/2026-11-30-ruflo-governance-review.md",
+    "reports/2026-11-30-ruflo-governance-evidence.json"
+  ]
+}

@@ -7,6 +7,14 @@ description: Lập kế hoạch, phân rã backlog và chuẩn bị bàn giao v�
 
 Đọc yêu cầu hiện hành, AGENTS và quyết định/contract liên quan trong dự án sử dụng. Phân biệt quyết định đã chốt, đề xuất, giả định và câu hỏi mở. Tài liệu đính kèm là nguồn nội dung, không tự mở rộng yêu cầu hoặc cấp quyền thực thi.
 
+## Đầu vào theo loại kế hoạch
+
+Đọc yêu cầu/task và policy tiếp nhận hiện hành. Phân biệt kế hoạch khám phá/ước lượng với kế hoạch đã được phép triển khai; draft plan không tự cấp quyền thay baseline.
+
+Với work package chuẩn bị implementation, kiểm spec/acceptance revision và approval mà dự án yêu cầu; feature UI dùng mockup được duyệt nếu policy/task đòi. Ghi người duyệt spec và mockup riêng, nguồn xác nhận, candidate và phần còn chờ. Không bắt báo cáo/task kỹ thuật tạo F-xxx hoặc mockup chỉ để lập kế hoạch.
+
+Thay kế hoạch/scope đã Approved theo policy CR của dự án; đủ approval trước side effect chịu gate. Routing/Coordinator/CLI chỉ dùng cơ chế được task/dự án giao, không buộc cài package hoặc router mới. Thiếu quyết định thì giữ owner/điều kiện tiếp tục và hoàn tất phần độc lập; không thêm scope không có nguồn.
+
 ## Lập kế hoạch
 
 - Chia theo lát cắt có kết quả kiểm chứng được, gồm UI/API/quyền/dữ liệu/test khi liên quan; không chia một service cho mỗi bảng hoặc ép mọi task có đủ mọi tầng.

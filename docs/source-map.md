@@ -78,3 +78,12 @@ AI Engineer công bố](https://www.ai.engineer/code/2026/talks/lauren-tan).
 Không nhập slide/transcript hoặc coi số PR/revert được báo cáo là kết quả của kho.
 Giữ nguyên snapshot và attribution trước đó. [Pilot](evidence-pilot.md) phân biệt
 kiểm helper với kết quả sử dụng thực tế tại dự án.
+
+
+## Governance remediation — 0.6.0
+
+Biên tập theo yêu cầu trực tiếp của chủ dự án ngày 30/11/2026 và báo cáo/remediation guide tại reports của kho; nội dung contract mới được viết cho kho chung, không chép launcher/registry/code nghiệp vụ từ snapshot.
+
+Bảy package workflow/governance lên 2.0.0: phân quyền theo policy, approval trước side effect, nguồn revision theo candidate, triage/root issue và tách verdict/acceptance. Coordinator sở hữu reference policy/interface; mockup sở hữu manifest/checklist; QC sở hữu reference retest. Không có reference bắt buộc vượt package.
+
+Các lệnh/role/model, named approvers, ledger implementation và runtime capability do dự án sở hữu. Migration/compatibility ghi tại [governance adoption](governance-adoption.md). Pilot lịch sử không tự chứng minh version mới; snapshot/manifest và attribution giữ nguyên.

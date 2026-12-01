@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "baseline_commit": "4bd5a8b43265ad484e655460f96852bb0f977502",
+  "release": "0.6.0",
+  "candidate": "working tree including untracked packages",
+  "files": [
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "21b1e944c2d3685fb30fe9b6a5c16af537c7c3436db4e405bdac21b37b9cd868"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "ae21ff030f0b4746c220725ce70f941ae93d3876619a27df58aa8198cc89bd3e"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1a966ff9c12f7a04fe25595825667e33f84f1b25777b3c11730a3b7cfee55c1d"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "8df372de61037d620805934ca9c7b8b89a64825bb10612a8661f89c362907100"
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "sha256": "14b5c6482029ab51e77103775990d1dcd83752f54fa55db021366bc5a46a2ba1"
+    },
+    {
+      "path": "docs/onboarding-checklist.md",
+      "sha256": "85c9327bae3dc0f198f81baa33984ddc6e1f901ece670bf2631969f1e3e6efd7"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "471fc34678fe2489567e4c96ecebe28eb862fa7e7fc79809c3d4dcc2f0294c87"
+    },
+    {
+      "path": "docs/source-map.md",
+      "sha256": "b956f5f5b0bc497b9ff5ebd2baec77282c2f1f7eabf749252922f7d0d8a2463c"
+    },
+    {
+      "path": "docs/update-workflow.md",
+      "sha256": "9d568ee01b6f0694d88f3e6623684e21adca6e6c39547c3371bbca1398c68ccf"
+    },
+    {
+      "path": "profiles/its.md",
+      "sha256": "515e80cde1619768cde7d66b275dd83209c97cc97a15bd502e1261d30fe8412f"
+    },
+    {
+      "path": "profiles/pbc.md",
+      "sha256": "80cd71f7fe5663299de4dfcab8406c64666bd0a224be10f35445b6db48cb6d22"
+    },
+    {
+      "path": "profiles/project-template.md",
+      "sha256": "935fddf4a8fad10e273719fcd0579920d1b9d6827ca4b6f9735983b5127327a0"
+    },
+    {
+      "path": "skills/ba-mockup-review/SKILL.md",
+      "sha256": "c8267890a3684a1a6855e8e9b7384fd09af6420d753d713c9f1e8f1e243d3f05"
+    },
+    {
+      "path": "skills/ba-mockup-review/references/mockup-checklist.md",
+      "sha256": "eebf17b680845290d65c75be8d50a2d5276020e40756a07565a7c5d16abc4a2c"
+    },
+    {
+      "path": "skills/ba-mockup-review/references/mockup-manifest.md",
+      "sha256": "cefcd23cc9ed0143c63b242a86043832815d93845fa10bc682c2ed98f683385a"
+    },
+    {
+      "path": "skills/change-approval/SKILL.md",
+      "sha256": "f3f87ea2d7d8bdf40834236f96684ab4cba0f09a15edf141fa7739ae55e808f5"
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "2b7f03d0c806c8442b9939f831829e618d6a1882da39c3156d32202ca582e627"
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "4a2be4efc52ff2581df7c34d41ad8481ca9efa936126b77635dba4d16683e418"
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "caf85fa7e7ef13271964735bdf68b5b8d59829a4ab3511d74383ebd6feeffa4f"
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "d5c0b05676a11881512f56fdd75af2c62a3aa97ab2d414ed783bb83282ce84c4"
+    },
+    {
+      "path": "skills/qa-test-design/SKILL.md",
+      "sha256": "1c38bb8c2a23f19446e6892023a2b900c52e05193cb190dfd88b23e9ebb93e02"
+    },
+    {
+      "path": "skills/qc-independent-verification/SKILL.md",
+      "sha256": "c89aa37ccc95f50a2c0632ceda34a990d820a197a4ef8ea9233749ba3da42bc6"
+    },
+    {
+      "path": "skills/qc-independent-verification/references/resolution-loop.md",
+      "sha256": "c16bc0c880c9f5279f52127c54109d7bf202a67afc3e7dcf7fb727331e6d06a2"
+    },
+    {
+      "path": "skills/requirements-analysis/SKILL.md",
+      "sha256": "49bac58a628daae877dfbfc02d6c7a8351bc3bf5054006fd7bdf930bf7a492ab"
+    },
+    {
+      "path": "tests/test_sync.py",
+      "sha256": "b35071c6d2f3f33a6dc1871bd8275f5f6863f5e5714495f143efb66b629b40bc"
+    }
+  ],
+  "checks": {
+    "validate": "Passed: 15 packages, 60 source files",
+    "unittest": "Passed: 47 tests, 41.846 seconds",
+    "isolated_install": "Passed: all 15 packages",
+    "metadata": "Passed",
+    "git_diff_check": "Passed"
+  },
+  "runtime_project_pilot": "Not Run; project adapters and named approvers belong to consuming projects"
+}

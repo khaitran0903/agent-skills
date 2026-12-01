@@ -19,6 +19,20 @@ Xác định mục tiêu, actor, đầu vào/đầu ra, điều kiện, hành đ
 
 Quy tắc nghiệp vụ lấy từ nguồn và quyết định của dự án. Với phần chưa rõ, ghi câu hỏi, tác động, người có thể xác nhận nếu biết và phần việc phụ thuộc. Có thể nêu phương án dưới nhãn đề xuất; tiếp tục phần độc lập và không trình bày giả định là quyết định đã duyệt.
 
+## Hồ sơ và quyết định theo policy dự án
+
+Dùng ID/revision ổn định khi cần quản lý feature; định dạng F-xxx nếu dự án đã chọn. Ghi mục tiêu/actor/luồng/ngoại lệ, nguồn, acceptance, trạng thái và phần chưa xác nhận. Quyết định/thay đổi có actor, thời điểm, scope/revision trước–sau, lý do và decision reference. Không suy quyền duyệt từ tên vai trò hoặc mẫu tài liệu.
+
+Thay nội dung đã Approved phải theo quy trình thay đổi của dự án, thu đủ approval trước phần triển khai chịu gate. Phân tích/ước lượng/bản nháp là công việc chuẩn bị trong scope được giao, không tự tạo một vòng duyệt mới cho mọi task.
+
+## Điều kiện bàn giao BA
+
+Phân biệt Ready for estimation với Ready for implementation. Có thể ước lượng phần chưa chốt kèm giả định/rủi ro; chỉ đưa phần đủ quyết định vào triển khai.
+
+Khi policy yêu cầu spec Approved, bàn giao spec ID/revision, acceptance có thể kiểm, người duyệt và nguồn xác nhận có thẩm quyền. Chỉ áp gate mockup khi task/policy yêu cầu; có UI không tự tạo gate mới. Khi mockup được dùng làm nguồn expected, định danh revision, scope và approval tương ứng; không coi duyệt hình thức là duyệt nghiệp vụ/quyền/API. Không UI thì không cần mockup. Chức danh, tool HTML, style và gate bắt buộc lấy từ dự án, không phải dependency skill khác.
+
+Nguồn về nghiệp vụ/quyền, contract kỹ thuật và mockup có thẩm quyền theo từng nội dung. Mâu thuẫn ghi conflict, owner và phần bị chặn; không tự chọn nguồn mới nhất hoặc biến chú thích mockup thành quyết định nghiệp vụ. Bàn giao nguồn expected cho đúng baseline/target revision của candidate. Câu hỏi chưa rõ chỉ chặn phần phụ thuộc.
+
 ## Truy vết và bàn giao
 
 - Gắn ID ổn định khi cần quản lý nhiều yêu cầu. Mỗi yêu cầu có nguồn hoặc nhãn đề xuất, trạng thái xác nhận và tiêu chí nghiệm thu quan sát được tương ứng.

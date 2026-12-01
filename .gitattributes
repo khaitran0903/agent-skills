@@ -2,3 +2,5 @@
 sources/its/** -text -whitespace
 sources/pbc/** -text -whitespace
 sources/und/** -text -whitespace
+# Preserve hash-bound review output and evidence exactly as recorded.
+reports/** -text -whitespace

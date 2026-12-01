@@ -1,12 +1,12 @@
 # agent-skills
 
-[![release](https://img.shields.io/badge/release-0.4.0-blue)](CHANGELOG.md) [![skills](https://img.shields.io/badge/skills-12-green)](catalog.json) [![CI](https://github.com/khaitran0903/agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/khaitran0903/agent-skills/actions/workflows/validate.yml) [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](tools/skills.py)
+[![release](https://img.shields.io/badge/release-0.6.0-blue)](CHANGELOG.md) [![skills](https://img.shields.io/badge/skills-15-green)](catalog.json) [![CI](https://github.com/khaitran0903/agent-skills/actions/workflows/validate.yml/badge.svg)](https://github.com/khaitran0903/agent-skills/actions/workflows/validate.yml) [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](tools/skills.py)
 
-Kho quy trình, phương pháp kiểm chứng và quy định kỹ thuật dùng chung được tập hợp từ **ITS**, **PBC** và **UND**, để nâng cấp một nơi và tiếp nhận có kiểm soát ở nhiều dự án. Bản `0.4.0` ngày **21/11/2026** có **12 package**. Công thức, luồng duyệt và chính sách nghiệp vụ riêng giữ tại dự án sử dụng.
+Kho quy trình, phương pháp kiểm chứng và quy định kỹ thuật dùng chung được tập hợp từ **ITS**, **PBC** và **UND**, để nâng cấp một nơi và tiếp nhận có kiểm soát ở nhiều dự án. Bản `0.6.0` ngày **30/11/2026** có **15 package**. Công thức, luồng duyệt và chính sách nghiệp vụ riêng giữ tại dự án sử dụng.
 
 | Thành phần | Mục đích |
 | --- | --- |
-| [`skills/`](skills/) | 12 package có thể cài vào dự án, chia nhóm qua catalog |
+| [`skills/`](skills/) | 15 package có thể cài vào dự án, chia nhóm qua catalog |
 | [`catalog.json`](catalog.json) | Version, nhóm và nguồn của từng package |
 | [`profiles/`](profiles/) | Ranh giới tùy chỉnh riêng ITS/PBC/UND và mẫu cho dự án mới |
 | [`sources/`](sources/README.md) | Snapshot nguyên bản, commit hoặc capture workspace, hash và provenance |
@@ -17,7 +17,10 @@ Kho quy trình, phương pháp kiểm chứng và quy định kỹ thuật dùng
 
 ```
 agent-skills/
-├── skills/                          # 12 package cài được vào dự án
+├── skills/                          # 15 package cài được vào dự án
+│   ├── coordinator-intake/
+│   ├── change-approval/
+│   ├── ba-mockup-review/
 │   ├── requirements-analysis/       │   ├── SKILL.md
 │   ├── delivery-planning/           │   ├── agents/
 │   ├── qa-test-design/              │   └── references/
@@ -51,6 +54,9 @@ agent-skills/
 
 | Nhóm | Skill | Dùng khi |
 | --- | --- | --- |
+| **Governance** | [coordinator-intake](skills/coordinator-intake/SKILL.md) | Điều phối đầu vào từ Owner, định tuyến CLI, giám sát vòng lặp PDCA |
+| **Governance** | [change-approval](skills/change-approval/SKILL.md) | CR theo policy; đủ approval trước side effect, review và tiếp nhận riêng |
+| Quy trình | [ba-mockup-review](skills/ba-mockup-review/SKILL.md) | Mockup theo component/token và revision được duyệt; Ready theo policy |
 | Quy trình | [requirements-analysis](skills/requirements-analysis/SKILL.md) | Làm rõ nguồn, điểm mâu thuẫn, yêu cầu và acceptance |
 | Quy trình | [delivery-planning](skills/delivery-planning/SKILL.md) | Kế hoạch, backlog, finding và bàn giao |
 | Quy trình | [qa-test-design](skills/qa-test-design/SKILL.md) | Test plan, expected độc lập và đối soát kết quả theo contract |
@@ -70,26 +76,28 @@ Skill nghiệp vụ và router dự án được giữ trong snapshot lịch s�
 
 Từ `0.4.0`, package QC có [evidence contract và helper độc lập](skills/qc-independent-verification/references/evidence-contract.md) để đối chiếu acceptance, candidate/run và artifact với observation của runner. Kiểm tính nhất quán báo cáo không tự chứng minh claim đúng hoặc cho phép phát hành. Xem [pilot và cách tiếp nhận](docs/evidence-pilot.md).
 
+Bản 0.6.0 có thay đổi contract của 7 package lên 2.0.0; đọc [migration và compatibility](docs/governance-adoption.md) và [onboarding](docs/onboarding-checklist.md) trước tiếp nhận. Chưa xác nhận rollout hoặc pilot runtime của bộ mới tại ITS/PBC/UND.
+
 ## Dùng cho một dự án
 
 Yêu cầu Python 3.10+ và Git. Công cụ chỉ dùng thư viện chuẩn, không tải dependency hay chạy agent CLI.
 
 ```powershell
-git clone https://github.com/khaitran0903/agent-skills.git D:\PROJECT\agent-skills
-cd D:\PROJECT\agent-skills
+git clone https://github.com/khaitran0903/agent-skills.git agent-skills
+Set-Location agent-skills
 python tools/skills.py list
 python tools/skills.py validate
 
 # Xem trước, chưa ghi file
-python tools/skills.py sync --project D:\PROJECT\MyApp --skill delivery-planning --skill ui-design-system
+python tools/skills.py sync --project ../MyApp --skill delivery-planning --skill ui-design-system
 # Cài đúng những skill đã chọn
-python tools/skills.py sync --project D:\PROJECT\MyApp --skill delivery-planning --skill ui-design-system --apply
+python tools/skills.py sync --project ../MyApp --skill delivery-planning --skill ui-design-system --apply
 ```
 
 **Ví dụ output sync (xem trước — dry run):**
 
 ```text
-delivery-planning -> 1.0.0: +2 ~0 -0
+delivery-planning -> 2.0.0: +2 ~0 -0
   ADD SKILL.md
   ADD agents/openai.yaml
 ui-design-system -> 1.0.1: +3 ~0 -0

@@ -1,21 +1,28 @@
-# Ý tưởng hoàn thiện
+# Lộ trình và evidence pilot
 
-## Nên làm sớm
+Catalog sở hữu version/phân phối; hồ sơ pilot sở hữu kết quả theo version/hash, dự án, task/candidate, tool/runtime, expected/actual/evidence và giới hạn. Không dùng trường boolean pilot chưa có trong catalog để suy tất cả phiên bản đã được kiểm.
 
-- Hoàn thành pilot tiếp nhận [evidence contract/helper QA/QC](evidence-pilot.md) tại task có scope: bản `0.4.0` đã có helper và ca kiểm lỗi trong repo, chưa chứng minh hiệu quả tại ITS/PBC/UND. Lấy acceptance/context/observation từ nguồn được dự án quản lý; đo báo Passed thiếu căn cứ, công sức review/làm lại và xung đột tùy chỉnh trước mở rộng.
-- ~~Pilot tại một task PBC: chọn planning~~ ✅ **Hoàn thành 28/11/2026** — `delivery-planning` PASSED trên RBAC UI12 (29 REQ → 9 WP, finding JWT invalidation gap, 4 blocking questions). Xem `docs/pilot-pbc-delivery-planning-result.md`.
-- Pilot `delivery-planning` tại một task ITS: so thời gian nhận nâng cấp và số lỗi do tùy chỉnh. Tiếp theo: `qa-test-design` trên WP-01 RBAC (đã có code committed).
-- Chỉ mở rộng sang `qc-independent-verification` khi `PBC_POSTGRES_ADMIN_CONNECTION` có sẵn từ DevOps.
-- Chốt license phần tự viết và quyền phân phối tài liệu gốc. Giữ attribution riêng cho nguồn bên thứ ba; không gán một license tùy ý cho toàn bộ snapshot.
-- Phát hành tag và release note sau review; dự án pin commit/tag. Có thể dùng PR nhắc cập nhật, để dự án kiểm và tiếp nhận.
-- Profile thứ ba [UND](../profiles/und.md) đã có từ `0.2.0`, cùng 5 phần đóng góp và fixture hư cấu. Tiếp theo pilot một task có scope tại UND để kiểm cách giữ component/contract riêng và xử lý tên skill trùng; chưa ghi nhận pilot ứng dụng.
+## Trạng thái bộ governance 0.6.0
 
-## Sau khi có dữ liệu sử dụng
+Bảy package 2.0.0 đã được biên tập theo remediation guide. [Record triển khai và kiểm](../reports/2026-12-01-remediation-result.md) có candidate, actual và giới hạn; [PM CLI vòng 1](../reports/2026-11-30-pm-codex-review.md) ghi các sửa cần thiết và record kết quả theo dõi lượt thẩm định lại. Các kiểm này không chứng minh adapter/CLI hoặc luồng ứng dụng của ITS/PBC/UND đã chạy. Trước mở rộng policy/adapter mới phải pilot phần định dùng, theo [onboarding](onboarding-checklist.md).
 
-- Mở rộng tình huống đánh giá hành vi từ pilot QA/QC: chọn đúng skill, chỉ đọc reference cần thiết, giữ phạm vi, không tự chọn CLI hay làm sai oracle. Ghi candidate/model/công cụ và giới hạn; không chỉ chấm câu trả lời chứa từ khóa hoặc ép mỗi task chỉ dùng một skill.
-- Chỉ tách thêm skill khi có trigger/đầu ra chung độc lập và lợi ích so với bổ sung skill hiện có. Nghiệp vụ chuyên ngành tiếp tục ở dự án, không nằm trong lộ trình kho chung. `0.3.0` giữ phương pháp đối soát trong QA và bổ sung quy trình phân tích yêu cầu riêng.
-- Đóng gói điều phối nhiều CLI thành bộ riêng gồm schema/launcher/preflight đã kiểm chứng, không chỉ chép router `SKILL.md`.
-- Công cụ xem diff ba chiều và báo dự án nào đang dùng commit cũ. Mọi cập nhật vẫn qua review, giữ phần riêng và không gửi source lên dịch vụ ngoài mặc định.
-- Gắn owner, ngày review gần nhất và kết quả pilot cho từng skill; loại quy tắc trùng/lỗi thời thay vì chỉ cộng thêm checklist.
+| Package | Bằng chứng dự án hiện có và giới hạn |
+| --- | --- |
+| coordinator-intake 2.0.0 | Chưa có pilot runtime đúng version trong kho; cần dispatch/status/timeout/restart/backup |
+| change-approval 2.0.0 | Cần pilot đủ approval trước side effect, CR scope và waiver |
+| ba-mockup-review 2.0.0 | Cần pilot manifest/revision, render/build adapter và conflict nguồn |
+| requirements-analysis 2.0.0 | Profile PBC mô tả pilot 1.0.0; mẫu raw còn trống; không xác minh bản mới |
+| delivery-planning 2.0.0 | [Pilot PBC lịch sử](pilot-pbc-delivery-planning-result.md) ghi v1.x, thiếu exact hash; không bảo chứng 2.0.0 |
+| qa-test-design 2.0.0 | Cần task thật với baseline/target/CR và expected độc lập |
+| qc-independent-verification 2.0.0 | Helper có tests tại kho; policy/waiver/runtime cần pilot riêng |
 
-Ưu tiên hiện tại là một nguồn rõ ràng, provenance đủ dùng và quy trình tiếp nhận có thể kiểm lại. Chưa cần package registry, daemon hay đồng bộ nền cho mọi dự án.
+Không có evidence tại kho không có nghĩa là dự án khác chưa từng thử; cần bổ sung artifact đúng version trước khi nâng claim.
+
+## Tiếp theo
+
+- Pilot bằng fixture trung tính cho hành vi role, approval, oracle và phục hồi, giữ actual và Not Run.
+- Thu compatibility của nhận một phần QA/QC/BA/governance và rollback artifact.
+- Đo thời gian chờ duyệt, số lượt thiếu đầu vào, sai binding và chi phí làm lại theo cùng loại task.
+- Giữ scope riêng ITS/PBC/UND và xử lý xung đột tên theo profile; không tự cài/đổi registry ở dự án khác.
+- Chốt quyền phân phối/license phần nguồn; giữ attribution và snapshot nguyên byte.
+- Những package kỹ thuật không đổi version vẫn cần pilot theo scope nhận thực tế; không đánh dấu chưa pilot hay đã pilot toàn cục chỉ từ một bảng.

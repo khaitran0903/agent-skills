@@ -2,6 +2,7 @@
 import hashlib
 import json
 import os
+import runpy
 from pathlib import Path
 import shutil
 import subprocess
@@ -52,6 +53,21 @@ class SyncTests(unittest.TestCase):
     def snapshot(self):
         return {p.relative_to(self.project).as_posix(): p.read_bytes() for p in self.project.rglob('*') if p.is_file()}
 
+    def test_each_package_installs_without_siblings_and_keeps_references_portable(self):
+        check_links = runpy.run_path(str(self.source / 'tools/skills.py'))['check_links']
+        catalog = json.loads((self.source / 'catalog.json').read_text(encoding='utf-8'))
+        for item in catalog['skills']:
+            with self.subTest(skill=item['name']):
+                self.project = self.root / ('isolated-' + item['name'])
+                self.project.mkdir()
+                self.run_sync('--skill', item['name'], '--apply')
+                packages = self.project / '.agents/skills'
+                self.assertEqual([p.name for p in packages.iterdir()], [item['name']])
+                package = packages / item['name']
+                check_links(package, list(package.rglob('*.md')), package)
+                self.assertFalse((self.project / 'docs').exists())
+                self.assertFalse((self.project / 'profiles').exists())
+
     def test_preview_has_no_side_effect_and_first_install_requires_selection(self):
         self.run_sync(ok=False)
         self.run_sync('--skill', 'delivery-planning')
@@ -60,7 +76,7 @@ class SyncTests(unittest.TestCase):
 
     def test_install_records_exact_bytes_commit_and_is_repeatable(self):
         self.install()
-        lock = json.loads(self.lock.read_text())
+        lock = json.loads(self.lock.read_text(encoding='utf-8'))
         entry = lock['skills']['delivery-planning']
         self.assertEqual(entry['upstream_commit'], self.git('rev-parse', 'HEAD'))
         for relative, digest in entry['files'].items():
@@ -81,7 +97,7 @@ class SyncTests(unittest.TestCase):
         self.run_sync()
         self.assertEqual(self.snapshot(), before)
         self.run_sync('--apply')
-        self.assertEqual(json.loads(self.lock.read_text())['skills']['delivery-planning']['upstream_commit'], new_commit)
+        self.assertEqual(json.loads(self.lock.read_text(encoding='utf-8'))['skills']['delivery-planning']['upstream_commit'], new_commit)
         self.git('checkout', '--detach', old_commit)
         self.run_sync('--apply')
         self.assertEqual(self.snapshot(), before)
@@ -131,12 +147,12 @@ class SyncTests(unittest.TestCase):
 
     def test_partial_update_keeps_other_skill_provenance(self):
         self.install('delivery-planning', 'ui-design-system')
-        old_ui = json.loads(self.lock.read_text())['skills']['ui-design-system']
+        old_ui = json.loads(self.lock.read_text(encoding='utf-8'))['skills']['ui-design-system']
         entry = self.source / 'skills/delivery-planning/SKILL.md'
         entry.write_bytes(entry.read_bytes() + b'\nNew upstream revision\n')
         self.commit()
         self.run_sync('--skill', 'delivery-planning', '--apply')
-        self.assertEqual(json.loads(self.lock.read_text())['skills']['ui-design-system'], old_ui)
+        self.assertEqual(json.loads(self.lock.read_text(encoding='utf-8'))['skills']['ui-design-system'], old_ui)
 
     def test_dirty_source_is_rejected_before_project_write(self):
         entry = self.source / 'skills/delivery-planning/SKILL.md'
@@ -146,7 +162,7 @@ class SyncTests(unittest.TestCase):
 
     def test_malicious_lock_path_cannot_delete_outside_package(self):
         self.install()
-        lock = json.loads(self.lock.read_text())
+        lock = json.loads(self.lock.read_text(encoding='utf-8'))
         lock['skills']['delivery-planning']['files']['../../../outside.txt'] = '0' * 64
         self.lock.write_text(json.dumps(lock))
         outside = self.root / 'outside.txt'
@@ -154,13 +170,13 @@ class SyncTests(unittest.TestCase):
         before = self.snapshot()
         self.run_sync('--apply', ok=False)
         self.assertEqual(self.snapshot(), before)
-        self.assertEqual(outside.read_text(), 'keep')
+        self.assertEqual(outside.read_text(encoding='utf-8'), 'keep')
 
     def test_catalog_path_escape_is_rejected(self):
         path = self.source / 'catalog.json'
-        data = json.loads(path.read_text())
+        data = json.loads(path.read_text(encoding='utf-8'))
         data['skills'][0]['path'] = '../outside'
-        path.write_text(json.dumps(data))
+        path.write_text(json.dumps(data), encoding='utf-8')
         self.commit()
         self.run_sync('--skill', 'delivery-planning', '--apply', ok=False)
         self.assertEqual(self.snapshot(), {})
@@ -186,7 +202,7 @@ class SyncTests(unittest.TestCase):
             if result.returncode:
                 self.skipTest('Creating links/junctions is unavailable on this host')
         self.run_sync('--skill', 'delivery-planning', '--apply', ok=False)
-        self.assertEqual({p.name: p.read_text() for p in outside.iterdir()}, {'keep.txt': 'keep'})
+        self.assertEqual({p.name: p.read_text(encoding='utf-8') for p in outside.iterdir()}, {'keep.txt': 'keep'})
 
 
 if __name__ == '__main__':

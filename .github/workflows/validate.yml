@@ -20,3 +20,19 @@ jobs:
           python-version: '3.12'
       - run: python tools/skills.py validate
       - run: python -m unittest discover -s tests -v
+      - name: Check release metadata
+        shell: python
+        run: |
+          import json
+          import re
+          from pathlib import Path
+          catalog = json.loads(Path('catalog.json').read_text(encoding='utf-8'))
+          readme = Path('README.md').read_text(encoding='utf-8')
+          changelog = Path('CHANGELOG.md').read_text(encoding='utf-8')
+          release = catalog['release']
+          count = len(catalog['skills'])
+          assert f'/badge/release-{release}-' in readme, 'README release badge mismatch'
+          assert f'Bản `{release}`' in readme, 'README release text mismatch'
+          assert f'/badge/skills-{count}-' in readme, 'README skills badge mismatch'
+          assert f'## {release} — ' in changelog, 'Missing changelog release'
+          print(f'Release metadata OK: {release}, {count} packages')

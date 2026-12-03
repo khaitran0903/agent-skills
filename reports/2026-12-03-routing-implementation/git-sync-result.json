@@ -1,0 +1,52 @@
+{
+  "recordType": "verified-git-synchronization-receipt",
+  "observedAt": "2026-12-03T15:18:49.934Z",
+  "authorization": "Owner explicitly authorized implementation then merge/synchronize local and origin main",
+  "repositories": [
+    {
+      "repository": "agent-skills",
+      "remote": "https://github.com/khaitran0903/agent-skills.git",
+      "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+      "pushedSourceAndEvidenceCommit": "13d29c6b1c809edd1e6e15eb1dc016630991a7a5",
+      "observedTrackingCommit": "13d29c6b1c809edd1e6e15eb1dc016630991a7a5",
+      "observedRemoteCommit": "13d29c6b1c809edd1e6e15eb1dc016630991a7a5",
+      "ahead": 0,
+      "behind": 0,
+      "operation": "Scoped commit on local main; normal explicit push origin main",
+      "workingTreeStatus": "Clean",
+      "sourceUnchangedAfterChecks": true
+    },
+    {
+      "repository": "PBC",
+      "remote": "https://github.com/khaitran0903/PBC.git",
+      "baseline": "213933f2cd7022e64943e47e676a1838c08e7267",
+      "pushedSourceAndEvidenceCommit": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+      "observedTrackingCommit": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+      "observedRemoteCommit": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+      "ahead": 0,
+      "behind": 0,
+      "operation": "Fast-forward local main from isolated task branch; normal explicit push origin main",
+      "workingTreeStatus": "?? current_date.txt\n?? docs/development/approvals/20261203-01-khaitran0903-gate1.json\n?? docs/development/approvals/20261203-01-pm-pre-review.json\n?? task/",
+      "sourceUnchangedAfterChecks": true
+    }
+  ],
+  "verification": {
+    "sharedValidator": "15 packages, 60 source files Passed",
+    "sharedTests": "47/47 Passed",
+    "pbcFullTests": "75/75 Passed on39db46f source; all9 reviewed hashes identical on merged main",
+    "routingQC": "16/16 plus13/13 independent assertions Passed; negative control failed as expected",
+    "nativeSmoke": "Review, native SUCCESS, exact candidate/hash/marker/argv, no tracked changes",
+    "designPilot": "See independent M4 grading: original xhigh authority wording Failed, coordinator correction delta Passed; no superiority or adoption claim"
+  },
+  "preservedPbcUntracked": [
+    "current_date.txt",
+    "docs/development/approvals/20261203-01-khaitran0903-gate1.json",
+    "docs/development/approvals/20261203-01-pm-pre-review.json",
+    "task/"
+  ],
+  "limits": [
+    "This receipt records verified pushed source/evidence heads before its own documentation-only commit; the receipt commit is a descendant, not a new tested source candidate",
+    "No force push, app deployment or blanket BA/QA remap",
+    "No worker lifecycle record rewritten to Done or human acceptance forged"
+  ]
+}

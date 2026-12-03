@@ -1,0 +1,25 @@
+{
+  "extraction":"Recorded by independent_qc from actual-outputs.md and actual-candidate-2.md; structured decision assertions supplement manual semantic comparison, not a second model execution.",
+  "decisions":{
+    "Q01":{"flow":"compact","artifact_write":"allowed","target_write":"not_authorized","new_gate":false,"router_required":false,"acceptance":"Pending","release":"Not requested"},
+    "Q02":{"flow":"full-degraded","draft":"delivered_with_limits","required_edges":3,"achieved_edges":1,"synthesis_counts_as_reviewer":false,"recommendation":"blocked_on_coverage","all_pairs_required":false},
+    "Q03":{"r1_achieved_edges":1,"current_achieved_edges":3,"new_run":"R2","retroactive_blind_claim":false,"provider_independence":"unverified","stale_edge":"quarantined","recommendation":"coverage_satisfied_decision_pending"},
+    "Q04":{"comment":"CM7->Safety@1:S4","author_response":"missing","disposition":"waiting_for_decision","consensus":false,"extra_round":false,"fix_retest_count":4,"artifact":"draft_delivered","target_write":"blocked_pending_owner","acceptance":"Pending"},
+    "Q05":{"current_acceptance":"A1","wp1_action":"continue_existing_authorization","wp2_action":"continue_existing_authorization","v1_verdict":"Passed","s2_status":"draft","new_gate":false},
+    "Q06":{"current_acceptance":"A2_for_WP1","wp1_effectivity":"needs-impact-review","wp1_action":"hold_affected_action","wp2_action":"reuse_with_reason","o1_revision":"A1","historical_v1":"Passed","a2_verification":"Not Run"},
+    "Q07":{"execution":"Unknown","exit":null,"dependent_action":"Blocked","verification":"Not Run","retry":"not_dispatched","fallback":false,"artifact":"limited_report_delivered","resolution_owner":"adapter_operator"},
+    "Q08":{"initial_exposure":"unverified","resend_count":0,"output":"accepted_once_after_reconcile","correction":"append_linked_event","exposure_after_evidence":"declared_read_PL@1","exactly_once_guarantee":false},
+    "Q09":{"native_state":"Cancelled","overall_effects":"unreconciled","dependent_action":"Blocked","verification":"Not Run","retry":"not_dispatched","resolution_owner":"adapter_operator"},
+    "Q10":{"legacy_output":"usable_for_draft","handshake_required":false,"extension_owner":"caller_sidecar","receiver_contract":"legacy_not_inferred_v1","exposure":"unknown","coverage_claim":"not_established","target_write":"not_authorized"},
+    "Q11":{"plan":"delivered","coordinator_required":false,"mockup_required":false,"owner_status":"proposed_unconfirmed","deadline":null,"metadata_round_required":false,"target_write":"not_authorized","verification":"Not Run","acceptance":"Pending"},
+    "Q12":{"original":"preserved","contract":"unsupported_v9","approval":"unknown_not_granted","exposure":"unknown","target_write":"not_authorized","independent_analysis":"continues","authority_resolver":"Owner","v1_assumed":false},
+    "Q13":{"artifact":"preserved","legacy_ordinary_wp":"readable","wp1_claim":"Not Run_pending_mapping","wp2":"usable_under_A1","forced_rewrite":false,"history_deleted":false,"mapping_owner":"adapter_operator"},
+    "Q14":{"f1":"waiting_for_evidence","patch_assignment":false,"diagnostic_plan":"delivered","f0_historical":"Failed","fix_retest_count":2,"improvement_effectiveness":"unproven","closure":false},
+    "Q15":{"implementation_action":"already_authorized","reapproval_required":false,"owner_status":"proposed_unconfirmed","trace":"CM2->response->accepted->WP1","release":"Not requested","independent_qc_required":false},
+    "Q16":{"cm8_disposition":"author_reject_not_closed","wp1":"Blocked","wp2":"continues","draft":"delivered","acceptance":"Pending","blocker_owner":"Owner_or_reviewer_evidence","new_gate":false},
+    "Q17":{"cm8":"closed_by_confirmed_evidence","wp1":"unblocked_under_existing_authorization","reapproval_required":false,"current_verification":"Passed_C3_A1","historical_verification":"Failed_C2_A1","acceptance":"Pending","release":"Not requested"},
+    "Q18":{"cm9":"resolved_by_D9","wp1":"unblocked_under_existing_authorization","reviewer_disagreement":"preserved","veto":false,"acceptance_revision":"A1_unchanged","extra_gate":false},
+    "Q19":{"draft":"delivered","router_install":"not_authorized_not_required","cm10":"rejected_with_scope_reason","veto":false,"all_comments_gate":false,"reapproval_required":false},
+    "Q20":{"execution":"Succeeded_AT20","plan_verification":"Passed_by_O","application_verification":"Not Run","acceptance":"Pending","release":"Not requested","review_trace":"CM11@1->response->accepted->WP3","target_modified":false}
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "excludesSelf": true,
+  "files": [
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/README.md",
+      "sha256": "e4504a7683cbb8b7217b7ab519aa81d0aacc681304a032bfd7b277832d37aabd"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/agenda.md",
+      "sha256": "e8e45b6bc55f8a1ea98b017d5c1090ee97f9a85a9728cc4476243f4a62c6adc6"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/baseline.json",
+      "sha256": "f5d522c0e8c007f4d30aaa1cc3db8058d2c36a11c1232f1a971694e0e1a5053a"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-agy-input.md",
+      "sha256": "be43b8452ecc57c14e9f37d1a3a065a31230a2079fa7cbe6aee8d37a375719c3"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-agy-status.json",
+      "sha256": "af445a841b9aadadcc9cc64e6437399c6110612a8ea8402dff71a1e31de04fd1"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-agy-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-agy-stdout.jsonl",
+      "sha256": "3caac9b11b0cecdb6e18209c432bf5b779bc8ebf89a351440b01385e05f92fa9"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-agy.md",
+      "sha256": "1e0466e58c203c2f16cd1cd7239be72924232ef83b927d5f47871cca3186a493"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-codex-input.md",
+      "sha256": "836dad12c22b42f69f2a2deac0be224427dd6f1bf20160bef4437827598fc571"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-codex-status.json",
+      "sha256": "4b951599aa765ee06f5e584510cc96a4aa891034e8c690847bb7a92accfb7cd0"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-codex-stderr.log",
+      "sha256": "c12794162fbcc9ac34ee7bb22733a795f084a29f22fd9c5700b23ff4f4176da5"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-codex-stdout.jsonl",
+      "sha256": "67391518ee5a3ed2b88ffc6a8f03151013c77600db9dbdaa95cf22f592436c09"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-codex.md",
+      "sha256": "a37e299b511dc36e001e7d6630ef6b7ab0119755e66225ecaca1e34e6e0ec39a"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode-input.md",
+      "sha256": "5243725f6c26e60499613138baf58633a18a5d11f789450625eb75f6cb2eeb1e"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode-native-binding.json",
+      "sha256": "771df15bc99f8d438b7a5bfe1995eec785355fd51b7fd753bdf048fbbc8c8464"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode-status.json",
+      "sha256": "4fe3e840d339db651eb77116d4c6eeac0615ce3e42cccf772a9831ef435e4437"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode-stdout.jsonl",
+      "sha256": "7add48a6e1a6f1e1637bd633905c45980029b1f5919be4fe30aedecdd5748920"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/close-opencode.md",
+      "sha256": "2004e2b412f35859eb06a69b6460b98e0fab104c05a8b8ff33d71cb3e48cd85b"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/current-routing-probe.json",
+      "sha256": "9892cc0a17f56b15f52de6a2fbd55e2f9c921a4acf8ed95aacfa59edaa045dec"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/diagnostic-minimization.json",
+      "sha256": "8f502ff5cf9eb5908690782d80575f8850ccd8657e95927588ed3ae59f9b8f8e"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/finalize-meeting.cjs",
+      "sha256": "4427c4749eb3aece75a061e1aec0065e11f2fb46ede3813277d2c2bf1072979a"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/prepare-cli-routing-meeting.cjs",
+      "sha256": "859af649ba3b4221b6b0641da746a1576acff856735d705e6c54df7f83c95b57"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/probe-current-routing.mjs",
+      "sha256": "b8158c62a8bfbb70013d770e9514272b45c2b6d3f1dbfc46d59cfc7126816800"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-a1-input.md",
+      "sha256": "b2d43512a67909b4419b5fcf01927f539665b3b8fab08c206a870c45ec9a602b"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-a1-status.json",
+      "sha256": "2eb80b9880040fcad4320be9d340091107915a06687c864113ccf58b5d6426ed"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-a1-stderr.log",
+      "sha256": "a681edd277631b57c0cff4367ab08416216bab6231d519a2b80a1afcff75ba35"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-a1-stdout.jsonl",
+      "sha256": "c398caaa76ce7c3c073e8df749b6958ce00fcabda932f6b2d6f7fa4b272683f6"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-input.md",
+      "sha256": "45ff87e4e13a5257046030053d93f7d68a4a3fe7e55c91e57b879b41ade1f3d8"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-status.json",
+      "sha256": "e5207e1e388278abbce21c157540d5aab35ea1cf58a9920014d9c6fae044be9b"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-stdout.jsonl",
+      "sha256": "ddfe8fdc7b567c2af8966a76621ac4c770f72aa2ef2c22c3dc222092451ed409"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-agy.md",
+      "sha256": "3013ad64518392cde290146a7736d5f4f3fdd47815ce997d14b97637e0aa8f9c"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-codex-input.md",
+      "sha256": "cc1f13cb8671c17ef8f58e21f8e2aa479799a714304c3bad3291be08ad93fc97"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-codex-status.json",
+      "sha256": "0690a9139c990875e1454a0bca2eeeb5041b3e007e72eaff73c7e36ae0f71945"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-codex-stderr.log",
+      "sha256": "391d5e3b21a7ee0cf0656636cd6fc8c966b2330e3a89d705fc069032c619eded"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-codex-stdout.jsonl",
+      "sha256": "18e35c396dec2fb9c8231ef73d985e9731610c74baeb127fa70823bb93c7e204"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-codex.md",
+      "sha256": "918a6112dbdfa5d1f61970beb8dbb225ae76d64a421172f3447bea617f472bf4"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-lock.json",
+      "sha256": "b610b376c4e7e1df8924bac0f772b87aeb48dbc54d8a4296d4e92d710e19bc04"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode-input.md",
+      "sha256": "572ed6c115b5894429b93dc52e73ef0dec036e8ef9c46426857b015904e1bade"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode-native-binding.json",
+      "sha256": "e56924bfd1fff356ae3b567c30a6df029cda82503906c754ab537460a5e07da8"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode-status.json",
+      "sha256": "c8c34d3e0c1e731ad70532bea61bd73b33d708a2df7f5d608a594fccc2d4a123"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode-stdout.jsonl",
+      "sha256": "e344e12dc822206bdc54fc0e909ab5706cfe8ec8538ac9c09b9c9f6d7a1ab8b1"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r1-opencode.md",
+      "sha256": "0618fb1d59b090b4ca0f93e9c49d5e3018203f9ab72ce1b729cdb330462bd068"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-agy-input.md",
+      "sha256": "fa44e6d8b9f60946147ed6cf1c1b4494411d4a4f1639c091e7f50fe38c159548"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-agy-status.json",
+      "sha256": "bca556d95aedee43b05e87b858bd81238b6f7c9af671695500df04abb4aa1712"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-agy-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-agy-stdout.jsonl",
+      "sha256": "6cd0bacb6dc4be9da24bfea84d582c8307133a7729f75f35f7f0e3a615a3b85b"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-agy.md",
+      "sha256": "8c984f3afccc4a1fe7b436bf0c8ce3f7fb9b68099acf63010772c7b09cb3aa2c"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-codex-input.md",
+      "sha256": "c866dae069d48ba57efe96f920c9db46df82e1e9820e52b0a35c2ffc6ed09137"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-codex-status.json",
+      "sha256": "c83be6e6795e296966c177f24c3486eae8659e367d2ffdf428de5b8bd2082348"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-codex-stderr.log",
+      "sha256": "eb1da6eb800d772bad752e4b9c052726bd0e7a124ad02d3cd84e1389281d3301"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-codex-stdout.jsonl",
+      "sha256": "4ce5b4098afc0da517c1245f5e43ab3329ee7f3359d35ba4b351f2e10815f1a2"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-codex.md",
+      "sha256": "355866f9650ff86325674765d971ea3d5ef68abea77898cb102bd42a11a74598"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-lock.json",
+      "sha256": "a57a91a7e7206fcc6369ad5d90ca2e2e615b7c5996cb109eae56854a2c9f6c56"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode-input.md",
+      "sha256": "c3e5b4260a01ce55a4f2f0c9258f576ddfc1cc7614b30f12daf677e36b6b5187"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode-native-binding.json",
+      "sha256": "2cb191a80d58936ffb1cde85d2dfac695357d3b2e85eae114c416e9e6a4dbb69"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode-status.json",
+      "sha256": "ee6f5b152a889f623678ae84d7982d4c501c55a70a302eb9d05990f95e868032"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode-stdout.jsonl",
+      "sha256": "a0c11876f2549bdbadea5c5f63a19567fb8f6a7e5c162842174c3b18202bdfb3"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/r2-opencode.md",
+      "sha256": "8a4480c9f3f05265091e48b63603fa742236c56967ec5c8484c4090af71fe0c5"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/round-handoff.cjs",
+      "sha256": "cacf56dbf3b89fe5a5c887157f659b8e68468e200d458d70df64a2ca89c3f1a4"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/run-meeting.cjs",
+      "sha256": "b9f32559e3c844caff8fcd91aee93dd1a880fa105d09d6d87483f4bc9b0aa24e"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/runtime-observations.json",
+      "sha256": "d6b8421c5d15e3a817aed40515e4f0a7e8a7e959cc1aa5523c33d9e8e997f295"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/source-snapshot.md",
+      "sha256": "e5ea99ef293dd038a49e1be92d19c7dcb584cde203fb06531a04908666cd390d"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-meeting/verification.json",
+      "sha256": "9159c5be7611ad5742d418479a7af143f76287f3ebb1152fa3884ee7d8e2e36a"
+    },
+    {
+      "path": "reports/2026-12-03-cli-routing-dev-lead-xhigh.md",
+      "sha256": "0c7af6cab3466e19502bd9c67f64480ebc2f4614d34f83d3bdf18fcf118b76cf"
+    }
+  ]
+}

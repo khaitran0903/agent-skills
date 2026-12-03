@@ -1,0 +1,14 @@
+{
+  "task": "COLLAB-20261203-RECONVENE",
+  "attempt": "opencode-close-a1",
+  "cli": "opencode",
+  "requestedEffort": "xhigh",
+  "requestedModel": "9router/gpt-6.1-sol#xhigh",
+  "input": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-input.md",
+  "startedAt": "2026-12-03T06:29:44.119Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T06:30:59.940Z",
+  "exitCode": 0,
+  "sessionID": "ses_dc567c6f9ffeB4bt6I4ErPleFp",
+  "stdoutBytes": 8610
+}

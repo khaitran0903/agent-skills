@@ -1,0 +1,40 @@
+{
+  "task": "COLLAB-20261203",
+  "notes": [
+    {
+      "attempt": "r1-codex-a1",
+      "state": "FailedBeforeReview",
+      "reason": "Wrapper target missing (ENOENT); original failed state retained in previous-status"
+    },
+    {
+      "attempt": "r1-agy-a1",
+      "state": "FailedBeforeReview",
+      "reason": "Prompt argument exceeded Windows command-line length (ENAMETOOLONG)"
+    },
+    {
+      "attempt": "r1-agy-a2",
+      "state": "FailedBeforeReview",
+      "reason": "stdin attempt ended with write EOF; previous-status Running is a historical stale record, corrected by this entry"
+    },
+    {
+      "attempt": "agy-probe",
+      "state": "Excluded",
+      "reason": "Short prompt succeeded, stdin dash was interpreted literally; neither output counted as a review"
+    },
+    {
+      "attempt": "r1-opencode",
+      "state": "InterruptedAfterClientTimeout",
+      "reason": "Provider 401 Invalid token, no review; native interrupt confirmed true; see reconciliation"
+    },
+    {
+      "attempt": "r2-opencode",
+      "state": "NotRun",
+      "reason": "No valid Round 1 output; no model/credential fallback"
+    },
+    {
+      "attempt": "r2-close-opencode",
+      "state": "NotRun",
+      "reason": "Role B never produced a review"
+    }
+  ]
+}

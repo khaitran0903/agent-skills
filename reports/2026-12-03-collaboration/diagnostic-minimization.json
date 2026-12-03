@@ -1,0 +1,32 @@
+[
+  {
+    "file": "agy-probe.log",
+    "bytes": 17811,
+    "sha256": "bd6cb77c5d128b1113eba1c722fc3209ba55965a56b7e8f6da06a94de0feda2e",
+    "reason": "Verbose runtime diagnostics omitted; native response, status, stderr and relevant observations retained"
+  },
+  {
+    "file": "agy-stdin-probe.log",
+    "bytes": 17502,
+    "sha256": "cc86eb772a60cad3607836bfdf12cb04be9bad20b0dd35ccdf3007d0bf6747bf",
+    "reason": "Verbose runtime diagnostics omitted; native response, status, stderr and relevant observations retained"
+  },
+  {
+    "file": "r1-agy-runtime.log",
+    "bytes": 18741,
+    "sha256": "19567848b4503f0c7a97a4a408629c44b9756c5b0f9e478a911fbdb0bbb9b27a",
+    "reason": "Verbose runtime diagnostics omitted; native response, status, stderr and relevant observations retained"
+  },
+  {
+    "file": "r2-agy-runtime.log",
+    "bytes": 19487,
+    "sha256": "21e703519a5bce354f013640a26b2a2231e213ac02a4169e3219bb8c45a2117b",
+    "reason": "Verbose runtime diagnostics omitted; native response, status, stderr and relevant observations retained"
+  },
+  {
+    "file": "r2-close-agy-runtime.log",
+    "bytes": 18828,
+    "sha256": "8e05a8a0906e16aba301b3611b70575ea79c430611059e5c454066c23ab5aed4",
+    "reason": "Verbose runtime diagnostics omitted; native response, status, stderr and relevant observations retained"
+  }
+]

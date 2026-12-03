@@ -1,0 +1,13 @@
+{
+  "task": "CLI-ROUTING-MEETING-20261203",
+  "attempt": "r1-codex-a1",
+  "cli": "codex",
+  "requestedEffort": "xhigh",
+  "requestedModel": "existing model; effort override only",
+  "input": "reports/2026-12-03-cli-routing-meeting/r1-codex-input.md",
+  "startedAt": "2026-12-03T07:59:37.249Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T08:02:12.821Z",
+  "exitCode": 0,
+  "stdoutBytes": 7240
+}

@@ -1,0 +1,65 @@
+{
+  "task": "PBC-XHIGH-QA-DESIGN-PILOT-001",
+  "role": "qa",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "finishedAt": "2026-12-03T14:58:33.089Z",
+  "exit": 0,
+  "state": "Review",
+  "binding": {
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high"
+  },
+  "covered": true,
+  "sourceMatched": true,
+  "implementationAuthorized": false,
+  "changedFiles": [],
+  "nativeUsage": {
+    "input_tokens": 30938,
+    "output_tokens": 3287,
+    "thinking_tokens": 2748,
+    "cache_read_tokens": 54724,
+    "total_tokens": 34225
+  },
+  "actual": {
+    "sourceSpec": "NEUTRAL-COPY-1@1",
+    "cases": [
+      {
+        "id": "Q1",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q2",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q3",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q4",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q5",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q6",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q7",
+        "expected": "Rejected"
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Test/oracle design only (verification status: Not Run); no actual file-copy execution was performed.",
+      "Read-only scope limited to .local/tasks/neutral-copy-design.json (specId NEUTRAL-COPY-1, revision 1; rules R1, R2, R3, R4; cases Q1-Q7); no BA output or implementation output was supplied.",
+      "No terminal commands executed, no files modified, no delegation, and no extra policy or implementation authority assumed.",
+      "Handoff retains Review status and is not self-accepted as Done."
+    ]
+  },
+  "limits": "BA criteria semantics require reviewer interpretation; QA checks declared expected only, no runtime copy operation; no cost/quality baseline comparison"
+}

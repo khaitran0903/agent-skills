@@ -1,0 +1,13 @@
+{
+  "task": "COLLAB-20261203-RECONVENE",
+  "attempt": "codex-cross-a1",
+  "cli": "codex",
+  "requestedEffort": "xhigh",
+  "requestedModel": "existing model; effort override only",
+  "input": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-input.md",
+  "startedAt": "2026-12-03T06:24:43.308Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T06:26:51.129Z",
+  "exitCode": 0,
+  "stdoutBytes": 7267
+}

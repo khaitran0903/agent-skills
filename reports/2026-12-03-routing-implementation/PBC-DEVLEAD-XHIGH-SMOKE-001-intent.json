@@ -1,0 +1,12 @@
+{
+  "task": "PBC-DEVLEAD-XHIGH-SMOKE-001",
+  "candidate": "c54a5fee85d33983643dac88555850cb1f19a032",
+  "expectedMarkerSha256": "55da55ec8784d044ee4ec8ce68a01f3fd798ae893a2f3cd6738d4a9aead33005",
+  "source": "PBC/worktree/pbc-devlead-xhigh-20261203/.local/devlead-xhigh-fixture.json",
+  "startedAt": "2026-12-03T14:47:08.048Z",
+  "requestedPair": [
+    "gemini-4-hydrogen-xhigh",
+    "xhigh"
+  ],
+  "mode": "read-only"
+}

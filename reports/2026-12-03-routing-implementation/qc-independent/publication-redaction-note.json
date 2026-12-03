@@ -1,0 +1,25 @@
+{
+  "scope": "Publication-only normalization of independent QC observations; PBC source was not read, changed or rerun in this publication step.",
+  "observedAt": "2026-12-03T14:59:21.625Z",
+  "inputFinding": "Parsed observation strings already contained labeled relative references. Two Node stack lines used mixed slashes; these are now normalized.",
+  "preserved": "All fields except path separators within labeled stdout references are unchanged. Native exit codes, test counts, actual/expected assertion values and timestamps are preserved.",
+  "scan": {
+    "basis": "Parsed JSON string values, avoiding false positives from JSON newline escape sequences.",
+    "machineAbsolutePaths": 0,
+    "fileUris": 0
+  },
+  "files": [
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/candidate-1-negative-control-observation.json",
+      "beforeSha256": "e944fcfdcd9025c31b2862d69e2687a185de4ba648e94fa9533c4f036b8633c4",
+      "afterSha256": "eaf82475d05d412d8824a0fc15aba825694ddaf7b63f6dc7a41d900093c7a037",
+      "transform": "Normalize backslashes within already labeled agent-skills/ stack references to forward slashes."
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/negative-control-observation.json",
+      "beforeSha256": "a01fbe5972abbba45ee0f2c4af0098817e7704c79e889fcbe8a1d467b5bb61eb",
+      "afterSha256": "6fb04b7d7f753733f3b4000ed814fbe6e929b8ef1a20b4a36d3d33ee98a05d5b",
+      "transform": "Normalize backslashes within already labeled agent-skills/ stack references to forward slashes."
+    }
+  ]
+}

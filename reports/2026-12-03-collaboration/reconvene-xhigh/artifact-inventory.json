@@ -1,0 +1,145 @@
+{
+  "excludesSelf": true,
+  "files": [
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/README.md",
+      "sha256": "4a69795476ea5002e7c8350da0f2237ab9af7c1fd92a58bf8740f417fe616821"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-input.md",
+      "sha256": "47a6ff1c82d2d9d64730f37607be5249dc43dfec0a171a10fc54aef233fea088"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-status.json",
+      "sha256": "9f595f8effe07025ce4a5a6833ebaa962c56b305c25dd7968be0cfeaad7f3fef"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-stdout.jsonl",
+      "sha256": "64b03ac37e464d49ac3f85b499e56d505bad7dbbeea0d116295aed0cee6ec87e"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross.md",
+      "sha256": "07b0f408accaa5aac0e8605b10c19a5c6bdd7989b17493bc801db5b5ae861f17"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/baseline.json",
+      "sha256": "db783467a5f13429c18ce3df811a272fafaacd29b7dcae2a833c5ca568bf0c03"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-input.md",
+      "sha256": "36f4121cdd2ca2a1772e2397d0d658c6de07f0482aff6a6cc1477d5769245f55"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-status.json",
+      "sha256": "ff07b279c063f347a93ddd703be5f236d364b80f17b2d7ebe917c7696456863b"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-stderr.log",
+      "sha256": "9f44c88c99cf6bd3b5d3559b9a9f480eb4e9d72da916b93b4f79528082d316a7"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-stdout.jsonl",
+      "sha256": "da8345ae68c52802dc34de5b828242b608ad8d362754166be700b98e831cfccf"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross.md",
+      "sha256": "b1216f1c1e19329560530ce4fe17052ae1519de0fd8b4357d68481a9a9ac5103"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/diagnostic-minimization.json",
+      "sha256": "e00457a5b799a723504f8153f5acd0cd805f5b9fa89215cfa84616caec4ca3ef"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/minutes-before.md",
+      "sha256": "4da05b9bcd5aceb74e18b51fb430dec876288b673baadcef5749cdd277506ca9"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/model-variant-contract.json",
+      "sha256": "485c1ebf1e9ba16eb4e61c5acbf049ed5a082362a42c03606db8544807b702c2"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-input.md",
+      "sha256": "3f67f9411163e23d15980e1b38c7e017c7f28003e477e37eecba98ac6f3ced24"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-native-binding.json",
+      "sha256": "3798fdefdadc3a6bb12434d247718d1e4bfc3b0309585cfb0d0bf7da9ac91ec3"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-status.json",
+      "sha256": "33c836273d013ac722e02c911ba4cb4f13ec85f29afb36b58b80aab701d6757f"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-stdout.jsonl",
+      "sha256": "c75a32593c3956d0da7164b3fc5621c24960eb8ad8a8a495ec68700a15247289"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close.md",
+      "sha256": "a1b2c7a589870faebd3dd443d89cac1879a94993bb726bcd43cf7af4f1bff854"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-input.md",
+      "sha256": "87b6a628a9c91c7a3fe06852de16a8498bd4245b777bb8e99926a45ea4526354"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-lock.json",
+      "sha256": "4319b110cb72f816c8a7f76f137d258d4da94552a226f22d97cded59826affdb"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-native-binding.json",
+      "sha256": "4f3a5940c92747b1dfc9b50e0304de0c092d241983facb7d320b40761111ac87"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-status.json",
+      "sha256": "aa70791fd37641803e03c2ebeeb1ef0deaf2bd70ddc2e65cba28fed08404d0ad"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-stdout.jsonl",
+      "sha256": "3593ef8d47e35163119a7a2b752c6fcd531fdf68e2dce8240e5112880eae4028"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1.md",
+      "sha256": "3ce5d7dcf9801ec3c7e8c32d33dc4c7556a187ef65f2970c97970860b40281ca"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/proposal-before.md",
+      "sha256": "551d9e3ecc42b85a661c3ddb39db9c82b0c262ba4431a8b7e23fed50b2ef50d4"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/reconvene-xhigh.cjs",
+      "sha256": "7fdb7ccb036a690512a829a89173af60101a393356b2f8fd3373f002a01085a5"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/source-snapshot.md",
+      "sha256": "f3fa49f619abd9b5e5b8d3adce3bc26a34d9ce9f81e5c9280f2f8846bc16ed43"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/verification.json",
+      "sha256": "7af95ebdc30ce5c2b2e10441be115fcf422e01112dc7cdabf90d6685f33a41b0"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/reconvene-xhigh/verify-reconvene.cjs",
+      "sha256": "fa9b89db8db151e3abb65f73ef4f8d67214ee494303c755a21cbd3de950e30be"
+    },
+    {
+      "path": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "sha256": "4e113c7581caf7c372222b979cd159545b2d6c09756d2d0be343e15159462d97"
+    },
+    {
+      "path": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "sha256": "12e8392c2bf04d3b8fd948662925286034b6b60841f6caffbe4884381bcf7630"
+    }
+  ]
+}

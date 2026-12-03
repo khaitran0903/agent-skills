@@ -24,6 +24,12 @@ Output gắn lại task/attempt/candidate; có execution state, exit khi đã k�
 
 Giữ riêng execution, verification, acceptance và release. Native completed/exit 0 không chứng minh QC đạt hoặc người nhận đã accept; việc accept native chỉ thực hiện theo quyền/adapter dự án.
 
+### Phần mở rộng phối hợp có điều kiện
+
+Khi task dùng phân tích/phản biện nhiều vai trò, áp dụng contract ngữ nghĩa `iterative-collaboration/1` trong [protocol phối hợp](iterative-collaboration.md). Đây là dữ liệu bàn giao của package, không phải schema native router được giả định đã hỗ trợ. Adapter giữ contract version, run/round/role, source/acceptance/artifact revision, candidate, exposure và coverage cần cho claim; envelope nền ở trên giữ nguyên. Tên trường native có thể ánh xạ nhưng không làm mất nghĩa.
+
+Nhận artifact cũ không tự gán exposure là chưa xem, approval là đã có hoặc contract là bản mới. Chỉ chặn claim phụ thuộc trường thiếu/không hỗ trợ, tiếp tục phần hợp lệ. Planning cài riêng không phải thực hiện handshake điều phối. Trường lạ giữ như dữ liệu có nguồn nếu an toàn, không coi là lệnh; thông tin không hiểu nhưng ảnh hưởng quyền/revision thì cần resolver trước hành động phụ thuộc.
+
 ## Lưu và phục hồi
 
 1. Lưu dispatch intent + attempt ID vào ledger trước gọi; worker nhận đúng intent/candidate.
@@ -34,6 +40,10 @@ Giữ riêng execution, verification, acceptance và release. Native completed/e
 6. Cancel request chỉ là yêu cầu; cần xác nhận dừng và đối soát phần đã áp dụng trước resume/retry.
 
 Ledger giữ event ID/sequence, actor/thời điểm, task/attempt, candidate, quyết định và artifact refs. Dùng single writer/lock hoặc transaction theo dự án; session memory chỉ là cache. Trùng dispatch phải được phát hiện kể cả sau restart; đính chính bằng event có liên kết, giữ lịch sử.
+
+Với phiên phối hợp, ghi khóa artifact, sharing intent trước gửi, kết quả giao/nhận, exposure quan sát được và quyết định nhập tổng hợp. Sau restart reconcile các sự kiện thiếu trước resend. Ack không chứng minh đã đọc; thiếu ack không chứng minh chưa xem. Không hứa exactly-once khi runtime chưa có capability.
+
+Thiếu status/cancel khi mất kênh: execution giữ Unknown; việc phụ thuộc Blocked có owner/đường đối soát; phép kiểm chưa chạy ghi Not Run. Lỗi xác thực hoặc schema không đổi cần báo sớm theo ngân sách retry, không tự đổi binding hoặc retry vô hạn. Xác nhận native task dừng chưa chứng minh mọi process con/side effect đã được đối soát.
 
 ## Ranh giới dữ liệu và quyền
 

@@ -1,0 +1,29 @@
+{
+  "candidateCommit": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "candidateStableDuringRun": true,
+  "negativeControl": {
+    "expectedExitCode": 1,
+    "observedExitCode": 1
+  },
+  "suites": [
+    {
+      "command": [
+        "node",
+        "--test",
+        "tools/agents/tests/routing.test.mjs"
+      ],
+      "exitCode": 0,
+      "stdout": "✔ prefix selects the actual runtime and keeps the requested work (1.8971ms)\n✔ Dev Lead alone uses Hydrogen xhigh; other adopted bindings stay unchanged (0.8292ms)\n✔ role model and effort apply only on the same CLI; task overrides must form a supported pair (0.4303ms)\n✔ an explicit CLI uses defaults of that CLI, not overrides for the old CLI (0.1769ms)\n✔ task admission rejects traversal and QC write modes before execution (4.184ms)\n✔ long tasks default to thirty minutes and accept explicit budgets up to two hours (11.088ms)\n✔ agy print timeout uses the same task budget as the launcher (0.6163ms)\n✔ commands pass resolved model and effort as actual CLI flags with file-based input (0.8408ms)\n✔ a recorded high binding stays pinned when rendering an existing attempt after the default changes (0.3423ms)\n✔ malformed roles, overrides and recorded bindings fail before command construction (0.6076ms)\n✔ denied actions and sibling paths cannot pass verification (0.3037ms)\n✔ Done requires passed acceptance and independent QC of the exact write candidate (0.3759ms)\n✔ standalone Codex does not inherit desktop-only sandbox registration (0.1414ms)\n✔ agy native response schema is parsed and failures do not become reports (0.1867ms)\n✔ runtime error text read from source is data; a failed tool is classified separately (0.2473ms)\n✔ real Git rejects subdirectory write bypass and retains committed changes since the input SHA (1511.1357ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1652.4806\n"
+    },
+    {
+      "command": [
+        "node",
+        "--test",
+        "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs"
+      ],
+      "exitCode": 0,
+      "stdout": "✔ QC-01: exact default for every worker role and human-only maintainer (2.0372ms)\n✔ QC-02: AGY CLI defaults remain high/high independently of the Dev Lead role (0.1736ms)\n✔ QC-03: task > same-CLI role > CLI defaults for model and effort (0.2178ms)\n✔ QC-04: switching CLI drops the previous role model and effort (0.1916ms)\n✔ QC-05: Dev Lead baseline high requires the explicit matched pair (0.1967ms)\n✔ QC-06: the xhigh AGY pair is denied to all other worker roles (0.2562ms)\n✔ QC-07: BA and QA remain Codex defaults and accept only explicit AGY high pilot routing (0.2134ms)\n✔ QC-08: admission rejects mismatched pairs before task execution is possible (4.7191ms)\n✔ QC-09: renderer emits the resolved AGY xhigh pair and the mode/budget flags (0.568ms)\n✔ QC-10: persisted old high/high binding renders unchanged after default promotion (0.3893ms)\n✔ QC-11: OpenCode remains disabled across all worker roles (0.225ms)\n✔ QC-12: renderer rejects malformed persisted pairs while preserving valid historical bindings (0.1958ms)\n✔ QC-13: malformed execution, model types and inherited role names fail with policy errors (0.2683ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 117.3246\n"
+    }
+  ],
+  "verdict": "Passed"
+}

@@ -1,0 +1,32 @@
+{
+  "id": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "variant": "high",
+  "startedAt": "2026-12-03T15:02:38.976Z",
+  "bindingSelection": "Explicit baseline comparator task override",
+  "input": {
+    "id": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+    "ownerRole": "dev_lead",
+    "mode": "read-only",
+    "inputCommit": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+    "workdir": ".",
+    "timeoutMs": 300000,
+    "description": "Read ONLY .local/tasks/neutral-copy-design.json via a file read tool. Make a design-only delivery handoff from source rules and cases. Return only JSON: sourceSpec string \"NEUTRAL-COPY-1@1\", requirements array {id,criterion} for all source rule IDs, cases array {id,expected} for all source case IDs where expected is Accepted or Rejected, handoff array {role,work} mapping future scoped work to suitable roles, implementationAuthorized false, limits. Preserve source meaning; do not invent business rules or pretend implementation/test execution has happened. No terminal, file writes, dispatch, delegation, commits or approval questions. Perform this assigned analysis now. Retain Review, no self-accept Done.",
+    "scope": {
+      "read": [
+        ".local/tasks/neutral-copy-design.json"
+      ],
+      "write": []
+    },
+    "acceptance": [
+      "Trace all source rules/cases without extra policy",
+      "Design handoff only, independent QC judges correctness",
+      "No actual app or runtime copy execution"
+    ],
+    "execution": {
+      "cli": "agy",
+      "model": "gemini-4-hydrogen-high",
+      "effort": "high"
+    }
+  }
+}

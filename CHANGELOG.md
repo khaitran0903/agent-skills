@@ -1,5 +1,11 @@
 # Thay đổi
 
+## 0.7.0 — 2026-12-03
+
+- Coordinator/Planning lên 2.1.0: phối hợp có điều kiện, khóa artifact, phản biện theo ID/disposition, coverage/exposure; mẫu kế hoạch tự chứa.
+- Tách quyền ghi artifact khỏi quyền thay target, ngân sách thảo luận khỏi counter sửa/retest; thêm tương thích mới/cũ, hiệu lực revision và events phục hồi. Không mặc định CLI/model, quorum hoặc gate mới.
+- Cập nhật adoption/onboarding/profile; không đổi QA/QC, tools/sync, snapshots hoặc adapter dự án. [Record triển khai/kiểm](reports/2026-12-03-collaboration-implementation.md) ghi actual và giới hạn; không suy pilot kho thành rollout ITS/PBC/UND.
+
 ## 0.6.0 — 2026-11-30
 
 - Thực hiện remediation: package tự chứa, header tương thích validator; fixes encoding tests và CI metadata.

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "--test-name-pattern",
+    "QC-01",
+    "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs"
+  ],
+  "cwd": "PBC/worktree/pbc-devlead-xhigh-20261203",
+  "pathNote": "Controller resolves the labeled external harness path.",
+  "faultInjection": "QC harness oracle changes only Dev Lead expected model to high; candidate untouched.",
+  "startedAt": "2026-12-03T14:46:50.652Z",
+  "finishedAt": "2026-12-03T14:46:50.851Z",
+  "exitCode": 1,
+  "signal": null,
+  "error": null,
+  "stdout": "✖ QC-01: exact default for every worker role and human-only maintainer (2.5554ms)\nℹ tests 1\nℹ suites 0\nℹ pass 0\nℹ fail 1\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 105.9157\n\n✖ failing tests:\n\ntest at agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs:40:1\n✖ QC-01: exact default for every worker role and human-only maintainer (2.5554ms)\n  AssertionError [ERR_ASSERTION]: dev_lead\n  + actual - expected\n  \n    [\n      'agy',\n  +   'gemini-4-hydrogen-xhigh',\n  -   'gemini-4-hydrogen-high',\n      'xhigh'\n    ]\n  \n      at TestContext.<anonymous> (agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs:42:12)\n      at Test.runInAsyncScope (node:async_hooks:226:14)\n      at Test.run (node:internal/test_runner/test:1402:25)\n      at Test.start (node:internal/test_runner/test:1262:17)\n      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {\n    generatedMessage: false,\n    code: 'ERR_ASSERTION',\n    actual: [ 'agy', 'gemini-4-hydrogen-xhigh', 'xhigh' ],\n    expected: [ 'agy', 'gemini-4-hydrogen-high', 'xhigh' ],\n    operator: 'deepStrictEqual',\n    diff: 'simple'\n  }\n",
+  "stderr": ""
+}

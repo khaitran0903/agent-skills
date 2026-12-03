@@ -1,0 +1,5 @@
+delivery-planning -> 2.1.0: +3 ~0 -0
+  ADD SKILL.md
+  ADD agents/openai.yaml
+  ADD references/plan-handoff.md
+Applied 1 skill(s) from 567341987e22ac259b03b929ede8efdf4d70a907. Review project diff and run relevant checks.

@@ -19,6 +19,14 @@ Khi thiết lập policy hoặc thiếu cơ chế bàn giao, đọc [contract po
 
 Khi gọi Ruflo/router hoặc worker CLI, đọc [interface điều phối](references/ruflo-interface.md). Lệnh và model thật ở adapter dự án. Không chạy launcher từ snapshot hoặc tự fallback runtime khi thiếu capability.
 
+## Phân tích và phản biện nhiều vai trò
+
+Chọn luồng gọn khi nguồn/phạm vi rõ và ít phụ thuộc; dùng phối hợp đầy đủ khi task yêu cầu hoặc có bất đồng, quyết định liên miền cần nhiều góc nhìn. Ghi lý do, coverage và ngân sách theo task/policy; không mặc định ba CLI hay hai vòng. Thiếu reviewer chỉ chặn kết luận/hành động cần coverage đó, vẫn bàn giao phần độc lập với giới hạn rõ.
+
+Khi cần phân tích độc lập, phản biện chéo hoặc phục hồi phiên phối hợp, đọc [protocol và mẫu biên bản](references/iterative-collaboration.md). Vai trò tổng hợp không tự thành reviewer bổ sung; khác CLI không chứng minh QC độc lập. Phản biện cần ID đích, phản hồi và disposition; giữ bất đồng, không chọn bên thắng bằng đa số.
+
+Phân biệt quyền ghi artifact với quyền thay target: nhiệm vụ chỉ đề xuất vẫn được tạo báo cáo/evidence được giao tại đích hợp lệ; không tự thực hiện đề xuất vào baseline. Không yêu cầu xin lại quyền đã được giao hoặc thêm approval gate ngoài task/policy.
+
 ## Theo dõi và tiếp nhận
 
 Giữ riêng bốn kết quả:

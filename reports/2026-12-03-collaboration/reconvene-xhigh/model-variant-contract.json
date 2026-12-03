@@ -1,0 +1,19 @@
+{
+  "observedAt": "2026-12-03T06:32:43.157Z",
+  "project": ".",
+  "id": "gpt-6.1-sol",
+  "providerID": "9router",
+  "modelID": "mapi/gpt-6.1-sol",
+  "package": "@opencode/ai/providers/openai-compatible/responses",
+  "selectedVariant": {
+    "id": "xhigh",
+    "settings": {
+      "reasoningEffort": "xhigh",
+      "reasoningSummary": "auto",
+      "include": [
+        "reasoning.encrypted_content"
+      ]
+    }
+  },
+  "limits": "Advertised variant settings; no credentials/global settings saved; backend not audited"
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs"
+  ],
+  "cwd": "PBC/worktree/pbc-devlead-xhigh-20261203",
+  "pathNote": "Controller resolves the labeled external harness path.",
+  "faultInjection": "None; negative-control environment variable absent.",
+  "startedAt": "2026-12-03T14:46:50.853Z",
+  "finishedAt": "2026-12-03T14:46:51.043Z",
+  "exitCode": 0,
+  "signal": null,
+  "error": null,
+  "stdout": "✔ QC-01: exact default for every worker role and human-only maintainer (2.0858ms)\n✔ QC-02: AGY CLI defaults remain high/high independently of the Dev Lead role (0.1726ms)\n✔ QC-03: task > same-CLI role > CLI defaults for model and effort (0.2214ms)\n✔ QC-04: switching CLI drops the previous role model and effort (0.2201ms)\n✔ QC-05: Dev Lead baseline high requires the explicit matched pair (0.1952ms)\n✔ QC-06: the xhigh AGY pair is denied to all other worker roles (0.2655ms)\n✔ QC-07: BA and QA remain Codex defaults and accept only explicit AGY high pilot routing (0.1809ms)\n✔ QC-08: admission rejects mismatched pairs before task execution is possible (5.7849ms)\n✔ QC-09: renderer emits the resolved AGY xhigh pair and the mode/budget flags (0.8018ms)\n✔ QC-10: persisted old high/high binding renders unchanged after default promotion (0.3936ms)\n✔ QC-11: OpenCode remains disabled across all worker roles (0.2173ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 106.9577\n",
+  "stderr": ""
+}

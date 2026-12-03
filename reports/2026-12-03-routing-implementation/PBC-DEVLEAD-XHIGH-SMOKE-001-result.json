@@ -1,0 +1,27 @@
+{
+  "task": "PBC-DEVLEAD-XHIGH-SMOKE-001",
+  "candidate": "c54a5fee85d33983643dac88555850cb1f19a032",
+  "finishedAt": "2026-12-03T14:48:08.990Z",
+  "exit": 0,
+  "state": "Review",
+  "errorCode": null,
+  "binding": {
+    "role": "dev_lead",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh"
+  },
+  "markerMatched": true,
+  "argvPairMatches": true,
+  "changedFiles": [],
+  "nativeStatus": "SUCCESS",
+  "nativeUsage": {
+    "input_tokens": 31717,
+    "output_tokens": 9034,
+    "thinking_tokens": 7556,
+    "cache_read_tokens": 41222,
+    "total_tokens": 40751
+  },
+  "nativeDuration": 51.9250318,
+  "limits": "Native selected arguments and successful fixture read; provider effective reasoning not audited; no terminal/write/app/quality/cost comparison claims"
+}

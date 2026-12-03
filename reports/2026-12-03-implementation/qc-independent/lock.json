@@ -1,0 +1,44 @@
+{
+  "observer": "independent_qc agent; author of package changes not involved in case selection or outputs",
+  "candidate": "candidate-1",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "frozenAt": "2026-12-03T07:01:54.608757+00:00",
+  "manifest": "reports/2026-12-03-implementation/candidate-1/manifest.json",
+  "manifestSha256": "57a19c8714c3012aeef8f84aa6278d5d15b6cb1ab16bd3bdb1afbe64110b5422",
+  "sourceSnapshot": "reports/2026-12-03-implementation/candidate-1/source-snapshot.md",
+  "sourceSnapshotSha256": "0e8b92f64675dbf0c5f3b848faf6cf6948d0bf8e2350d8adfbccbb1aa2c94387",
+  "files": [
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede",
+      "bytes": 7798
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d",
+      "bytes": 3582
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2",
+      "bytes": 6400
+    },
+    {
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "f32fbb10c5b89d1eb6284a2f07b45e15006d6727581c7910c2600df2ef9e126f",
+      "bytes": 13280
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878",
+      "bytes": 5734
+    },
+    {
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "1837518cb8578068731bf8defe9672bcf3f7bb567fbd657554f6f96cd8c50359",
+      "bytes": 5246
+    }
+  ],
+  "scope": "six package files; report only; no source/runtime writes",
+  "evidenceClass": "independent-agent scenario exercise plus read-only compatibility inspection; no adapter integration"
+}

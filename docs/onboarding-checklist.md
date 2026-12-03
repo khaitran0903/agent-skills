@@ -49,3 +49,11 @@ Chưa chạy runtime thì ghi Not Run và chưa mở đường vận hành tươ
 - [ ] Chỉ đưa task thật vào đường đã có readiness/pilot phù hợp.
 
 [Bản đồ nguồn](source-map.md) giữ provenance; [roadmap](roadmap.md) ghi evidence còn thiếu, không là quyền triển khai.
+
+## Khi tiếp nhận phối hợp 2.1.0
+
+- [ ] Review hai package theo [ma trận 0.7.0](governance-adoption.md); chọn luồng/coverage/ngân sách theo task, không cố định ba CLI/hai vòng.
+- [ ] Tách quyền ghi artifact khỏi quyền sửa target; approval chỉ tại gate task/policy yêu cầu.
+- [ ] Chốt contract/mapping cũ, hiệu lực revision, events khóa/chia sẻ/nhận và reconcile; exposure/capability chưa rõ giữ giới hạn.
+- [ ] Trước sync: candidate commit, sạch trong skills, catalog.json, tools/skills.py; đích tồn tại, không trùng/thuộc/là tổ tiên checkout nguồn. Lưu baseline đích, một sync mỗi lần, phục hồi package+lock nếu ghi dở.
+- [ ] Check theo lớp cấu trúc/fixture/hành vi/tích hợp; pilot nhánh định dùng trước mở rộng. Kiểm kho không thay pilot adapter dự án.

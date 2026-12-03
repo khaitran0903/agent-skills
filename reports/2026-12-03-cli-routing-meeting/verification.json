@@ -1,0 +1,455 @@
+{
+  "task": "CLI-ROUTING-MEETING-20261203",
+  "recordedAt": "2026-12-03T08:13:46.563Z",
+  "timezone": "Asia/Bangkok",
+  "sourceChecks": [
+    {
+      "repo": "PBC",
+      "path": "AGENTS.md",
+      "sha256": "b9fed96e0f7fe4ee063f3dcae18e6d1c6269a355b41568cfe8ad184fcb738bdc",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "config/agent-registry.json",
+      "sha256": "3f62c83760dca6928d23b2bb4e7a6b3fb016a0ee4b25d15aa5ccf60b6f0b1754",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "tools/agents/policy.mjs",
+      "sha256": "2a4141d5e77709451e3ad383782774c13b2ddfbadd71265f95a1c43d8f0eaf8a",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "tools/agents/tests/routing.test.mjs",
+      "sha256": "2279aa66279e24ff56f298787d2db335b8ffa0ca8a989742907a9bc31a46d6ae",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/role-profiles.md",
+      "sha256": "74709cff486f6d9e47dc4bed0cf204f8abcb94ac1bbd69b8521e05009abfac9d",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/role-profiles.md",
+      "sha256": "74709cff486f6d9e47dc4bed0cf204f8abcb94ac1bbd69b8521e05009abfac9d",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/agent-cli-quickstart.md",
+      "sha256": "dea16fca054c273c557a76348290c7643a819861d6a0e40306389bb7299a6a1c",
+      "unchanged": true
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/policies/authority-policy-v1.json",
+      "sha256": "0a99023da7311ba19be72de302523ff6531d396d32e755f13f803c5dd3920323",
+      "unchanged": true
+    },
+    {
+      "repo": "agent-skills",
+      "path": "AGENTS.md",
+      "sha256": "eeba48d8301cb51d78a1d01e3e15844027549ec5fc12f004199580e78cd06c56",
+      "unchanged": true
+    },
+    {
+      "repo": "agent-skills",
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776",
+      "unchanged": true
+    },
+    {
+      "repo": "agent-skills",
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-status.json",
+      "sha256": "3d563b745829dae42c73e3e7abe4abe1fc32d68a6c3730c3b2784bb0114c4978",
+      "unchanged": true
+    },
+    {
+      "repo": "agent-skills",
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-native-binding.json",
+      "sha256": "1d881c6359918cba524fb2dfeebd289674bbb36a6732000524f135236d56c59f",
+      "unchanged": true
+    }
+  ],
+  "lockChecks": [
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-agy.md",
+      "unchanged": true
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-opencode.md",
+      "unchanged": true
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-codex.md",
+      "unchanged": true
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-agy.md",
+      "unchanged": true
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-opencode.md",
+      "unchanged": true
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-codex.md",
+      "unchanged": true
+    }
+  ],
+  "successfulDiscussionAttempts": 9,
+  "statuses": [
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r1-agy-a2",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "gemini-4-hydrogen-xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/r1-agy-input.md",
+      "startedAt": "2026-12-03T08:01:06.644Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:04:44.175Z",
+      "exitCode": 0,
+      "stdoutBytes": 9888
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r1-opencode-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/r1-opencode-input.md",
+      "startedAt": "2026-12-03T07:59:37.241Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:01:32.938Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc5157c03ffeG07o1lJt3jJV4D",
+      "stdoutBytes": 8384
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r1-codex-a1",
+      "cli": "codex",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-cli-routing-meeting/r1-codex-input.md",
+      "startedAt": "2026-12-03T07:59:37.249Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:02:12.821Z",
+      "exitCode": 0,
+      "stdoutBytes": 7240
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r2-agy-a1",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "gemini-4-hydrogen-xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/r2-agy-input.md",
+      "startedAt": "2026-12-03T08:05:17.207Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:08:22.234Z",
+      "exitCode": 0,
+      "stdoutBytes": 9177
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r2-opencode-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/r2-opencode-input.md",
+      "startedAt": "2026-12-03T08:05:17.212Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:07:42.892Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc5104c0cffekH7jElyzyHs27s",
+      "stdoutBytes": 8420
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "r2-codex-a1",
+      "cli": "codex",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-cli-routing-meeting/r2-codex-input.md",
+      "startedAt": "2026-12-03T08:05:17.205Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:07:45.016Z",
+      "exitCode": 0,
+      "stdoutBytes": 7440
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "close-agy-a1",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "gemini-4-hydrogen-xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/close-agy-input.md",
+      "startedAt": "2026-12-03T08:09:00.798Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:12:11.831Z",
+      "exitCode": 0,
+      "stdoutBytes": 6362
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "close-opencode-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-cli-routing-meeting/close-opencode-input.md",
+      "startedAt": "2026-12-03T08:09:00.758Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:10:32.437Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc50ce2b3ffeVBqlWdgaTbqv4N",
+      "stdoutBytes": 6418
+    },
+    {
+      "task": "CLI-ROUTING-MEETING-20261203",
+      "attempt": "close-codex-a1",
+      "cli": "codex",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-cli-routing-meeting/close-codex-input.md",
+      "startedAt": "2026-12-03T08:09:00.747Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T08:10:43.607Z",
+      "exitCode": 0,
+      "stdoutBytes": 5544
+    }
+  ],
+  "opencodeNativeBindings": [
+    {
+      "observedAt": "2026-12-03T08:01:33.123Z",
+      "sessionID": "ses_dc5157c03ffeG07o1lJt3jJV4D",
+      "model": {
+        "id": "gpt-6.1-sol",
+        "providerID": "9router",
+        "variant": "xhigh"
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1796284777819,
+        "updated": 1796284892890,
+        "busy": 1796284777918,
+        "idle": 1796284892897,
+        "archived": 1796284777872
+      },
+      "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+    },
+    {
+      "observedAt": "2026-12-03T08:07:43.077Z",
+      "sessionID": "ses_dc5104c0cffekH7jElyzyHs27s",
+      "model": {
+        "id": "gpt-6.1-sol",
+        "providerID": "9router",
+        "variant": "xhigh"
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1796285117431,
+        "updated": 1796285262848,
+        "busy": 1796285117458,
+        "idle": 1796285262854,
+        "archived": 1796285117437
+      },
+      "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+    },
+    {
+      "observedAt": "2026-12-03T08:10:32.621Z",
+      "sessionID": "ses_dc50ce2b3ffeVBqlWdgaTbqv4N",
+      "model": {
+        "id": "gpt-6.1-sol",
+        "providerID": "9router",
+        "variant": "xhigh"
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1796285341008,
+        "updated": 1796285432396,
+        "busy": 1796285341034,
+        "idle": 1796285432402,
+        "archived": 1796285341016
+      },
+      "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+    }
+  ],
+  "initialAgyConflict": {
+    "task": "CLI-ROUTING-MEETING-20261203",
+    "attempt": "r1-agy-a1",
+    "cli": "agy",
+    "requestedEffort": "xhigh",
+    "requestedModel": "gemini-4-hydrogen-high",
+    "input": "reports/2026-12-03-cli-routing-meeting/r1-agy-input.md",
+    "startedAt": "2026-12-03T07:59:37.247Z",
+    "state": "Failed",
+    "finishedAt": "2026-12-03T07:59:41.043Z",
+    "exitCode": 1,
+    "stdoutBytes": 371
+  },
+  "closureChecks": [
+    {
+      "author": "agy",
+      "comment": "OPENCODE-R2-01",
+      "responsePresent": true
+    },
+    {
+      "author": "agy",
+      "comment": "OPENCODE-R2-02",
+      "responsePresent": true
+    },
+    {
+      "author": "agy",
+      "comment": "OPENCODE-R2-03",
+      "responsePresent": true
+    },
+    {
+      "author": "agy",
+      "comment": "CODEX-R2-02",
+      "responsePresent": true
+    },
+    {
+      "author": "agy",
+      "comment": "CODEX-R2-04",
+      "responsePresent": true
+    },
+    {
+      "author": "agy",
+      "comment": "CODEX-R2-05",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "AGY-R2-01",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "AGY-R2-02",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "AGY-R2-03",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "CODEX-R2-01",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "CODEX-R2-03",
+      "responsePresent": true
+    },
+    {
+      "author": "opencode",
+      "comment": "CODEX-R2-06",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "AGY-R2-04",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "AGY-R2-05",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "AGY-R2-06",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "OPENCODE-R2-04",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "OPENCODE-R2-05",
+      "responsePresent": true
+    },
+    {
+      "author": "codex",
+      "comment": "OPENCODE-R2-06",
+      "responsePresent": true
+    }
+  ],
+  "reportLinks": [
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/baseline.json",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/runtime-observations.json",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/current-routing-probe.json",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r1-agy.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r1-opencode.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r1-codex.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r2-agy.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r2-opencode.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/r2-codex.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/close-agy.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/close-opencode.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/close-codex.md",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/verification.json",
+      "valid": true
+    },
+    {
+      "target": "reports/2026-12-03-cli-routing-meeting/artifact-inventory.json",
+      "valid": true
+    }
+  ],
+  "limits": [
+    "PBC production registry/policy not modified; no launcher dispatch via PBC for this meeting",
+    "Meeting AGY variant gemini-4-hydrogen-xhigh with requested effort xhigh accepted; upstream effective inference effort not audited",
+    "OpenCode external reviewer remains disabled in PBC worker registry",
+    "R1 AGY alone saw new variant-conflict observation; all peers received it in R2",
+    "Recommendations and pilot criteria are not human approval, runtime acceptance or rollout",
+    "No commit/push or edits to prior WP01-04 artifact/source"
+  ]
+}

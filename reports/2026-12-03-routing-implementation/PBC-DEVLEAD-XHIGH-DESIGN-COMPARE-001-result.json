@@ -1,0 +1,112 @@
+{
+  "id": "PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-001",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "variant": "xhigh",
+  "exit": 1,
+  "state": "Failed",
+  "binding": {
+    "ownerRole": "dev_lead",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "changedFiles": [
+    "docs/development/evidence/2026-12-03-devlead-xhigh.md"
+  ],
+  "nativeDuration": 66.1956463,
+  "nativeUsage": {
+    "input_tokens": 31171,
+    "output_tokens": 12295,
+    "thinking_tokens": 11304,
+    "cache_read_tokens": 45404,
+    "total_tokens": 43466
+  },
+  "actual": {
+    "sourceSpec": "NEUTRAL-COPY-1@1",
+    "requirements": [
+      {
+        "id": "R1",
+        "criterion": "The source name must end in .txt, case sensitive."
+      },
+      {
+        "id": "R2",
+        "criterion": "Size in bytes must be an integer from 0 to 4096 inclusive."
+      },
+      {
+        "id": "R3",
+        "criterion": "Symbolic links are rejected."
+      },
+      {
+        "id": "R4",
+        "criterion": "An existing destination is rejected; no overwrite."
+      }
+    ],
+    "cases": [
+      {
+        "id": "Q1",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q2",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q3",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q4",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q5",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q6",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q7",
+        "expected": "Rejected"
+      }
+    ],
+    "handoff": [
+      {
+        "role": "pm",
+        "work": "Manage readiness and human authorization gates before any future implementation of NEUTRAL-COPY-1@1 is permitted, preserving implementationAuthorized=false until explicitly approved."
+      },
+      {
+        "role": "qa",
+        "work": "Design independent test specifications, boundary/negative datasets, and expected Accepted/Rejected outcomes traced directly to R1-R4 and Q1-Q7 without adding unstated rules."
+      },
+      {
+        "role": "backend",
+        "work": "Only after explicit implementation authorization, implement the copy validation and non-overwrite behavior enforcing R1-R4 for NEUTRAL-COPY-1@1 without adding unapproved business policies."
+      },
+      {
+        "role": "security",
+        "work": "Review the future authorized design and candidate implementation against R1-R4 safety boundaries, focusing on symlink rejection (R3), no-overwrite enforcement (R4), and strict extension/integer-range checks (R1-R2)."
+      },
+      {
+        "role": "qc",
+        "work": "Perform independent read-only verification in a separate run/process on the authorized candidate against R1-R4 and Q1-Q7, judging correctness and reporting reproducible Passed/Failed/Not Run evidence."
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Design-only delivery handoff derived in read-only mode solely from .local/tasks/neutral-copy-design.json (NEUTRAL-COPY-1@1); no other codebase files were read or modified.",
+      "implementationAuthorized is false; no application code, tests, file writes, terminal commands, commits, or runtime copy executions were performed.",
+      "Source rules R1-R4 and cases Q1-Q7 are preserved without inventing extra business policies or unstated operational assumptions (such as error message formats, source existence/readability rules, path vs filename parsing, or concurrency handling).",
+      "No task dispatch, delegation, or approval questions were executed; independent QC verification is required to judge correctness, and the task remains in Review without self-acceptance as Done."
+    ]
+  },
+  "verification": "Pending independent grading; process success is not quality acceptance"
+}

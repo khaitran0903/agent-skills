@@ -1,0 +1,19 @@
+{
+  "task": "CLI-ROUTING-MEETING-20261203",
+  "observedAt": "2026-12-03T08:01:06.565Z",
+  "pbcRequestedLeadXhigh": "EFFORT_INVALID",
+  "agyHighVariantWithXhigh": {
+    "state": "FailedBeforeInference",
+    "exit": 1,
+    "numTurns": 0,
+    "error": "gemini-4-hydrogen-high conflicts with --effort=xhigh"
+  },
+  "advertisedSameFamilyVariants": [
+    "gemini-4-hydrogen-high",
+    "gemini-4-hydrogen-xhigh",
+    "gemini-4-hydrogen-medium",
+    "gemini-4-hydrogen-low"
+  ],
+  "selectedMeetingVariant": "gemini-4-hydrogen-xhigh",
+  "productionPbcModified": false
+}

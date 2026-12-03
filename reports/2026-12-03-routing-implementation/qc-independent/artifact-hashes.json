@@ -1,0 +1,112 @@
+{
+  "files": [
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/m4-corrected-handoff.json",
+      "sha256": "d48f2eb52733fbd6cb19cf61eb5762ab16602a2c93db03ca177db5795d61367a"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001-result.json",
+      "sha256": "aef7027c40a7681df9598adb731b9fa62609ed15c0969ea25b305e0e610fb475"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-result.json",
+      "sha256": "31c6358c42266c2abdc2b2ec620ba08839eb0cc4aec52be29bb8f3876b5471a4"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-001-result.json",
+      "sha256": "a2ca789f7554e4099c70c39de53f6fcfe2fb95e5ae9ef1025e0f9403e688ad1b"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-002-result.json",
+      "sha256": "aaf7345fa428d7ab2c3abe05eae02e912c1552a109eccc7d2a55ea6a5ab9890c"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-QA-DESIGN-PILOT-001-result.json",
+      "sha256": "cb0bbef07ece92d3695bb49ab95f32b58a539068a7efe974616de7ec18380b76"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/candidate-1-independent-suite-observation.json",
+      "sha256": "475d19c79c42e8723eba9a6b9b6950fa6e0abad4e84ea6d78dd121af088d8814"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/candidate-1-negative-control-observation.json",
+      "sha256": "eaf82475d05d412d8824a0fc15aba825694ddaf7b63f6dc7a41d900093c7a037"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/candidate-1-routing-suite-observation.json",
+      "sha256": "7268d1f013c98eb59a4b02fea1d449780d92aafae00b21fad095cb6b5ec23d88"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/dependencies-start.json",
+      "sha256": "48b1c87fa76030d64845a94d238d115f2d7fb91e47dff65cf81f3b16e4ae0108"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/final-test-summary.json",
+      "sha256": "f714a482c41e631876d2c6e0b2717dc701003c5e53f46249378058991ebf75bc"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-routing.test.mjs",
+      "sha256": "c0eed47cba0bfad4fd86359678177746e605e0a46ff8199598b093a5aa493cd3"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/independent-suite-observation.json",
+      "sha256": "7d8cb148b535aa262ad4a00ef342b9e28bab19a0452c456beb72a7727ccd6633"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-expected-v1.json",
+      "sha256": "7cd7802428c07cec5a625fd96ccadcf7efedbfa632463d3b4f427335628640ed"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-grading-v1.json",
+      "sha256": "df136077acc17700c0ad5ad9f7bcfd98a560d053b1f0c83537573fadad657115"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-lock-manifest-v1.json",
+      "sha256": "393e110bb31812b2131c978ba912cb7afbb5606641836cb2159b9b67fa0fa417"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-rubric-v1.json",
+      "sha256": "b79a49e8b85a685d453aa25c7a22ac0ce28625913544aa77c89fb927f9c7bb87"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-neutral-fixture-v1.json",
+      "sha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/negative-control-observation.json",
+      "sha256": "6fb04b7d7f753733f3b4000ed814fbe6e929b8ef1a20b4a36d3d33ee98a05d5b"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/publication-redaction-note.json",
+      "sha256": "3598f6e13b9d07024113009bfc6c6b262aab53367803b1d75477e52573b1cbfb"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/report.md",
+      "sha256": "cdd5f0295c1ded514c567e19c82ec9bb1de2efc1d011f86ebd00baf2c4781896"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/routing-suite-observation.json",
+      "sha256": "0e41d889652d44885a9e183404aca5952ac47be6d38f2768d526cef308a134eb"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/run-independent-qc.mjs",
+      "sha256": "a1cf1289c4b37dcd6080c432dbf02ca8c31c093d5dc6e9d5fc0f24e15993f828"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/snapshot-final-after.json",
+      "sha256": "0dfb45dc333e7e1c045b8d6650bd93977860cadc4e89133499296dc46470c495"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/snapshot-final-before.json",
+      "sha256": "6d4d889222cf1771c0733a764f4c10c56dda44ca31ae1f9e35cd4d08c69f26ea"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/snapshot-retest.json",
+      "sha256": "28f21368337741dc7ee5b2b1f4965f0e9a0c1383c047ce9feca5d45841ffbfeb"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/snapshot-start.json",
+      "sha256": "32ffaa44dd2cb847d1ec50b02847d7af10d53a5db9e3b45f56948171f33399d1"
+    }
+  ]
+}

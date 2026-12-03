@@ -1,0 +1,117 @@
+{
+  "checks": [
+    {
+      "check": "validator",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.359,
+      "evidence": "reports/2026-12-03-implementation/validator.log"
+    },
+    {
+      "check": "unittest",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 39.031,
+      "evidence": "reports/2026-12-03-implementation/unittest.log"
+    },
+    {
+      "check": "coordinator-intake-quick-validate",
+      "passed": true,
+      "seconds": 0.125
+    },
+    {
+      "check": "delivery-planning-quick-validate",
+      "passed": true,
+      "seconds": 0.11
+    },
+    {
+      "check": "release-metadata",
+      "passed": true,
+      "release": "0.7.0",
+      "packages": 15
+    },
+    {
+      "check": "pilot-baseline-install",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.265,
+      "evidence": "reports/2026-12-03-implementation/pilot-baseline-install.log"
+    },
+    {
+      "check": "pilot-dirty-source-rejected",
+      "exit": 1,
+      "expected_exit": 1,
+      "passed": true,
+      "seconds": 0.235,
+      "evidence": "reports/2026-12-03-implementation/pilot-dirty-source-rejected.log"
+    },
+    {
+      "check": "pilot-preview",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-preview.log"
+    },
+    {
+      "check": "pilot-partial-upgrade",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.25,
+      "evidence": "reports/2026-12-03-implementation/pilot-partial-upgrade.log"
+    },
+    {
+      "check": "pilot-both-upgrade",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.281,
+      "evidence": "reports/2026-12-03-implementation/pilot-both-upgrade.log"
+    },
+    {
+      "check": "pilot-local-edit-rejected",
+      "exit": 1,
+      "expected_exit": 1,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-local-edit-rejected.log"
+    },
+    {
+      "check": "pilot-rollback",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-rollback.log"
+    },
+    {
+      "check": "pilot-recovery-positive",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.312,
+      "evidence": "reports/2026-12-03-implementation/pilot-recovery-positive.log"
+    },
+    {
+      "check": "injected-write-and-recovery",
+      "passed": true,
+      "layer": "I-tool",
+      "observed": "Second package write failed after first succeeded; restored baseline files+lock, then real sync succeeded with expected exact hashes",
+      "fixture_baseline_commit": "bb5cba10e1ceb6b51d5c7d0c1c74317a774bab7f",
+      "fixture_candidate_commit": "2199f1514409b63b232bae417013b844e9c4e3b6",
+      "limits": "Isolated filesystem injection, not power-loss, concurrency or router recovery"
+    },
+    {
+      "check": "scratch-cleanup",
+      "passed": true,
+      "location": "OS temporary directory outside .codex; removed by TemporaryDirectory"
+    }
+  ],
+  "limits": [
+    "No ITS/PBC/UND runtime or native router recovery pilot"
+  ]
+}

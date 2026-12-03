@@ -1,0 +1,18 @@
+{
+  "observedAt": "2026-12-03T08:01:33.123Z",
+  "sessionID": "ses_dc5157c03ffeG07o1lJt3jJV4D",
+  "model": {
+    "id": "gpt-6.1-sol",
+    "providerID": "9router",
+    "variant": "xhigh"
+  },
+  "outcome": "succeeded",
+  "time": {
+    "created": 1796284777819,
+    "updated": 1796284892890,
+    "busy": 1796284777918,
+    "idle": 1796284892897,
+    "archived": 1796284777872
+  },
+  "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+}

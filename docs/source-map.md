@@ -87,3 +87,9 @@ Biên tập theo yêu cầu trực tiếp của chủ dự án ngày 30/11/2026 
 Bảy package workflow/governance lên 2.0.0: phân quyền theo policy, approval trước side effect, nguồn revision theo candidate, triage/root issue và tách verdict/acceptance. Coordinator sở hữu reference policy/interface; mockup sở hữu manifest/checklist; QC sở hữu reference retest. Không có reference bắt buộc vượt package.
 
 Các lệnh/role/model, named approvers, ledger implementation và runtime capability do dự án sở hữu. Migration/compatibility ghi tại [governance adoption](governance-adoption.md). Pilot lịch sử không tự chứng minh version mới; snapshot/manifest và attribution giữ nguyên.
+
+## Bổ sung phối hợp 0.7.0
+
+Nguồn yêu cầu: Owner giao chuẩn hóa phối hợp vai trò theo vòng lặp, sau đó đồng ý triển khai WP01–04. [Đề xuất](../reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md) và [biên bản](../reports/2026-12-03-bien-ban-phoi-hop.md) là hồ sơ thiết kế, không phải snapshot bên thứ ba mới.
+
+Coordinator 2.1.0 sở hữu iterative-collaboration/1: chọn luồng/coverage, khóa/phản biện/disposition, ledger events và hiệu lực revision. Planning 2.1.0 sở hữu plan-handoff/1 và kế hoạch độc lập; không phụ thuộc sibling/docs khi cài riêng. Không đổi QA/QC vì expected/triage/retest hiện có đủ cho delta; không đổi sync/evidence schema, nguồn lịch sử hoặc attribution. Runtime/ngưỡng/quyền/nghiệp vụ ở dự án.

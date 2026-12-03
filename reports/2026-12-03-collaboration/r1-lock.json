@@ -1,0 +1,15 @@
+{
+  "round": "r1",
+  "lockedAt": "2026-12-03T05:28:53.784Z",
+  "mode": "Degraded two-CLI review: OpenCode authentication failed, no substitute claimed",
+  "artifacts": [
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy.md",
+      "sha256": "52a0da6414eee23c2eb4710a0d4e10dc39fc817660347a92c29756d782ed831b"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex.md",
+      "sha256": "f329870d7bffed1c86547ecc66e5b8defa930419ee6311a8618ac540e9ae046a"
+    }
+  ]
+}

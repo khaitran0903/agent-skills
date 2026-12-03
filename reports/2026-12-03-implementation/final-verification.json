@@ -1,0 +1,777 @@
+{
+  "task": "IMPLEMENT-COLLAB-070",
+  "recordedAt": "2026-12-03T07:13:03.693Z",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "release": "0.7.0",
+  "sourceFiles": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e6286bc59ed4385cc3d0eabf8d027cb71f5f2dd4872c46a3a6dc63ee3485fb88",
+      "matchesReviewed": true
+    },
+    {
+      "path": "README.md",
+      "sha256": "e9610488ec28ff12e1d9a1255eec3b81867e3e8823229c8a9dda9788378f6bdf",
+      "matchesReviewed": true
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "564eacbe70acd7c3cce2e37dc97808f0bae49adca26523b8e55ed4661a8f71eb",
+      "matchesReviewed": true
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "sha256": "9b876e83c0a90fb3b54de3e848afd498f4c46ef6d7858a6bba43a237f9f929c2",
+      "matchesReviewed": true
+    },
+    {
+      "path": "docs/onboarding-checklist.md",
+      "sha256": "1fc01697169e27c0a7e9236445907c8a89d24cbaa9361f6e68a79072a22dc9b9",
+      "matchesReviewed": true
+    },
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "85c7cbb2da37a0053a5673bda7d6d5cad4dd80b1cdcffc62ca8785401ad2af25",
+      "matchesReviewed": true
+    },
+    {
+      "path": "docs/source-map.md",
+      "sha256": "d23290d69b3187027269087477e83e196c287f874fc6b20b51656084706306c2",
+      "matchesReviewed": true
+    },
+    {
+      "path": "profiles/project-template.md",
+      "sha256": "c54c48d2dc1161186f92795982017a774460323cba9d857b4963a9f8a08bdfbb",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878",
+      "matchesReviewed": true
+    },
+    {
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "eb3b179e17b5abd4e0d7826ee8cd06d1ffd4973180aa39492ce242535910e8dc",
+      "matchesReviewed": true
+    }
+  ],
+  "packageBytesMatchReviewed": true,
+  "checks": [
+    {
+      "check": "validator",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.359,
+      "evidence": "reports/2026-12-03-implementation/validator.log"
+    },
+    {
+      "check": "unittest",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 39.031,
+      "evidence": "reports/2026-12-03-implementation/unittest.log"
+    },
+    {
+      "check": "coordinator-intake-quick-validate",
+      "passed": true,
+      "seconds": 0.125
+    },
+    {
+      "check": "delivery-planning-quick-validate",
+      "passed": true,
+      "seconds": 0.11
+    },
+    {
+      "check": "release-metadata",
+      "passed": true,
+      "release": "0.7.0",
+      "packages": 15
+    },
+    {
+      "check": "pilot-baseline-install",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.265,
+      "evidence": "reports/2026-12-03-implementation/pilot-baseline-install.log"
+    },
+    {
+      "check": "pilot-dirty-source-rejected",
+      "exit": 1,
+      "expected_exit": 1,
+      "passed": true,
+      "seconds": 0.235,
+      "evidence": "reports/2026-12-03-implementation/pilot-dirty-source-rejected.log"
+    },
+    {
+      "check": "pilot-preview",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-preview.log"
+    },
+    {
+      "check": "pilot-partial-upgrade",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.25,
+      "evidence": "reports/2026-12-03-implementation/pilot-partial-upgrade.log"
+    },
+    {
+      "check": "pilot-both-upgrade",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.281,
+      "evidence": "reports/2026-12-03-implementation/pilot-both-upgrade.log"
+    },
+    {
+      "check": "pilot-local-edit-rejected",
+      "exit": 1,
+      "expected_exit": 1,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-local-edit-rejected.log"
+    },
+    {
+      "check": "pilot-rollback",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.266,
+      "evidence": "reports/2026-12-03-implementation/pilot-rollback.log"
+    },
+    {
+      "check": "pilot-recovery-positive",
+      "exit": 0,
+      "expected_exit": 0,
+      "passed": true,
+      "seconds": 0.312,
+      "evidence": "reports/2026-12-03-implementation/pilot-recovery-positive.log"
+    },
+    {
+      "check": "injected-write-and-recovery",
+      "passed": true,
+      "layer": "I-tool",
+      "observed": "Second package write failed after first succeeded; restored baseline files+lock, then real sync succeeded with expected exact hashes",
+      "fixture_baseline_commit": "bb5cba10e1ceb6b51d5c7d0c1c74317a774bab7f",
+      "fixture_candidate_commit": "2199f1514409b63b232bae417013b844e9c4e3b6",
+      "limits": "Isolated filesystem injection, not power-loss, concurrency or router recovery"
+    },
+    {
+      "check": "scratch-cleanup",
+      "passed": true,
+      "location": "OS temporary directory outside .codex; removed by TemporaryDirectory"
+    },
+    {
+      "check": "delta-validator",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-validator.log"
+    },
+    {
+      "check": "delta-coordinator-intake-quick-validate",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-coordinator-intake-quick-validate.log"
+    },
+    {
+      "check": "delta-delivery-planning-quick-validate",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-delivery-planning-quick-validate.log"
+    },
+    {
+      "check": "delta-readme-preview",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-readme-preview.log"
+    },
+    {
+      "check": "delta-install-coordinator-intake",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-install-coordinator-intake.log"
+    },
+    {
+      "check": "delta-install-delivery-planning",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-install-delivery-planning.log"
+    },
+    {
+      "check": "delta-readme-and-isolated-byte-assertions",
+      "passed": true,
+      "observed": "README preview matches actual stdout; both final packages installed alone with exact source and lock hashes; no sibling/docs/profile dependency"
+    }
+  ],
+  "reviewOutcomes": [
+    {
+      "task": "IMPLEMENT-COLLAB-070",
+      "attempt": "opencode-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-implementation/candidate-1/opencode-input.md",
+      "startedAt": "2026-12-03T06:59:44.872Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T07:01:34.109Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc54c4cb0ffe9gP11NHC6djK9u",
+      "stdoutBytes": 6569
+    },
+    {
+      "task": "IMPLEMENT-COLLAB-070",
+      "attempt": "agy-a1",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-implementation/candidate-1/agy-input.md",
+      "startedAt": "2026-12-03T06:59:44.889Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T07:05:03.810Z",
+      "exitCode": 0,
+      "stdoutBytes": 12473
+    },
+    {
+      "task": "IMPLEMENT-COLLAB-070",
+      "attempt": "opencode-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-implementation/candidate-2/opencode-input.md",
+      "startedAt": "2026-12-03T07:06:56.309Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T07:07:44.713Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc545b777fferGrEyFv9pD1rFh",
+      "stdoutBytes": 4752
+    },
+    {
+      "task": "IMPLEMENT-COLLAB-070",
+      "attempt": "agy-a1",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-implementation/candidate-2/agy-input.md",
+      "startedAt": "2026-12-03T07:06:56.313Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T07:09:28.007Z",
+      "exitCode": 0,
+      "stdoutBytes": 5199
+    }
+  ],
+  "independentQC": {
+    "verdict": "Passed_in_defined_scope",
+    "scenarioCount": 20,
+    "decisionAssertions": 140,
+    "packageHashesMatchLock": true,
+    "limits": [
+      "Scenario outputs are independent agent interpretations of fictional facts, then manually recorded as decisions; not an isolated second model run.",
+      "The verifier checks those saved decisions and bytes, not semantic reasoning or a live router.",
+      "Old/new compatibility is source-level and handoff interpretation, not real adapter integration.",
+      "Runtime dispatch/status/cancel/recovery/sync/rollback and long-term effectiveness are Not Run.",
+      "No human acceptance, merge, deployment or rollout authorization is established."
+    ]
+  },
+  "linkChecks": [
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "skills/coordinator-intake/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "skills/delivery-planning/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "skills/delivery-planning/references/plan-handoff.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-1/manifest.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-1/opencode-review.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-1/agy-review.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-2/manifest.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-2/opencode-review.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-2/agy-review.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/qc-independent/report.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/qc-independent/results.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/checks.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/unittest.log",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/delta-checks.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/candidate-2/manifest.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/implementation.patch",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/final-verification.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-collaboration-implementation.md",
+      "to": "reports/2026-12-03-implementation/artifact-inventory.json",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "catalog.json",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "profiles",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "sources/README.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "tools/skills.py",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/update-workflow.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/coordinator-intake/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/change-approval/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/ba-mockup-review/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/requirements-analysis/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/delivery-planning/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/qa-test-design/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/qc-independent-verification/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/user-documentation/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/dotnet-clean-architecture/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/react-typescript-vite/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/staging-review-ux/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/office-import-export/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/ui-design-system/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/application-security/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/platform-release/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/source-map.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "profiles/und.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/office-import-export/references/fixture-contract.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "skills/qc-independent-verification/references/evidence-contract.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/evidence-pilot.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/onboarding-checklist.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "reports/2026-12-03-collaboration-implementation.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/update-workflow.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "profiles/project-template.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "CONTRIBUTING.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "CHANGELOG.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "docs/roadmap.md",
+      "valid": true
+    },
+    {
+      "from": "README.md",
+      "to": "THIRD_PARTY_NOTICES.md",
+      "valid": true
+    },
+    {
+      "from": "CHANGELOG.md",
+      "to": "reports/2026-12-03-collaboration-implementation.md",
+      "valid": true
+    },
+    {
+      "from": "CHANGELOG.md",
+      "to": "reports/2026-12-01-remediation-result.md",
+      "valid": true
+    },
+    {
+      "from": "CHANGELOG.md",
+      "to": "reports/2026-11-30-pm-codex-review.md",
+      "valid": true
+    },
+    {
+      "from": "docs/governance-adoption.md",
+      "to": "reports/2026-12-03-collaboration-implementation.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "profiles/project-template.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "docs/update-workflow.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "docs/source-map.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "docs/roadmap.md",
+      "valid": true
+    },
+    {
+      "from": "docs/onboarding-checklist.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "reports/2026-12-01-remediation-result.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "reports/2026-11-30-pm-codex-review.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "docs/onboarding-checklist.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "docs/pilot-pbc-delivery-planning-result.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "reports/2026-12-03-collaboration-implementation.md",
+      "valid": true
+    },
+    {
+      "from": "docs/roadmap.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "sources/manifest.json",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "THIRD_PARTY_NOTICES.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/react-typescript-vite/references/form-ergonomics.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/staging-review-ux/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/office-import-export/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/office-import-export/references/fixture-contract.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/dotnet-clean-architecture/references/efcore-dapper-hybrid.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/qc-independent-verification/references/runner-reliability.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "profiles/und.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "sources/its/.agents/skills/its-employment-business-analysis/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "sources/its/.agents/skills/its-survey-data-reporting/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "sources/its/.agents/skills/its-survey-data-reporting/references/metric-specification.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "THIRD_PARTY_NOTICES.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/qa-test-design/references/acceptance-inventory.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "skills/qc-independent-verification/references/evidence-contract.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "docs/evidence-pilot.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "docs/source-map.md",
+      "to": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "profiles/project-template.md",
+      "to": "docs/governance-adoption.md",
+      "valid": true
+    }
+  ],
+  "unchangedScopes": [
+    "sources",
+    "tools",
+    "tests",
+    "skills/qa-test-design",
+    "skills/qc-independent-verification",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "limits": [
+    "No ITS/PBC/UND runtime, router persistence/restart/concurrency or rollout",
+    "No commit/push/tag in canonical repository; isolated fixture commits only",
+    "Independent QC report has its own locked artifact/hash",
+    "Owner acceptance remains separate from AI review/QC"
+  ]
+}

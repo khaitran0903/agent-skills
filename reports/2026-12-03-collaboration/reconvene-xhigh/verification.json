@@ -1,0 +1,599 @@
+{
+  "task": "COLLAB-20261203-RECONVENE",
+  "verifiedAt": "2026-12-03T06:32:43.249Z",
+  "timezone": "Asia/Bangkok",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "source": [
+    {
+      "path": "AGENTS.md",
+      "unchanged": true
+    },
+    {
+      "path": "README.md",
+      "unchanged": true
+    },
+    {
+      "path": "catalog.json",
+      "unchanged": true
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/qa-test-design/SKILL.md",
+      "unchanged": true
+    },
+    {
+      "path": "skills/qc-independent-verification/references/resolution-loop.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/roadmap.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "unchanged": true
+    },
+    {
+      "path": "profiles/project-template.md",
+      "unchanged": true
+    },
+    {
+      "path": "tools/skills.py",
+      "unchanged": true
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "unchanged": true
+    },
+    {
+      "path": "docs/update-workflow.md",
+      "unchanged": true
+    }
+  ],
+  "historical": [
+    {
+      "path": "reports/2026-12-03-collaboration/README.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/attempt-corrections.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/baseline.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/diagnostic-minimization.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/extract-and-prepare.cjs",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/finalize-evidence.cjs",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/opencode-reconciliation.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/prepare-closure.cjs",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/prepare-collaboration.cjs",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy-previous-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-agy.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex-previous-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-codex.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-lock.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-opencode-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-opencode-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-opencode-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r1-opencode-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-agy-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-agy-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-agy-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-agy-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-agy.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-agy-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-agy-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-agy-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-agy-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-agy.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-codex-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-codex-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-codex-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-codex-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-close-codex.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-codex-input.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-codex-status.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-codex-stderr.log",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-codex-stdout.jsonl",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/r2-codex.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/run-collaboration-cli.cjs",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/source-snapshot.md",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration/verification.json",
+      "unchanged": true,
+      "comparison": "original artifact"
+    },
+    {
+      "path": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "unchanged": true,
+      "comparison": "frozen pre-reconvene copy"
+    },
+    {
+      "path": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "unchanged": true,
+      "comparison": "frozen pre-reconvene copy"
+    }
+  ],
+  "technicalReviewLock": true,
+  "reportLinks": [
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/baseline.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/baseline.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "skills/coordinator-intake/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "skills/coordinator-intake/references/project-policy.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "skills/coordinator-intake/references/ruflo-interface.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "skills/delivery-planning/SKILL.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "skills/qc-independent-verification/references/resolution-loop.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "docs/roadmap.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "tools/skills.py",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "docs/update-workflow.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/baseline.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/source-snapshot.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r1-lock.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r1-agy.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r1-codex.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r2-agy.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r2-codex.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r2-close-agy.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/r2-close-codex.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/opencode-reconciliation.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/baseline.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-native-binding.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-lock.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close.md",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/verification.json",
+      "valid": true
+    },
+    {
+      "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "target": "reports/2026-12-03-collaboration/reconvene-xhigh/artifact-inventory.json",
+      "valid": true
+    }
+  ],
+  "statuses": [
+    {
+      "task": "COLLAB-20261203-RECONVENE",
+      "attempt": "opencode-v1-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-v1-input.md",
+      "startedAt": "2026-12-03T06:19:32.055Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T06:23:41.081Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc5711ddcffeFLk6WpsnUwcpCU",
+      "stdoutBytes": 10573
+    },
+    {
+      "task": "COLLAB-20261203-RECONVENE",
+      "attempt": "agy-cross-a1",
+      "cli": "agy",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-input.md",
+      "startedAt": "2026-12-03T06:24:43.277Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T06:28:51.312Z",
+      "exitCode": 0,
+      "stdoutBytes": 8213
+    },
+    {
+      "task": "COLLAB-20261203-RECONVENE",
+      "attempt": "codex-cross-a1",
+      "cli": "codex",
+      "requestedEffort": "xhigh",
+      "requestedModel": "existing model; effort override only",
+      "input": "reports/2026-12-03-collaboration/reconvene-xhigh/codex-cross-input.md",
+      "startedAt": "2026-12-03T06:24:43.308Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T06:26:51.129Z",
+      "exitCode": 0,
+      "stdoutBytes": 7267
+    },
+    {
+      "task": "COLLAB-20261203-RECONVENE",
+      "attempt": "opencode-close-a1",
+      "cli": "opencode",
+      "requestedEffort": "xhigh",
+      "requestedModel": "9router/gpt-6.1-sol#xhigh",
+      "input": "reports/2026-12-03-collaboration/reconvene-xhigh/opencode-close-input.md",
+      "startedAt": "2026-12-03T06:29:44.119Z",
+      "state": "Succeeded",
+      "finishedAt": "2026-12-03T06:30:59.940Z",
+      "exitCode": 0,
+      "sessionID": "ses_dc567c6f9ffeB4bt6I4ErPleFp",
+      "stdoutBytes": 8610
+    }
+  ],
+  "nativeBindings": [
+    {
+      "observedAt": "2026-12-03T06:23:41.283Z",
+      "sessionID": "ses_dc5711ddcffeFLk6WpsnUwcpCU",
+      "model": {
+        "id": "gpt-6.1-sol",
+        "providerID": "9router",
+        "variant": "xhigh"
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1796278772501,
+        "updated": 1796279021031,
+        "busy": 1796278772539,
+        "idle": 1796279021038,
+        "viewed": 1796279021038,
+        "archived": 1796278772513
+      },
+      "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+    },
+    {
+      "observedAt": "2026-12-03T06:31:00.142Z",
+      "sessionID": "ses_dc567c6f9ffeB4bt6I4ErPleFp",
+      "model": {
+        "id": "gpt-6.1-sol",
+        "providerID": "9router",
+        "variant": "xhigh"
+      },
+      "outcome": "succeeded",
+      "time": {
+        "created": 1796279384331,
+        "updated": 1796279459896,
+        "busy": 1796279384356,
+        "idle": 1796279459902,
+        "archived": 1796279384339
+      },
+      "limits": "Session metadata proves selected binding/variant; backend inference parameters not independently audited"
+    }
+  ],
+  "trackedSourceUnchanged": true,
+  "limits": [
+    "Supplemental technical review after proposal synthesis; not three blind simultaneous reviews",
+    "Native session/message metadata confirms selected xhigh; backend parameters not audited",
+    "No package implementation, sync, application runtime pilot or Owner acceptance",
+    "Final editorial corrections checked by coordinator, not another full review round"
+  ]
+}

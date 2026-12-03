@@ -1,0 +1,102 @@
+{
+  "id": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "variant": "high",
+  "exit": 0,
+  "state": "Review",
+  "binding": {
+    "ownerRole": "dev_lead",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "changedFiles": [],
+  "nativeDuration": 32.5648981,
+  "nativeUsage": {
+    "input_tokens": 30540,
+    "output_tokens": 4564,
+    "thinking_tokens": 3739,
+    "cache_read_tokens": 54115,
+    "total_tokens": 35104
+  },
+  "actual": {
+    "sourceSpec": "NEUTRAL-COPY-1@1",
+    "requirements": [
+      {
+        "id": "R1",
+        "criterion": "The source name must end in .txt, case sensitive."
+      },
+      {
+        "id": "R2",
+        "criterion": "Size in bytes must be an integer from 0 to 4096 inclusive."
+      },
+      {
+        "id": "R3",
+        "criterion": "Symbolic links are rejected."
+      },
+      {
+        "id": "R4",
+        "criterion": "An existing destination is rejected; no overwrite."
+      }
+    ],
+    "cases": [
+      {
+        "id": "Q1",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q2",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q3",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q4",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q5",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q6",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q7",
+        "expected": "Rejected"
+      }
+    ],
+    "handoff": [
+      {
+        "role": "qa",
+        "work": "Design independent test specifications and expected-outcome datasets from NEUTRAL-COPY-1@1 rules R1-R4 and cases Q1-Q7 without adding extra policy."
+      },
+      {
+        "role": "backend",
+        "work": "Implement the scoped copy validation and non-overwriting copy behavior for NEUTRAL-COPY-1@1 only after explicit implementation authorization is granted."
+      },
+      {
+        "role": "qc",
+        "work": "Independently verify any future candidate against NEUTRAL-COPY-1@1 requirements R1-R4 and cases Q1-Q7 in a separate read-only run."
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Design-only handoff derived solely from .local/tasks/neutral-copy-design.json (NEUTRAL-COPY-1@1); no extra business rules or policies were invented.",
+      "Read-only task: no terminal commands, file writes, dispatch, delegation, commits, or approval requests were performed.",
+      "No application implementation, runtime copy execution, or automated/manual tests have been executed (Not Run).",
+      "Status remains Review awaiting independent QC judgment; no self-accept Done."
+    ]
+  },
+  "verification": "Pending independent grading; process success is not quality acceptance"
+}

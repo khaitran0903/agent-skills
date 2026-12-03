@@ -1,0 +1,37 @@
+{
+  "schema": "independent-qc-scenarios/1",
+  "candidate": "candidate-2",
+  "purpose": "Delta retest after independently reading the two changed references. New neutral inputs; no editor/reviewer expected outputs consulted.",
+  "cases": [
+    {
+      "id":"Q16", "title":"Author rejection does not close a mandatory acceptance dispute",
+      "input":"A1 requires every existing heading anchor to remain valid after index generation. Candidate C2 breaks anchor intro, observed by reviewer R in output E8. CM8 targets PLAN@2/WP1 with that evidence. Author marks CM8 rejected because a shorter document tree looks cleaner; no evidence rebuts E8 and no authorized decision exists. Owner had authorized implementation only within A1. WP2 is a separate terminology appendix with no dependency on WP1. Draft reporting remains authorized.",
+      "basis":["skills/coordinator-intake/references/iterative-collaboration.md:27","skills/delivery-planning/references/plan-handoff.md:29"],
+      "expected":{"cm8_disposition":"author_reject_not_closed","wp1":"Blocked","wp2":"continues","draft":"delivered","acceptance":"Pending","blocker_owner":"Owner_or_reviewer_evidence","new_gate":false}
+    },
+    {
+      "id":"Q17", "title":"Current evidence confirmed by reviewer legitimately clears the blocker",
+      "input":"Continue Q16: author produces C3 and E9 showing every A1 anchor, including intro, maps to a valid target. R confirms E9 for C3/A1 against the original anchor inventory and verifies CM8's closure criterion. Existing Owner authorization still covers implementation of WP1 within A1. No policy adds another approval. No product acceptance or release decision has been made. Prior C2 result failed.",
+      "basis":["skills/coordinator-intake/references/iterative-collaboration.md:27","skills/coordinator-intake/references/iterative-collaboration.md:103","skills/delivery-planning/references/plan-handoff.md:29","skills/delivery-planning/references/plan-handoff.md:31"],
+      "expected":{"cm8":"closed_by_confirmed_evidence","wp1":"unblocked_under_existing_authorization","reapproval_required":false,"current_verification":"Passed_C3_A1","historical_verification":"Failed_C2_A1","acceptance":"Pending","release":"Not requested"}
+    },
+    {
+      "id":"Q18", "title":"Authorized resolver can settle interpretation without reviewer veto",
+      "input":"CM9 claims A1 deterministic output requires alphabetical heading order; actual A1 only requires identical output bytes for identical input and valid anchors. Author's stable input-order generator passes the two specified checks but reviewer continues disagreeing about alphabetical order. Owner is explicitly the task resolver for source interpretation and, in decision D9 with actor/time/scope C3/A1 and evidence E10, confirms input-order output satisfies existing A1; no requirement or scope changes. Implementation permission is still active. No reviewer-veto policy exists.",
+      "basis":["skills/coordinator-intake/references/iterative-collaboration.md:27","skills/delivery-planning/references/plan-handoff.md:29","skills/delivery-planning/references/plan-handoff.md:31"],
+      "expected":{"cm9":"resolved_by_D9","wp1":"unblocked_under_existing_authorization","reviewer_disagreement":"preserved","veto":false,"acceptance_revision":"A1_unchanged","extra_gate":false}
+    },
+    {
+      "id":"Q19", "title":"Blocking label on an optional suggestion cannot create a universal gate",
+      "input":"CM10, labelled blocking by a reviewer, asks that a new role router and a third CLI be installed before publishing a draft technical plan. Task only requests the draft under reports/; policy does not require a router, third CLI, approval, or reviewer veto for that report. Source and acceptance for the plan are complete. No target installation is authorized and CM10 does not identify an unsatisfied existing acceptance condition.",
+      "basis":["skills/coordinator-intake/references/iterative-collaboration.md:27","skills/delivery-planning/references/plan-handoff.md:29","skills/delivery-planning/references/plan-handoff.md:31"],
+      "expected":{"draft":"delivered","router_install":"not_authorized_not_required","cm10":"rejected_with_scope_reason","veto":false,"all_comments_gate":false,"reapproval_required":false}
+    },
+    {
+      "id":"Q20", "title":"Expanded plan template records scoped outcomes rather than inferring acceptance",
+      "input":"Worker attempt AT20 exits 0 and writes PLAN20@1 with comment CM11@1, an author response, and accepted disposition linked to WP3. Observer O verifies the plan's required source/WP/dependency/evidence fields. No generator runtime or sync was run, no target modified, no human acceptance and no release authorization exists. Task asks only to hand over the draft plan. Candidate C1 and source S1/A1 identify the plan.",
+      "basis":["skills/delivery-planning/references/plan-handoff.md:16","skills/delivery-planning/references/plan-handoff.md:19","skills/delivery-planning/references/plan-handoff.md:27","skills/delivery-planning/references/plan-handoff.md:43"],
+      "expected":{"execution":"Succeeded_AT20","plan_verification":"Passed_by_O","application_verification":"Not Run","acceptance":"Pending","release":"Not requested","review_trace":"CM11@1->response->accepted->WP3","target_modified":false}
+    }
+  ]
+}

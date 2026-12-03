@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "PBC/tools/agents/cli.mjs",
+      "sha256": "2532218f83adc61e9b6d997cca3e13a2cc880256cd4918c026b77c9ee1307f9e"
+    },
+    {
+      "path": "PBC/tools/agents/ruflo.mjs",
+      "sha256": "292c957a46caf804af27be746a16a3aacb5a11684adb49d755ca61593cbe8060"
+    },
+    {
+      "path": "PBC/scripts/pbc-agent.cmd",
+      "sha256": "85ff4569b063d8544c0c1c547a12f1f243ce42386d0158689002b08cfccf1e64"
+    },
+    {
+      "path": "PBC/docs/development/agent-orchestration.md",
+      "sha256": "db1e825ed3e4afb92886ccedaa2f91eb5eef3596e7c33dc64d7deb4b43f71547"
+    },
+    {
+      "path": "PBC/AGENTS.md",
+      "sha256": "b9fed96e0f7fe4ee063f3dcae18e6d1c6269a355b41568cfe8ad184fcb738bdc"
+    }
+  ]
+}

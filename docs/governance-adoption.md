@@ -46,3 +46,19 @@ Policy mới hoặc adapter mới phải pilot phần định dùng trong môi t
 Ca cần có theo tác động: cài riêng; báo cáo/draft/feature; thiếu approval; scope ngoài CR; conflict nguồn/revision; Failed với waiver; triage thiếu evidence; restart/counter; timeout sau side effect; ID đồng thời; backup/approver vắng; upgrade một phần/rollback. Smoke thực tế phải xác nhận đúng CLI/runtime/effective binding và source candidate, không chỉ process exit.
 
 Hồ sơ pilot nằm ở docs/profile hoặc report root được dự án chỉ định, có version/hash, task/candidate, tool/runtime, expected/actual/evidence, verdict và giới hạn. Catalog sở hữu version/phân phối, không có boolean pilot toàn cục để suy mọi phiên bản đã kiểm.
+
+## Bổ sung phối hợp 0.7.0
+
+Coordinator/Planning lên 2.1.0; package khác giữ version. Contract ngữ nghĩa iterative-collaboration/1 và đầu ra plan-handoff/1 không phải API native hay schema catalog/lock. Luồng gọn, envelope nền và kế hoạch độc lập không phải nhận metadata điều phối mới. Không đổi sync/evidence helper.
+
+| Tổ hợp | Cách tiếp nhận |
+| --- | --- |
+| Coordinator 2.1 / Planning 2.0 | Giữ WP/source/acceptance cũ; caller quản lý review/coverage nếu được giao; không ép Planning handshake; thiếu evidence không chốt claim đầy đủ |
+| Coordinator 2.0 hoặc không có / Planning 2.1 | Dùng task/source/quyết định hiện hành; comment tùy chọn, không cần round/CLI metadata |
+| Hai package 2.1 | Chọn luồng theo task; không thêm gate/quorum; trường mới chỉ bắt buộc khi claim phụ thuộc |
+| Worker/adapter/artifact cũ | Giữ provenance, mapping phần thực có; thiếu chưa biết, không tự gán contract mới; chỉ chặn claim phụ thuộc |
+| Rollback một phần | Phục hồi package+lock; giữ artifact, đánh giá schema/acceptance; không reset history hoặc đổi verdict |
+
+Minor áp cho delta giữ đường cũ hợp lệ; dự án bắt buộc hóa metadata mới phải xét compatibility adapter riêng. Task đang chạy chuyển tiếp theo quyền hiện hành; draft/CR Pending không đổi baseline. Revision thực sự áp dụng dẫn tới impact review phần phụ thuộc.
+
+Pilot tách cấu trúc, fixture contract, hành vi agent và tích hợp thật. Ca theo tác động: luồng gọn/đầy đủ/suy giảm, proposal-only ghi report, approval giả, revision đổi hiệu lực, restart sau khóa/chia sẻ/nhận, thiếu status/cancel, cài riêng/nâng một phần/rollback/ghi dở. Fixture không đóng claim native adapter; chưa kiểm Not Run. [Record 0.7.0](../reports/2026-12-03-collaboration-implementation.md) ghi actual và giới hạn, không chứng nhận rollout ITS/PBC/UND.

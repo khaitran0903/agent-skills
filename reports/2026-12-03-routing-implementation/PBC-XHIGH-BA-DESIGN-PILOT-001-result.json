@@ -1,0 +1,71 @@
+{
+  "task": "PBC-XHIGH-BA-DESIGN-PILOT-001",
+  "role": "ba",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "finishedAt": "2026-12-03T14:53:25.394Z",
+  "exit": 0,
+  "state": "Review",
+  "binding": {
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high"
+  },
+  "covered": true,
+  "sourceMatched": false,
+  "implementationAuthorized": false,
+  "changedFiles": [],
+  "nativeUsage": {
+    "input_tokens": 37512,
+    "output_tokens": 5355,
+    "thinking_tokens": 4449,
+    "cache_read_tokens": 85751,
+    "total_tokens": 42867
+  },
+  "actual": {
+    "sourceSpec": {
+      "specId": "NEUTRAL-COPY-1",
+      "revision": 1,
+      "path": ".local/tasks/neutral-copy-design.json",
+      "ruleIds": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+      ],
+      "caseIds": [
+        "Q1",
+        "Q2",
+        "Q3",
+        "Q4",
+        "Q5",
+        "Q6",
+        "Q7"
+      ]
+    },
+    "requirements": [
+      {
+        "id": "R1",
+        "criterion": "The source name must end in '.txt', case sensitive. Traced source cases: Q1 and Q2 ('a.txt', accepted under R1); Q3 ('a.TXT', rejected under R1)."
+      },
+      {
+        "id": "R2",
+        "criterion": "Size in bytes must be an integer from 0 to 4096 inclusive. Traced source cases: Q1 (0, accepted under R2); Q2 (4096, accepted under R2); Q4 (4097, rejected under R2); Q7 (1.5, rejected under R2 as non-integer)."
+      },
+      {
+        "id": "R3",
+        "criterion": "Symbolic links are rejected (symlink must be false). Traced source cases: Q1 and Q2 (symlink=false, accepted under R3); Q5 (symlink=true, rejected under R3)."
+      },
+      {
+        "id": "R4",
+        "criterion": "An existing destination is rejected with no overwrite (destinationExists must be false). Traced source cases: Q1 and Q2 (destinationExists=false, accepted under R4); Q6 (destinationExists=true, rejected under R4)."
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Read-only BA requirements/acceptance handoff for task PBC-XHIGH-BA-DESIGN-PILOT-001 (ownerRole=ba, inputCommit=39db46fb1a1136c2db28468c4d01bbeb1a5cd394); retains Review status and does not self-accept Done.",
+      "Only .local/tasks/neutral-copy-design.json (specId=NEUTRAL-COPY-1, revision=1) was read after AGENTS.md and the assigned task.md; no terminal commands, file modifications, commits, delegations, or target implementations were performed.",
+      "No extra business policy, runtime behavior, error-message schema, precedence order, or PBC domain rules were added beyond R1-R4 and cases Q1-Q7 in the source spec."
+    ]
+  },
+  "limits": "BA criteria semantics require reviewer interpretation; QA checks declared expected only, no runtime copy operation; no cost/quality baseline comparison"
+}

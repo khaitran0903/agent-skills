@@ -1,0 +1,413 @@
+{
+  "excludesSelf": true,
+  "files": [
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/agy-input.md",
+      "sha256": "6ffe7b5285d4ba53c0f91c6e3b3c6514bed3912063870fdde3e0c5299d21a92c"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/agy-review.md",
+      "sha256": "0412f83bbd1a35f30dca1001eb1217fb17fa9debb430e7a96cb30449ea1463ca"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/agy-status.json",
+      "sha256": "0db4ba40d2942642052ee781028c2cd6f3bdef370ad0ca2bc1b7f2ff970dcb16"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/agy-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/agy-stdout.jsonl",
+      "sha256": "8437e88fd673154481cdc35340934468090a4023a3f165f1f6e23da83aa32365"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/manifest.json",
+      "sha256": "57a19c8714c3012aeef8f84aa6278d5d15b6cb1ab16bd3bdb1afbe64110b5422"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-input.md",
+      "sha256": "2a7790c8aef96f22404c2e5b6a8b1698f962dfc112de5a355ce083ce10d87f36"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-native-binding.json",
+      "sha256": "0e4b35cf6d86a632d179b269bd2a7e988452da223b4f5b27dbcbcadfb14de53d"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-review.md",
+      "sha256": "cc5d6b2191bbd34c47dba8dcda49cc38b6d0bd95821da6fbe7c9afb4babbe420"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-status.json",
+      "sha256": "381a90cd4591169f1e024da54086f36650ec21bced1640bf20fccbad7ac2b61d"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/opencode-stdout.jsonl",
+      "sha256": "ecb6edab880d91064c4bcaa2597d2f94c0c255caf52aefeb52c8558779f5b1b3"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/run-review.cjs",
+      "sha256": "813a23a8bbbe93611e0b647dbb4b9bd0342dcfac08f5ff4ed9c153ee474619b7"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/source-snapshot.md",
+      "sha256": "0e8b92f64675dbf0c5f3b848faf6cf6948d0bf8e2350d8adfbccbb1aa2c94387"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-1/tracked.patch",
+      "sha256": "ed14be0b2489ebda4534554c8fe5b30fd8db2926a3f4efeffd8cbb266ba20672"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-input.md",
+      "sha256": "87aae180374ff39e83baff19103c4143e57f3219c1543e9a6b0e12048c17c52b"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-review.md",
+      "sha256": "852632486cf0f2109e2390d1c7574f6c5b08bbb307c8d863d4030a6a3be8d29b"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-status.json",
+      "sha256": "3d563b745829dae42c73e3e7abe4abe1fc32d68a6c3730c3b2784bb0114c4978"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-stdout.jsonl",
+      "sha256": "2de8384bec4231a2fa927ef77ef5be5fb88a6c03043d0e5eb749f4e2e8a28901"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/manifest.json",
+      "sha256": "225b602684cbb84de93eff572b0368303e77f35fc7e2fa9a8398a4f49fb69e18"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-input.md",
+      "sha256": "87aae180374ff39e83baff19103c4143e57f3219c1543e9a6b0e12048c17c52b"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-native-binding.json",
+      "sha256": "1d881c6359918cba524fb2dfeebd289674bbb36a6732000524f135236d56c59f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-review.md",
+      "sha256": "4d42e43944c9e2d1df0053c4c96f551a0439ca272e6d4f7acff1a52807f65cdb"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-status.json",
+      "sha256": "ee3a242905e05f458196c820f8366dade7db263fda6e9d3f77d5aeb14bf281aa"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-stdout.jsonl",
+      "sha256": "8847728dc9767a77505915e30a506db504ba48b5a92f6ab1825839b8bcfefe48"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/run-review.cjs",
+      "sha256": "813a23a8bbbe93611e0b647dbb4b9bd0342dcfac08f5ff4ed9c153ee474619b7"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/source-snapshot.md",
+      "sha256": "7afb07c67c7eb51ad548ebca9e23df70ecd10bc20e7cfc33c61f3a29ad85f2d7"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/candidate-2/tracked.patch",
+      "sha256": "4cc7801de05aceaa28fa7d97e5080379b53af0899a6e50ab7ba53997a060f9c6"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/checks.json",
+      "sha256": "dd8c61bdd461e47568c452787e4a994b2d18a460f4aa91c302bd3f5edb5db481"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/coordinator-intake-quick-validate.log",
+      "sha256": "6cf9e7f0d34ccd36dbd28f270cd28dd04277b2e1516bd4333ce7bb501d7b18d4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delivery-planning-quick-validate.log",
+      "sha256": "6cf9e7f0d34ccd36dbd28f270cd28dd04277b2e1516bd4333ce7bb501d7b18d4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-checks.json",
+      "sha256": "31b47f82dfba68641356117c0c27312c6b8e384d911a7390db1eac0151b87eae"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-coordinator-intake-quick-validate.log",
+      "sha256": "6cf9e7f0d34ccd36dbd28f270cd28dd04277b2e1516bd4333ce7bb501d7b18d4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-delivery-planning-quick-validate.log",
+      "sha256": "6cf9e7f0d34ccd36dbd28f270cd28dd04277b2e1516bd4333ce7bb501d7b18d4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-install-coordinator-intake.log",
+      "sha256": "6aeb4e9daa0108d176565e48daf5a2e6d88ea5d0cb4960fc7f9495f61ae8ff46"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-install-delivery-planning.log",
+      "sha256": "5ab5e8166ace744753197b5da6b6b68fbb881fb66d929deab70fde253bea50a5"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-readme-preview.log",
+      "sha256": "d86e5c0483f6edecce9bd7b7bef6e0f0c534ed645ebae472ce5ed3ea0bc2bef0"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/delta-validator.log",
+      "sha256": "1df225e3ff58ade284ad87612f84f1a7cca3ca21e65f365a77982d04379f07c5"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/diagnostic-minimization.json",
+      "sha256": "f74c2350b0606ab2b9498b5e4d08c4b5e685bc15838eb9b2c5e42665b544e9e2"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/final-verification.json",
+      "sha256": "896fcda2a1212f1df5c7da59ad0163fde04c9f771c5f78ae9237885719093b15"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/finalize-record.cjs",
+      "sha256": "c4af9a716e7c4c066818e287bfdcefcfe600bb2e69d70e684e42e80a0e9f2abd"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/implementation.patch",
+      "sha256": "f5ca1f80fe6b8d5abf58f20a294b79ad244dd3ca8e4fc773fa9ed4438bfbfe72"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-baseline-install.log",
+      "sha256": "a225fd8232282b6e3874a0e5b454ec2b51ebe3b163e67ce564e43929446b7699"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-both-upgrade.log",
+      "sha256": "364cd64ad8c484a37f1b6761a1e91a2edb95cd34588dcc54199f2b9b159b7ac3"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-dirty-source-rejected.log",
+      "sha256": "1fa701a73bbee4f1a420fd005620a8e8cdd1ab0053eb78aaeb57b4a4d4ed2ce3"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-local-edit-rejected.log",
+      "sha256": "af8a10cef7c849082748b39c03753d1babe15bf1e7cf85c95716710cf86f212a"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-partial-upgrade.log",
+      "sha256": "f924cb257748d00a9dff2d8d72f0c7825f7c46a7a60988bff7cb6aba6cd706a7"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-partial-write.log",
+      "sha256": "f584049ad7842bee9c1341e83eb512a72a0e8125ba40cf834cec97f0b5b45af3"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-preview.log",
+      "sha256": "455be510ac0dbe73eeae2c2bbd7414f886ffa201061db44064577867853e51e4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-recovery-positive.log",
+      "sha256": "738768dc3e460382de8830e842f80ce6295d6885b7c170faabdb10d58de36c2c"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/pilot-rollback.log",
+      "sha256": "14482a927aea775313cce3c62610cbad2fb7e041200ae3a4dce97df51333c729"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/prepare-review.cjs",
+      "sha256": "d300ea52b231d965774f7ca2c11e6505a50006a47f6dea0511cfbe1d9f584a14"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-candidate-2.md",
+      "sha256": "b0a96a389085004b06958e9abfe9490a5466201b790594944af3f247e7206def"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-decisions.json",
+      "sha256": "758e49fb3d3025622923abd822000131318b69fb41fff06e4515fb535080ae6f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-outputs.md",
+      "sha256": "589176314fd20cfe601e0b1b0203ed3640be510fd2db3e0bd4b3cb7bc3b87db2"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/baseline/skills/coordinator-intake/references/project-policy.md",
+      "sha256": "4a2be4efc52ff2581df7c34d41ad8481ca9efa936126b77635dba4d16683e418"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/baseline/skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "caf85fa7e7ef13271964735bdf68b5b8d59829a4ab3511d74383ebd6feeffa4f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/baseline/skills/coordinator-intake/SKILL.md",
+      "sha256": "2b7f03d0c806c8442b9939f831829e618d6a1882da39c3156d32202ca582e627"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/baseline/skills/delivery-planning/agents/openai.yaml",
+      "sha256": "506d89106bc395f0f536185328393b31a92c273c2eebacf0cf4d07da8fa080b1"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/baseline/skills/delivery-planning/SKILL.md",
+      "sha256": "d5c0b05676a11881512f56fdd75af2c62a3aa97ab2d414ed783bb83282ce84c4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/cases-candidate-2.json",
+      "sha256": "c568817a76b0dfb2161e531f7c9d81c24e30dcaa1f4cc694905bfb973a7d01d0"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/cases.json",
+      "sha256": "8a31bf88b3afca4075970836e18304618aef5b751d07cb7e040b584f8dc2012f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "f32fbb10c5b89d1eb6284a2f07b45e15006d6727581c7910c2600df2ef9e126f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "1837518cb8578068731bf8defe9672bcf3f7bb567fbd657554f6f96cd8c50359"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen/skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "eb3b179e17b5abd4e0d7826ee8cd06d1ffd4973180aa39492ce242535910e8dc"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/frozen-candidate-2/skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/lock-candidate-2.json",
+      "sha256": "76489285e26cc35c831cf2e67ea12d63b3dcc05bb40ae2a355664d82cf5c5988"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/lock.json",
+      "sha256": "2b839a7689aff0da8ed1076f9cfa47d4c18918ac84800c762d22f9429cb198f4"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/report.md",
+      "sha256": "fad63b173d7454e766025f3683ccad2b201d9da1e753529a49a5aefe56742324"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/results.json",
+      "sha256": "7a6bad804ea3c987f9c0f630c5fe2c4f964bb3707df854d36b48bcd60f47669a"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/verify_qc.py",
+      "sha256": "0e65c07ea89162bcc02cfef2f92824e4f3f2e2de886fca8be8b960276e4d104f"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/README.md",
+      "sha256": "431e3a0378178a532b51ecd4e0b10b004a3fc0e5357b380282b2cc3b8edef324"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/unittest.log",
+      "sha256": "39cc74ae0a25ba911833e474248da4877fdb87f2ed38e63fa1e4096f044322e5"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/update-docs.cjs",
+      "sha256": "9b00e5ab5f93851775f0133737bdf69dce37787910bc9448aade365626a64efa"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/validate-candidate.py",
+      "sha256": "b83e87bf049e3b1e292c1dd0cf1c1e98bc40da465a263ddd0cb00635e7e63252"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/validate-delta.py",
+      "sha256": "5467c4d9f01d553a46c7862da86108c62cd7e86870328b90b997027c863d7789"
+    },
+    {
+      "path": "reports/2026-12-03-implementation/validator.log",
+      "sha256": "1df225e3ff58ade284ad87612f84f1a7cca3ca21e65f365a77982d04379f07c5"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e6286bc59ed4385cc3d0eabf8d027cb71f5f2dd4872c46a3a6dc63ee3485fb88"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e9610488ec28ff12e1d9a1255eec3b81867e3e8823229c8a9dda9788378f6bdf"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "564eacbe70acd7c3cce2e37dc97808f0bae49adca26523b8e55ed4661a8f71eb"
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "sha256": "9b876e83c0a90fb3b54de3e848afd498f4c46ef6d7858a6bba43a237f9f929c2"
+    },
+    {
+      "path": "docs/onboarding-checklist.md",
+      "sha256": "1fc01697169e27c0a7e9236445907c8a89d24cbaa9361f6e68a79072a22dc9b9"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "85c7cbb2da37a0053a5673bda7d6d5cad4dd80b1cdcffc62ca8785401ad2af25"
+    },
+    {
+      "path": "docs/source-map.md",
+      "sha256": "d23290d69b3187027269087477e83e196c287f874fc6b20b51656084706306c2"
+    },
+    {
+      "path": "profiles/project-template.md",
+      "sha256": "c54c48d2dc1161186f92795982017a774460323cba9d857b4963a9f8a08bdfbb"
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede"
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d"
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2"
+    },
+    {
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776"
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878"
+    },
+    {
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "eb3b179e17b5abd4e0d7826ee8cd06d1ffd4973180aa39492ce242535910e8dc"
+    },
+    {
+      "path": "reports/2026-12-03-collaboration-implementation.md",
+      "sha256": "9270485e368a59d9628b98fff15f322e404b704eee7857c8cd158e45af55e13f"
+    }
+  ]
+}

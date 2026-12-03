@@ -1,0 +1,107 @@
+{
+  "task": "CLI-ROUTING-MEETING-20261203",
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "scope": "Discussion and proposal artifacts; no active PBC registry/policy mutation or Git publication",
+  "repositories": [
+    {
+      "name": "agent-skills",
+      "head": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+      "sourceRoot": "agent-skills"
+    },
+    {
+      "name": "PBC",
+      "head": "213933f2cd7022e64943e47e676a1838c08e7267",
+      "sourceRoot": "PBC"
+    }
+  ],
+  "sources": [
+    {
+      "repo": "PBC",
+      "path": "AGENTS.md",
+      "sha256": "b9fed96e0f7fe4ee063f3dcae18e6d1c6269a355b41568cfe8ad184fcb738bdc",
+      "excerpt": null
+    },
+    {
+      "repo": "PBC",
+      "path": "config/agent-registry.json",
+      "sha256": "3f62c83760dca6928d23b2bb4e7a6b3fb016a0ee4b25d15aa5ccf60b6f0b1754",
+      "excerpt": null
+    },
+    {
+      "repo": "PBC",
+      "path": "tools/agents/policy.mjs",
+      "sha256": "2a4141d5e77709451e3ad383782774c13b2ddfbadd71265f95a1c43d8f0eaf8a",
+      "excerpt": {
+        "start": 1,
+        "end": 182
+      }
+    },
+    {
+      "repo": "PBC",
+      "path": "tools/agents/tests/routing.test.mjs",
+      "sha256": "2279aa66279e24ff56f298787d2db335b8ffa0ca8a989742907a9bc31a46d6ae",
+      "excerpt": {
+        "start": 1,
+        "end": 115
+      }
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/role-profiles.md",
+      "sha256": "74709cff486f6d9e47dc4bed0cf204f8abcb94ac1bbd69b8521e05009abfac9d",
+      "excerpt": {
+        "start": 1,
+        "end": 25
+      }
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/role-profiles.md",
+      "sha256": "74709cff486f6d9e47dc4bed0cf204f8abcb94ac1bbd69b8521e05009abfac9d",
+      "excerpt": {
+        "start": 26,
+        "end": 95
+      }
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/agent-cli-quickstart.md",
+      "sha256": "dea16fca054c273c557a76348290c7643a819861d6a0e40306389bb7299a6a1c",
+      "excerpt": {
+        "start": 163,
+        "end": 181
+      }
+    },
+    {
+      "repo": "PBC",
+      "path": "docs/development/policies/authority-policy-v1.json",
+      "sha256": "0a99023da7311ba19be72de302523ff6531d396d32e755f13f803c5dd3920323",
+      "excerpt": null
+    },
+    {
+      "repo": "agent-skills",
+      "path": "AGENTS.md",
+      "sha256": "eeba48d8301cb51d78a1d01e3e15844027549ec5fc12f004199580e78cd06c56",
+      "excerpt": null
+    },
+    {
+      "repo": "agent-skills",
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776",
+      "excerpt": null
+    },
+    {
+      "repo": "agent-skills",
+      "path": "reports/2026-12-03-implementation/candidate-2/agy-status.json",
+      "sha256": "3d563b745829dae42c73e3e7abe4abe1fc32d68a6c3730c3b2784bb0114c4978",
+      "excerpt": null
+    },
+    {
+      "repo": "agent-skills",
+      "path": "reports/2026-12-03-implementation/candidate-2/opencode-native-binding.json",
+      "sha256": "1d881c6359918cba524fb2dfeebd289674bbb36a6732000524f135236d56c59f",
+      "excerpt": null
+    }
+  ]
+}

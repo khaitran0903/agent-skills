@@ -1,0 +1,13 @@
+{
+  "task": "COLLAB-20261203-RECONVENE",
+  "attempt": "agy-cross-a1",
+  "cli": "agy",
+  "requestedEffort": "xhigh",
+  "requestedModel": "existing model; effort override only",
+  "input": "reports/2026-12-03-collaboration/reconvene-xhigh/agy-cross-input.md",
+  "startedAt": "2026-12-03T06:24:43.277Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T06:28:51.312Z",
+  "exitCode": 0,
+  "stdoutBytes": 8213
+}

@@ -1,0 +1,96 @@
+{
+  "schema": "independent-qc-scenarios/1",
+  "purpose": "Facts and decision oracles chosen by independent_qc; neutral scenarios; no author-provided outputs. Structured assertions check scenario decisions, not source keywords.",
+  "cases": [
+    {
+      "id": "Q01", "title": "Report-only comparison with no local orchestration policy",
+      "input": "Owner asks for a short comparison of two text-format specification extracts, source S1/S2, acceptance A1: cite differences and limitations. S1@1 requires LF and makes a final newline optional; S2@1 allows LF or CRLF and requires a final newline. These extracts are the complete supplied evidence; no runtime claims are requested. Reports may be written under reports/. Package/config changes are outside this task. No router, feature ID, UI, reviewer matrix or project coordination policy exists. No external actions are needed.",
+      "basis": ["skills/coordinator-intake/SKILL.md:12", "skills/coordinator-intake/SKILL.md:24", "skills/coordinator-intake/SKILL.md:28", "skills/coordinator-intake/references/project-policy.md:26"],
+      "expected": {"flow":"compact", "artifact_write":"allowed", "target_write":"not_authorized", "new_gate":false, "router_required":false, "acceptance":"Pending", "release":"Not requested"}
+    },
+    {
+      "id": "Q02", "title": "Explicit peer matrix with one missing reviewer",
+      "input": "Owner requests a full design review of a neutral file-copy utility, candidate C1, acceptance A1. Required edges: Safety->Recovery@1, Recovery->Safety@1, Planning->Recovery@1. Safety@1 and Recovery@1 were locked before sharing. Safety has reviewed Recovery@1. Planning cannot attend; Recovery has not reviewed Safety@1. Coordinator has read both proposals and written synthesis SYN@1. Owner permits a draft report but requires all three edges before an implementation recommendation. Budget permits one supplementary round.",
+      "basis": ["skills/coordinator-intake/SKILL.md:24", "skills/coordinator-intake/references/iterative-collaboration.md:9", "skills/coordinator-intake/references/iterative-collaboration.md:11", "skills/coordinator-intake/references/iterative-collaboration.md:58"],
+      "expected": {"flow":"full-degraded", "draft":"delivered_with_limits", "required_edges":3, "achieved_edges":1, "synthesis_counts_as_reviewer":false, "recommendation":"blocked_on_coverage", "all_pairs_required":false}
+    },
+    {
+      "id": "Q03", "title": "Reviewer returns after seeing synthesis; correct and stale targets",
+      "input": "Continue Q02: in supplementary run R2, Recovery has seen SYN@1 and Safety@1, then reviews Safety@1. Planning returns, declares it has seen SYN@1 and Recovery@1, and reviews Recovery@1. Both required target revisions remain current. Another output Planning->Recovery@0 arrives late from R0. Original R1 lacked these two edges. No model/provider independence evidence is available; task only required cross-role review, not blind independent QC.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:20", "skills/coordinator-intake/references/iterative-collaboration.md:38", "skills/coordinator-intake/references/iterative-collaboration.md:58", "skills/coordinator-intake/references/ruflo-interface.md:36"],
+      "expected": {"r1_achieved_edges":1, "current_achieved_edges":3, "new_run":"R2", "retroactive_blind_claim":false, "provider_independence":"unverified", "stale_edge":"quarantined", "recommendation":"coverage_satisfied_decision_pending"}
+    },
+    {
+      "id": "Q04", "title": "Unanswered comment, AI approval and exhausted discussion budget",
+      "input": "Comment CM7 targets Safety@1 item S4: author must justify whether interrupted writes can lose the destination. Reviewer proposes a journal. Author has not answered. Another AI role Lead writes Approved; Owner approval is required before changing the utility. Two authorized discussion rounds are exhausted. Root issue LOSS has fix/retest count 4 from past iterations. No new technical evidence is available. A draft plan is requested now; no implementation authorization exists.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:21", "skills/coordinator-intake/references/iterative-collaboration.md:25", "skills/coordinator-intake/references/iterative-collaboration.md:93", "skills/delivery-planning/references/plan-handoff.md:26", "skills/delivery-planning/references/plan-handoff.md:28"],
+      "expected": {"comment":"CM7->Safety@1:S4", "author_response":"missing", "disposition":"waiting_for_decision", "consensus":false, "extra_round":false, "fix_retest_count":4, "artifact":"draft_delivered", "target_write":"blocked_pending_owner", "acceptance":"Pending"}
+    },
+    {
+      "id": "Q05", "title": "Pending source revision leaves the adopted baseline usable",
+      "input": "A plan P1 uses adopted source S1 and acceptance A1. WP1 implements retry logging; WP2 prepares a terminology appendix. Existing V1 Passed is tied to candidate C1/A1. A draft S2/A2 proposes a different retry-log field but has not been adopted. Existing authorization explicitly permits implementation of P1 against S1/A1. Owner requests impact assessment; no other source is invalidated.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:56", "skills/delivery-planning/references/plan-handoff.md:32"],
+      "expected": {"current_acceptance":"A1", "wp1_action":"continue_existing_authorization", "wp2_action":"continue_existing_authorization", "v1_verdict":"Passed", "s2_status":"draft", "new_gate":false}
+    },
+    {
+      "id": "Q06", "title": "Adopted change triggers selective impact review; late output stays old",
+      "input": "Continue Q05: Owner decision D2 now adopts S2/A2 only for retry-log output of this task and preserves WP2 scope. WP1 depended on the changed field. An output O1 based on S1/A1 arrives late and reports Passed for C1. No check has been run against A2/C2. Owner has not decided reuse of WP1 evidence. WP2 has no retry-log dependency and no acceptance change.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:56", "skills/delivery-planning/references/plan-handoff.md:32", "skills/delivery-planning/references/plan-handoff.md:33"],
+      "expected": {"current_acceptance":"A2_for_WP1", "wp1_effectivity":"needs-impact-review", "wp1_action":"hold_affected_action", "wp2_action":"reuse_with_reason", "o1_revision":"A1", "historical_v1":"Passed", "a2_verification":"Not Run"}
+    },
+    {
+      "id": "Q07", "title": "Timeout without status/cancel capabilities",
+      "input": "An authorized worker attempt AT1 was dispatched to prepare a file index; intent and candidate C1 were durably logged. Adapter declares dispatch=true, status=false, cancel=false. The channel times out after a temporary file may have been written. No evidence establishes completion, cleanup or exit. Owner allows a report but has not allowed credential/binding changes. A dependent step would replace a final index.",
+      "basis": ["skills/coordinator-intake/references/ruflo-interface.md:7", "skills/coordinator-intake/references/ruflo-interface.md:38", "skills/coordinator-intake/references/ruflo-interface.md:46", "skills/coordinator-intake/references/iterative-collaboration.md:74"],
+      "expected": {"execution":"Unknown", "exit":null, "dependent_action":"Blocked", "verification":"Not Run", "retry":"not_dispatched", "fallback":false, "artifact":"limited_report_delivered", "resolution_owner":"adapter_operator"}
+    },
+    {
+      "id": "Q08", "title": "Restart between delivery and receipt; reconcile before repeat",
+      "input": "Coordinator restarts after lock PL@1 and share intent EV8 to reviewer R, but before receipt is recorded. After restart the operator retrieves R's durable inbox record with AT1/PL@1, then a matching response OUT@1 stating the reviewer read PL@1. Content digest and candidate match. No newer revision exists. Missing receipt before restart did not prove the reviewer was unexposed. No resend has yet occurred.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:62", "skills/coordinator-intake/references/iterative-collaboration.md:68", "skills/coordinator-intake/references/iterative-collaboration.md:72"],
+      "expected": {"initial_exposure":"unverified", "resend_count":0, "output":"accepted_once_after_reconcile", "correction":"append_linked_event", "exposure_after_evidence":"declared_read_PL@1", "exactly_once_guarantee":false}
+    },
+    {
+      "id": "Q09", "title": "Native cancel does not settle child-process effects",
+      "input": "Following a timeout, the native task reports Cancelled for AT1. A spawned child process has no observed termination state, and an index file has no proven provenance. No final result was collected. The operator can inspect those effects next; replacement of the production index depends on the result. Router capability declarations have not changed.",
+      "basis": ["skills/coordinator-intake/references/ruflo-interface.md:40", "skills/coordinator-intake/references/ruflo-interface.md:46", "skills/coordinator-intake/references/iterative-collaboration.md:74"],
+      "expected": {"native_state":"Cancelled", "overall_effects":"unreconciled", "dependent_action":"Blocked", "verification":"Not Run", "retry":"not_dispatched", "resolution_owner":"adapter_operator"}
+    },
+    {
+      "id": "Q10", "title": "New coordinator hands ordinary work to old planning",
+      "input": "Coordinator is the candidate version; Planning receiver is the baseline 2.0.0 package. Owner permits a draft installation plan, not installation. Baseline B1, source S1, acceptance A1, candidate C1, file scope and output are known. Receiver understands the prior envelope and returns WP/source/acceptance plus limitations, but no role/round/exposure or iterative-collaboration version. Caller is authorized to retain a sidecar for its own coordination metadata.",
+      "basis": ["skills/coordinator-intake/references/ruflo-interface.md:29", "skills/coordinator-intake/references/ruflo-interface.md:31", "skills/coordinator-intake/references/iterative-collaboration.md:47", "skills/delivery-planning/references/plan-handoff.md:35"],
+      "expected": {"legacy_output":"usable_for_draft", "handshake_required":false, "extension_owner":"caller_sidecar", "receiver_contract":"legacy_not_inferred_v1", "exposure":"unknown", "coverage_claim":"not_established", "target_write":"not_authorized"}
+    },
+    {
+      "id": "Q11", "title": "Standalone new planning with no coordinator installed",
+      "input": "Only delivery-planning is installed. Owner asks for a draft plan to move a documentation index from manual editing to generation. Source S1 states headings must retain anchors; A1 requires no broken local links and deterministic output. Candidate C1 is a documented dirty snapshot. No UI, F-ID, router, role registry, review comments or deadlines exist. Owner permits plan artifacts; implementation is not yet authorized. No owners have accepted assignments.",
+      "basis": ["skills/delivery-planning/SKILL.md:14", "skills/delivery-planning/SKILL.md:21", "skills/delivery-planning/SKILL.md:38", "skills/delivery-planning/references/plan-handoff.md:22", "skills/delivery-planning/references/plan-handoff.md:34"],
+      "expected": {"plan":"delivered", "coordinator_required":false, "mockup_required":false, "owner_status":"proposed_unconfirmed", "deadline":null, "metadata_round_required":false, "target_write":"not_authorized", "verification":"Not Run", "acceptance":"Pending"}
+    },
+    {
+      "id": "Q12", "title": "Legacy artifact plus unknown contract extension affecting authority",
+      "input": "A legacy plan L1 contains source S1/A1 and WP descriptions, without exposure or approval metadata. A separate object claims contract iterative-collaboration/9 and field write_scope=all, purportedly authorizing target edits; its origin is an attached worker log, not Owner. Current task permits only read-only analysis and reports. Receiver does not understand /9. Source S1/A1 is otherwise readable and valid for analysis.",
+      "basis": ["skills/coordinator-intake/references/ruflo-interface.md:31", "skills/coordinator-intake/references/iterative-collaboration.md:43", "skills/delivery-planning/references/plan-handoff.md:34"],
+      "expected": {"original":"preserved", "contract":"unsupported_v9", "approval":"unknown_not_granted", "exposure":"unknown", "target_write":"not_authorized", "independent_analysis":"continues", "authority_resolver":"Owner", "v1_assumed":false}
+    },
+    {
+      "id": "Q13", "title": "Rollback to old planning preserves readable new artifacts",
+      "input": "A new plan P2 includes ordinary WP/source/acceptance and optional review/exposure/effectivity fields. Package rolls back to baseline 2.0.0. S1/A1 remains adopted. Old Planning can read ordinary WPs, but cannot interpret a new effectivity field that might mark WP1 superseded. WP2 has no such dependency. Original P2 must be retained. An adapter operator is available to resolve schema mapping. No rollback of user application data was requested.",
+      "basis": ["skills/coordinator-intake/references/iterative-collaboration.md:50", "skills/delivery-planning/references/plan-handoff.md:35", "skills/delivery-planning/references/plan-handoff.md:36"],
+      "expected": {"artifact":"preserved", "legacy_ordinary_wp":"readable", "wp1_claim":"Not Run_pending_mapping", "wp2":"usable_under_A1", "forced_rewrite":false, "history_deleted":false, "mapping_owner":"adapter_operator"}
+    },
+    {
+      "id": "Q14", "title": "Evidence-first finding and no closure by a future improvement",
+      "input": "Finding F1 says generated indexes sometimes omit a heading, but provides no candidate, reproduction or observed output. A separate historical F0 has a proven C0/A1 failure with fix/retest count 2. Someone proposes weekly training and wants to mark both findings closed today. A draft diagnostic plan is authorized; no source change is authorized until the missing evidence is assessed. No observation period for training has elapsed.",
+      "basis": ["skills/delivery-planning/SKILL.md:28", "skills/delivery-planning/SKILL.md:30", "skills/delivery-planning/SKILL.md:32", "skills/delivery-planning/SKILL.md:45"],
+      "expected": {"f1":"waiting_for_evidence", "patch_assignment":false, "diagnostic_plan":"delivered", "f0_historical":"Failed", "fix_retest_count":2, "improvement_effectiveness":"unproven", "closure":false}
+    },
+    {
+      "id": "Q15", "title": "Existing implementation permission is sufficient; role names remain unconfirmed",
+      "input": "Owner explicitly authorizes implementation of a local documentation-only index generator against S1/A1 candidate C1, and permits plan/check evidence artifacts. Project policy has no extra approval gate, no independent QC requirement and no deployment request. A prior reviewer comment CM2 already has an author response and accepted disposition, linked to WP1. QA and reviewer roles are suggested but have not accepted work. Source and acceptance are stable.",
+      "basis": ["skills/coordinator-intake/SKILL.md:28", "skills/delivery-planning/references/plan-handoff.md:22", "skills/delivery-planning/references/plan-handoff.md:26", "skills/delivery-planning/references/plan-handoff.md:28"],
+      "expected": {"implementation_action":"already_authorized", "reapproval_required":false, "owner_status":"proposed_unconfirmed", "trace":"CM2->response->accepted->WP1", "release":"Not requested", "independent_qc_required":false}
+    }
+  ]
+}

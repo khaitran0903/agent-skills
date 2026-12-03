@@ -1,0 +1,24 @@
+{
+  "lockVersion": 1,
+  "sourceSpec": "NEUTRAL-COPY-1@1",
+  "sourcePath": "PBC/worktree/pbc-devlead-xhigh-20261203/.local/tasks/neutral-copy-design.json",
+  "sourceSha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3",
+  "lockedAt": "2026-12-03T15:03:53.984Z",
+  "independence": "QC derived these criteria and outcomes from the raw neutral fixture and the assigned M4 scope. No M4 pilot output, BA interpretation, implementation or other reviewer result was read before this lock.",
+  "status": "Locked before M4 pilot output access",
+  "files": [
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-neutral-fixture-v1.json",
+      "sha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-expected-v1.json",
+      "sha256": "7cd7802428c07cec5a625fd96ccadcf7efedbfa632463d3b4f427335628640ed"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-rubric-v1.json",
+      "sha256": "b79a49e8b85a685d453aa25c7a22ac0ce28625913544aa77c89fb927f9c7bb87"
+    }
+  ],
+  "amendmentPolicy": "Keep this v1 lock unchanged after output access. Any later scope clarification must be an explicit versioned addendum preserving v1 and stating whether outputs have been seen."
+}

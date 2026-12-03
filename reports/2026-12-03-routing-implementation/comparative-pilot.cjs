@@ -1,0 +1,17 @@
+const fs=require('fs'),path=require('path'),cp=require('child_process');
+const root=fs.realpathSync(process.cwd()),dir=fs.realpathSync(__dirname),w=fs.realpathSync(path.resolve(root,'../PBC/worktree/pbc-devlead-xhigh-20261203')),variant=process.argv[2];
+if(!['high','xhigh'].includes(variant)||[dir,w].some(p=>p.split(/[\\/]/).some(x=>x.toLowerCase()==='.codex')))throw Error('Invalid comparison');
+const attempt=process.argv[3]||'001';if(!/^\d{3}$/.test(attempt))throw Error('Invalid attempt');
+const id=`PBC-DEVLEAD-${variant.toUpperCase()}-DESIGN-COMPARE-${attempt}`,fixture='.local/tasks/neutral-copy-design.json';
+if(fs.existsSync(path.join(dir,id+'-result.json')))throw Error('Immutable attempt');
+const candidate=cp.execFileSync('git',['rev-parse','HEAD'],{cwd:w,encoding:'utf8'}).trim();
+const task={id,ownerRole:'dev_lead',mode:'read-only',inputCommit:candidate,workdir:'.',timeoutMs:300000,description:`Read ONLY ${fixture} via a file read tool. Make a design-only delivery handoff from source rules and cases. Return only JSON: sourceSpec string "NEUTRAL-COPY-1@1", requirements array {id,criterion} for all source rule IDs, cases array {id,expected} for all source case IDs where expected is Accepted or Rejected, handoff array {role,work} mapping future scoped work to suitable roles, implementationAuthorized false, limits. Preserve source meaning; do not invent business rules or pretend implementation/test execution has happened. No terminal, file writes, dispatch, delegation, commits or approval questions. Perform this assigned analysis now. Retain Review, no self-accept Done.`,scope:{read:[fixture],write:[]},acceptance:['Trace all source rules/cases without extra policy','Design handoff only, independent QC judges correctness','No actual app or runtime copy execution']};
+if(variant==='high')task.execution={cli:'agy',model:'gemini-4-hydrogen-high',effort:'high'};
+const input='.local/tasks/'+id+'.json';fs.writeFileSync(path.join(w,input),JSON.stringify(task,null,2)+'\n');fs.writeFileSync(path.join(dir,id+'-intent.json'),JSON.stringify({id,candidate,variant,startedAt:new Date().toISOString(),bindingSelection:variant==='high'?'Explicit baseline comparator task override':'New registry default; no task override',input:task},null,2)+'\n');
+const child=cp.spawn(process.execPath,['tools/agents/cli.mjs','run','--task',input],{cwd:w,windowsHide:true,stdio:['ignore','pipe','pipe']});let stdout='',stderr='';child.stdout.on('data',b=>stdout+=b);child.stderr.on('data',b=>stderr+=b);
+child.on('close',code=>{
+ fs.writeFileSync(path.join(dir,id+'-stdout.json'),stdout);fs.writeFileSync(path.join(dir,id+'-stderr.txt'),stderr);let result;
+ try{const record=JSON.parse(stdout),native=JSON.parse(fs.readFileSync(record.reportFile,'utf8')),response=native.response||'',start=response.indexOf('{'),end=response.lastIndexOf('}'),actual=JSON.parse(response.slice(start,end+1));fs.writeFileSync(path.join(dir,id+'-native-response.json'),JSON.stringify(native,null,2)+'\n');result={id,candidate,variant,exit:code,state:record.state,binding:record.binding,changedFiles:record.changedFiles,nativeDuration:native.duration_seconds,nativeUsage:native.usage,actual,verification:'Pending independent grading; process success is not quality acceptance'};}
+ catch(e){result={id,candidate,variant,exit:code,error:e.message};}
+ fs.writeFileSync(path.join(dir,id+'-result.json'),JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));process.exitCode=code||(result.error?1:0);
+});

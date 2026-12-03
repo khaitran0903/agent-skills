@@ -1,0 +1,236 @@
+{
+  "task": "COLLAB-20261203",
+  "recordedAt": "2026-12-03T05:37:02.821Z",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "reportRoot": "reports/2026-12-03-collaboration",
+  "checks": {
+    "sourceHashes": [
+      {
+        "path": "AGENTS.md",
+        "unchanged": true
+      },
+      {
+        "path": "README.md",
+        "unchanged": true
+      },
+      {
+        "path": "catalog.json",
+        "unchanged": true
+      },
+      {
+        "path": "CONTRIBUTING.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/coordinator-intake/SKILL.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/coordinator-intake/references/project-policy.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/coordinator-intake/references/ruflo-interface.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/delivery-planning/SKILL.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/qa-test-design/SKILL.md",
+        "unchanged": true
+      },
+      {
+        "path": "skills/qc-independent-verification/references/resolution-loop.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/roadmap.md",
+        "unchanged": true
+      },
+      {
+        "path": "docs/governance-adoption.md",
+        "unchanged": true
+      },
+      {
+        "path": "profiles/project-template.md",
+        "unchanged": true
+      }
+    ],
+    "round1Lock": [
+      {
+        "path": "reports/2026-12-03-collaboration/r1-agy.md",
+        "unchanged": true
+      },
+      {
+        "path": "reports/2026-12-03-collaboration/r1-codex.md",
+        "unchanged": true
+      }
+    ],
+    "reportLinks": [
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/baseline.json",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "skills/coordinator-intake/SKILL.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "skills/coordinator-intake/references/project-policy.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "skills/coordinator-intake/references/ruflo-interface.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "skills/delivery-planning/SKILL.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "skills/qc-independent-verification/references/resolution-loop.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "target": "docs/roadmap.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/baseline.json",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/source-snapshot.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r1-lock.json",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r1-agy.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r1-codex.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r2-agy.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r2-codex.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r2-close-agy.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/r2-close-codex.md",
+        "valid": true
+      },
+      {
+        "from": "reports/2026-12-03-bien-ban-phoi-hop.md",
+        "target": "reports/2026-12-03-collaboration/opencode-reconciliation.json",
+        "valid": true
+      }
+    ],
+    "trackedSourceDiffUnchanged": true
+  },
+  "durations": [
+    {
+      "attempt": "r1-agy-a3",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:25:04",
+      "finishLocal": "03/12/2026, 12:26:04",
+      "seconds": 59.44
+    },
+    {
+      "attempt": "r1-codex-a2",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:23:43",
+      "finishLocal": "03/12/2026, 12:24:32",
+      "seconds": 48.73
+    },
+    {
+      "attempt": "r1-opencode",
+      "state": "TimedOut",
+      "exitCode": 1,
+      "startLocal": "03/12/2026, 12:22:53",
+      "finishLocal": "03/12/2026, 12:27:53",
+      "seconds": 300.309
+    },
+    {
+      "attempt": "r2-agy-a1",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:29:07",
+      "finishLocal": "03/12/2026, 12:30:13",
+      "seconds": 66.3
+    },
+    {
+      "attempt": "r2-codex-a1",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:29:07",
+      "finishLocal": "03/12/2026, 12:29:55",
+      "seconds": 48.3
+    },
+    {
+      "attempt": "r2-close-agy-a1",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:32:53",
+      "finishLocal": "03/12/2026, 12:34:45",
+      "seconds": 111.94
+    },
+    {
+      "attempt": "r2-close-codex-a1",
+      "state": "Succeeded",
+      "exitCode": 0,
+      "startLocal": "03/12/2026, 12:32:53",
+      "finishLocal": "03/12/2026, 12:33:27",
+      "seconds": 33.615
+    }
+  ],
+  "limits": [
+    "Two successful CLIs, OpenCode failed authentication",
+    "Reviewers did not independently verify baseline hashes",
+    "Model/effort effective not verified for successful inference",
+    "Not a package implementation or runtime pilot for ITS/PBC/UND",
+    "Final editorial corrections checked by coordinator, not re-reviewed by both CLIs",
+    "Owner acceptance Pending"
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "path": "reports/2026-12-03-cli-routing-meeting/r1-agy-runtime.log",
+    "bytes": 19111,
+    "sha256": "e2adbc14341c1c5f73c7be583236706b56c53e072e57f1a1ab2e97aec73c5c64",
+    "reason": "Verbose runtime diagnostics omitted; response/status/stderr retained"
+  },
+  {
+    "path": "reports/2026-12-03-cli-routing-meeting/r2-agy-runtime.log",
+    "bytes": 21000,
+    "sha256": "7416b127d565c3b6bfebea4cdca2d9ab16242e2d489ad0c5dc204db6d1648d0f",
+    "reason": "Verbose runtime diagnostics omitted; response/status/stderr retained"
+  },
+  {
+    "path": "reports/2026-12-03-cli-routing-meeting/close-agy-runtime.log",
+    "bytes": 18497,
+    "sha256": "a2debe7a46852347d7d02ccbd7cbade5ab51b651489ef08893435372b9cc30d0",
+    "reason": "Verbose runtime diagnostics omitted; response/status/stderr retained"
+  }
+]

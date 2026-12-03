@@ -1,0 +1,10 @@
+{
+  "task": "COLLAB-20261203",
+  "attempt": "r1-agy-a2",
+  "cli": "agy",
+  "requestedModel": "existing default; no override",
+  "source": "baseline.json",
+  "input": "r1-agy-input.md",
+  "startedAt": "2026-12-03T05:23:43.384Z",
+  "state": "Running"
+}

@@ -1,0 +1,8 @@
+coordinator-intake -> 2.0.0: +3 ~0 -0
+  ADD SKILL.md
+  ADD references/project-policy.md
+  ADD references/ruflo-interface.md
+delivery-planning -> 2.0.0: +2 ~0 -0
+  ADD SKILL.md
+  ADD agents/openai.yaml
+Applied 2 skill(s) from bb5cba10e1ceb6b51d5c7d0c1c74317a774bab7f. Review project diff and run relevant checks.

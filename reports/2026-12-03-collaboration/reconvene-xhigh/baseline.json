@@ -1,0 +1,81 @@
+{
+  "task": "COLLAB-20261203-RECONVENE",
+  "requestedEffort": "xhigh",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "eeba48d8301cb51d78a1d01e3e15844027549ec5fc12f004199580e78cd06c56"
+    },
+    {
+      "path": "README.md",
+      "sha256": "1a966ff9c12f7a04fe25595825667e33f84f1b25777b3c11730a3b7cfee55c1d"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "8df372de61037d620805934ca9c7b8b89a64825bb10612a8661f89c362907100"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "2383724d89be85ec6c1684e0e749ee890f7aadc3f764d0d2ee384ad3b32afcf1"
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "2b7f03d0c806c8442b9939f831829e618d6a1882da39c3156d32202ca582e627"
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "4a2be4efc52ff2581df7c34d41ad8481ca9efa936126b77635dba4d16683e418"
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "caf85fa7e7ef13271964735bdf68b5b8d59829a4ab3511d74383ebd6feeffa4f"
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "d5c0b05676a11881512f56fdd75af2c62a3aa97ab2d414ed783bb83282ce84c4"
+    },
+    {
+      "path": "skills/qa-test-design/SKILL.md",
+      "sha256": "1c38bb8c2a23f19446e6892023a2b900c52e05193cb190dfd88b23e9ebb93e02"
+    },
+    {
+      "path": "skills/qc-independent-verification/references/resolution-loop.md",
+      "sha256": "c16bc0c880c9f5279f52127c54109d7bf202a67afc3e7dcf7fb727331e6d06a2"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "3c4633951f20df6a3dffbe2fcb53c436ee363d30e82a9f435ceff5920abd7925"
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "sha256": "14b5c6482029ab51e77103775990d1dcd83752f54fa55db021366bc5a46a2ba1"
+    },
+    {
+      "path": "profiles/project-template.md",
+      "sha256": "935fddf4a8fad10e273719fcd0579920d1b9d6827ca4b6f9735983b5127327a0"
+    },
+    {
+      "path": "tools/skills.py",
+      "sha256": "56d608b89bcfdf6d5e2f73081ec3b92c0f0b2f097548c8f2adba0b939d7b53aa"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "21b1e944c2d3685fb30fe9b6a5c16af537c7c3436db4e405bdac21b37b9cd868"
+    },
+    {
+      "path": "docs/update-workflow.md",
+      "sha256": "9d568ee01b6f0694d88f3e6623684e21adca6e6c39547c3371bbca1398c68ccf"
+    }
+  ],
+  "reviewTargets": [
+    {
+      "path": "reports/2026-12-03-de-xuat-hieu-chinh-quy-trinh-phoi-hop.md",
+      "sha256": "551d9e3ecc42b85a661c3ddb39db9c82b0c262ba4431a8b7e23fed50b2ef50d4"
+    },
+    {
+      "path": "reports/2026-12-03-bien-ban-phoi-hop.md",
+      "sha256": "4da05b9bcd5aceb74e18b51fb430dec876288b673baadcef5749cdd277506ca9"
+    }
+  ]
+}

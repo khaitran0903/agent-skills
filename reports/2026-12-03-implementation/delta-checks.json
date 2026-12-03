@@ -1,0 +1,47 @@
+{
+  "candidate": "candidate-2",
+  "checks": [
+    {
+      "check": "delta-validator",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-validator.log"
+    },
+    {
+      "check": "delta-coordinator-intake-quick-validate",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-coordinator-intake-quick-validate.log"
+    },
+    {
+      "check": "delta-delivery-planning-quick-validate",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-delivery-planning-quick-validate.log"
+    },
+    {
+      "check": "delta-readme-preview",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-readme-preview.log"
+    },
+    {
+      "check": "delta-install-coordinator-intake",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-install-coordinator-intake.log"
+    },
+    {
+      "check": "delta-install-delivery-planning",
+      "exit": 0,
+      "passed": true,
+      "evidence": "reports/2026-12-03-implementation/delta-install-delivery-planning.log"
+    },
+    {
+      "check": "delta-readme-and-isolated-byte-assertions",
+      "passed": true,
+      "observed": "README preview matches actual stdout; both final packages installed alone with exact source and lock hashes; no sibling/docs/profile dependency"
+    }
+  ],
+  "limits": "No agent/adapter runtime claims from filesystem checks"
+}

@@ -27,3 +27,7 @@ Giữ profile tại dự án sử dụng và dẫn chiếu từ AGENTS/adapter. 
 Ma trận quyền cần tách người chuẩn bị, người duyệt trước, reviewer, người accept và quyền release. Nhãn role CLI không thay chữ ký con người. Người đề xuất không tự duyệt; tự kiểm không thành QC độc lập.
 
 Đọc [tiếp nhận governance](../docs/governance-adoption.md) để review thay đổi ở kho trước khi chốt policy tại dự án. Tài liệu kho không phải dependency của package khi đã cài riêng.
+
+## Khi chọn phối hợp nhiều vai trò
+
+Ghi gọn/đầy đủ/suy giảm; coverage theo reviewer → artifact/revision và ngân sách thảo luận riêng counter sửa/retest. Chốt contract hỗ trợ/mapping cũ, revision áp dụng/hiệu lực, quyền ghi artifact khác quyền thay target. Ledger giữ khóa/intent/giao/nhận/exposure và reconcile; thiếu capability không suy độc lập hoặc đã dừng. Các trường này chỉ dùng khi nhiệm vụ liên quan, không tự tạo gate hoặc registry mới.

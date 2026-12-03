@@ -1,0 +1,61 @@
+{
+  "intentId": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "attemptId": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "runToken": "e0cce4be-8fd6-4aea-8cfd-b1a5fcdd47df",
+  "controllerRoot": "PBC/worktree/pbc-devlead-xhigh-20261203\\",
+  "fix": false,
+  "branch": "codex/worktree/pbc-devlead-xhigh-20261203",
+  "rootIssueId": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "parentAttemptId": null,
+  "scope": {
+    "read": [
+      ".local/tasks/neutral-copy-design.json"
+    ],
+    "write": []
+  },
+  "lifecycle": {
+    "execution": "Succeeded",
+    "verification": "Not Run",
+    "acceptance": "Pending",
+    "release": "Not requested"
+  },
+  "id": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "runtime": "native-cli",
+  "binding": {
+    "ownerRole": "dev_lead",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "inputCommit": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "workdir": "PBC/worktree/pbc-devlead-xhigh-20261203",
+  "artifactDirectory": "PBC/worktree/pbc-devlead-xhigh-20261203\\.local\\agent-runs\\PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+  "promptFile": "PBC/worktree/pbc-devlead-xhigh-20261203\\.local\\agent-runs\\PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001\\task.md",
+  "mode": "read-only",
+  "timeoutMs": 300000,
+  "state": "Review",
+  "startedAt": "2026-12-03T15:02:40.278Z",
+  "promptHash": "7d253011fac89afd6d4a669d085188019d3c999784e300ca5b0e7707db27802f",
+  "policyHash": "bd1b0db10def9c3543d0bd69f5d0db441dfd5ff97e30487b8ef5a0867cca3b69",
+  "pid": 9840,
+  "exitCode": 0,
+  "timedOut": false,
+  "outputCommit": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "changedFiles": [],
+  "reportFile": "PBC/worktree/pbc-devlead-xhigh-20261203\\.local\\agent-runs\\PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001\\report.json",
+  "reportHash": "4ef66c6180db458e129d1401e60dfc91535f2d299fd77e8a7f07ed25db46620b",
+  "errorCode": null,
+  "finishedAt": "2026-12-03T15:03:18.203Z",
+  "counters": {
+    "failedFixCount": 0,
+    "blockedCount": 0,
+    "escalationPolicyRef": "docs/development/policies/escalation-policy-v1.json"
+  }
+}

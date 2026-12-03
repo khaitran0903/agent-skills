@@ -1,0 +1,14 @@
+{
+  "task": "ROUTING-IMPLEMENT-20261203",
+  "attempt": "close-opencode-a1",
+  "cli": "opencode",
+  "requestedEffort": "xhigh",
+  "requestedModel": "9router/gpt-6.1-sol#xhigh",
+  "input": "reports/2026-12-03-routing-implementation/close-opencode-input.md",
+  "startedAt": "2026-12-03T14:51:15.640Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T14:52:47.707Z",
+  "exitCode": 0,
+  "sessionID": "ses_dc39c9d91ffezJPfQl3LxwnWFI",
+  "stdoutBytes": 5198
+}

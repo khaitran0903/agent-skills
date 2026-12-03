@@ -1,0 +1,18 @@
+{
+  "command": [
+    "node",
+    "--test",
+    "tools/agents/tests/routing.test.mjs"
+  ],
+  "cwd": "PBC/worktree/pbc-devlead-xhigh-20261203",
+  "pathNote": "Controller resolves the labeled external harness path.",
+  "faultInjection": "None; negative-control environment variable absent.",
+  "startedAt": "2026-12-03T14:53:44.517Z",
+  "finishedAt": "2026-12-03T14:53:46.259Z",
+  "exitCode": 0,
+  "signal": null,
+  "timeout": false,
+  "error": null,
+  "stdout": "✔ prefix selects the actual runtime and keeps the requested work (1.8971ms)\n✔ Dev Lead alone uses Hydrogen xhigh; other adopted bindings stay unchanged (0.8292ms)\n✔ role model and effort apply only on the same CLI; task overrides must form a supported pair (0.4303ms)\n✔ an explicit CLI uses defaults of that CLI, not overrides for the old CLI (0.1769ms)\n✔ task admission rejects traversal and QC write modes before execution (4.184ms)\n✔ long tasks default to thirty minutes and accept explicit budgets up to two hours (11.088ms)\n✔ agy print timeout uses the same task budget as the launcher (0.6163ms)\n✔ commands pass resolved model and effort as actual CLI flags with file-based input (0.8408ms)\n✔ a recorded high binding stays pinned when rendering an existing attempt after the default changes (0.3423ms)\n✔ malformed roles, overrides and recorded bindings fail before command construction (0.6076ms)\n✔ denied actions and sibling paths cannot pass verification (0.3037ms)\n✔ Done requires passed acceptance and independent QC of the exact write candidate (0.3759ms)\n✔ standalone Codex does not inherit desktop-only sandbox registration (0.1414ms)\n✔ agy native response schema is parsed and failures do not become reports (0.1867ms)\n✔ runtime error text read from source is data; a failed tool is classified separately (0.2473ms)\n✔ real Git rejects subdirectory write bypass and retains committed changes since the input SHA (1511.1357ms)\nℹ tests 16\nℹ suites 0\nℹ pass 16\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1652.4806\n",
+  "stderr": ""
+}

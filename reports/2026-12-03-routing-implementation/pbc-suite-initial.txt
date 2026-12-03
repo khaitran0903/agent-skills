@@ -1,0 +1,188 @@
+✖ AS060-AC01-01 catalog source and selected sync (128.3386ms)
+✖ AS060-AC01-02 sync ownership conflicts and partial adoption (47.6111ms)
+✖ AS060-AC01-03 package hashes archive and PBC preservation (44.5137ms)
+✔ AS060-AC02-01 candidate prompt loading across checkouts (20838.0047ms)
+✖ AS060-AC02-02 runtime binding and independent read-only QC (0.3671ms)
+✔ AS060-AC03-01 governance mapping readiness and authority (16.85ms)
+✔ AS060-AC04-01 four lifecycle dimensions and legacy records (0.3775ms)
+✔ AS060-AC04-02 source revision and scoped mockup oracle (11.0645ms)
+✔ AS060-AC04-03 triage and root issue history (40.6807ms)
+✔ AS060-AC05-01 current model and historical bindings (17.8726ms)
+✔ AS060-AC06-01 final candidate acceptance gates (0.508ms)
+✔ AS060-AC06-02 launcher and evidence regression (47499.2488ms)
+✔ AS060-P01 approval before side effect (16481.7038ms)
+✔ AS060-P02 approved delta does not cover extra delta (940.2164ms)
+✔ AS060-P03 pending CR preserves valid baseline (635.0162ms)
+✔ AS060-P04 waiver preserves failed verification (823.8906ms)
+✔ AS060-P05 timeout side effect and reconcile before retry (15961.5536ms)
+✔ AS060-P06 restart concurrency and durable counters (25374.3115ms)
+✔ AS060-P07 coordinator handoff and missing authority (26763.9655ms)
+✔ AS060-N01 assertion failure and clean rerun (29.8668ms)
+✔ AS060-N02 false Passed and stale timeout report (248.6366ms)
+✔ AS060-N03 missing required check (196.9044ms)
+✔ AS060-N04 wrong run identity (199.6188ms)
+✔ AS060-N05 wrong candidate revision or snapshot (399.4168ms)
+✔ AS060-N06 zero assertions and skipped tests (220.9514ms)
+✔ AS060-N07 strict v1 schema and evidence integrity (1558ms)
+✔ AS060-N08 real paths dirty snapshots and scope (10264.7734ms)
+✖ AS060-N09 rollback and interrupted sync (8774.5318ms)
+✔ prefix selects the actual runtime and keeps the requested work (2.7454ms)
+✔ Dev Lead alone uses Hydrogen xhigh; other adopted bindings stay unchanged (1.2484ms)
+✔ role model and effort apply only on the same CLI; task overrides must form a supported pair (0.6867ms)
+✔ an explicit CLI uses defaults of that CLI, not overrides for the old CLI (0.3256ms)
+✔ task admission rejects traversal and QC write modes before execution (6.565ms)
+✔ long tasks default to thirty minutes and accept explicit budgets up to two hours (19.2093ms)
+✔ agy print timeout uses the same task budget as the launcher (0.9659ms)
+✔ commands pass resolved model and effort as actual CLI flags with file-based input (1.4383ms)
+✔ a recorded high binding stays pinned when rendering an existing attempt after the default changes (0.6143ms)
+✔ denied actions and sibling paths cannot pass verification (1.9388ms)
+✔ Done requires passed acceptance and independent QC of the exact write candidate (0.7727ms)
+✔ standalone Codex does not inherit desktop-only sandbox registration (0.2937ms)
+✔ agy native response schema is parsed and failures do not become reports (0.508ms)
+✔ runtime error text read from source is data; a failed tool is classified separately (0.7144ms)
+✔ real Git rejects subdirectory write bypass and retains committed changes since the input SHA (2321.7658ms)
+✔ QA, Data and QC receive the locked shared package alongside their PBC adapter (34.6034ms)
+✔ all seven canonical 2.0.0 packages contain exactly 21 locked files and role matrices (2.2555ms)
+✔ F01 derives authority from scope and actual delta, including omitted task gates (103.9572ms)
+✔ F02 strict UAT waiver requires cosmetic allow-list, five Passed gates and independent human (64.7608ms)
+✔ F03 rejects Failed QC with all-Passed caller checks and missing policy evidence (41.1232ms)
+✔ F04 renewal preserves fencing token; expiry, budget, handoff and replay are fenced (214.6522ms)
+✔ F05 QC rejection counts executed fixes once across QC runs and escalation stays continuous (422.2433ms)
+✔ CLI rejects missing inferred human authority before reservation and renews explicitly (993.2645ms)
+✔ CLI accept loads waiver policy and preserves QC Failed under a valid UAT waiver (3998.9211ms)
+✔ SEC01 SEC02 AR02: CLI rejects absent, malformed, mismatched source and all Windows scope aliases before reservation (1434.453ms)
+✔ B5: CLI enforces explicitly declared PM pre-review before human gate (4174.6694ms)
+✔ SEC03 SEC04 AR01 AR05 B1 B4: real dispatch -> qc-verdict Passed -> accept (9883.1801ms)
+✔ SEC03 SEC04 AR01 AR05 B1 B4: real dispatch -> qc-verdict Failed -> accept (10631.8964ms)
+✔ SEC03 SEC04 AR01 AR05 B1 B4: real dispatch -> qc-verdict Not Run -> accept (7388.2847ms)
+✔ SEC05 AR03 B3 B5: CLI lease bootstrap, renew, reconcile, handoff and fencing including zero (6578.0276ms)
+✔ SEC06 AR04 B2: CLI QC outcomes retain fix/impacts/severity; thresholds 3/1/2 block retry continuously (29368.9615ms)
+✔ SEC04 R3: report verification and caller lease fence qc-verdict before ledger writes (5215.7399ms)
+✔ SEC04 R3: invented inventory, absent observations/oracle and missing gates cannot be accepted (340.562ms)
+✔ SEC05 R3: expired primary and backup recover repeatedly with monotonically fenced tokens (3445.6349ms)
+✔ QA-WEEKEND: escalation thresholds apply across Saturday/Sunday UTC+7 midnight (403.6026ms)
+✔ QA-COUNTERS: null policy, repeated outcome and CR changes preserve durable root history (86.366ms)
+✔ QA-QC-DENY: CLI rejects non-QC, wrong state/process/candidate and report tampering without verdict events (2214.8828ms)
+✔ QA-QC-ONCE: CLI Failed verdict is immutable and retry records only one failed fix (1176.5624ms)
+✔ QA-INVENTORY: malformed, empty, duplicate and mismatched checks fail closed (127.4321ms)
+✔ QA-LEASE-EXPIRY: exact expiry blocks CLI renew without changing lease or ledger (1391.3719ms)
+✔ QA-LEASE-FLOW: single-owner init renew reconcile handoff fences previous owner and callback (2358.0133ms)
+✔ QA-LEASE-AUTHORITY: missing backup or invalid activator blocks handoff and deleted lease cannot rebootstrap (1403.3693ms)
+✔ QA-CONCURRENCY: two processes reserve one intent once and recover the winner from disk (178.8778ms)
+✔ QA-ORACLE: versioned inventory preserves independent 481000 and 230000 calculations and required IDs (2.4462ms)
+✔ project worktrees follow the primary checkout and reject sibling or outside write checkouts (3778.5415ms)
+✔ real launcher keeps agy task input and outputs in its worktree, preserves main edits and accepts a separate Codex QC report (7036.935ms)
+ℹ tests 74
+ℹ suites 0
+ℹ pass 69
+ℹ fail 5
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 177641.9729
+
+✖ failing tests:
+
+test at tools\agents\tests\governance.test.mjs:10:1
+✖ AS060-AC01-01 catalog source and selected sync (128.3386ms)
+  AssertionError [ERR_ASSERTION]: AS060 Not Run: PBC_AGENT_SKILLS_DIR must identify clean upstream Git checkout
+      at upstream (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:19:52)
+      at syncCase (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:56:27)
+      at TestContext.<anonymous> (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/governance.test.mjs:16:2)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.start (node:internal/test_runner/test:1262:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools\agents\tests\governance.test.mjs:18:1
+✖ AS060-AC01-02 sync ownership conflicts and partial adoption (47.6111ms)
+  AssertionError [ERR_ASSERTION]: AS060 Not Run: PBC_AGENT_SKILLS_DIR must identify clean upstream Git checkout
+      at upstream (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:19:52)
+      at syncCase (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:56:27)
+      at TestContext.<anonymous> (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/governance.test.mjs:18:73)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools\agents\tests\governance.test.mjs:19:1
+✖ AS060-AC01-03 package hashes archive and PBC preservation (44.5137ms)
+  AssertionError [ERR_ASSERTION]: AS060 Not Run: PBC_AGENT_SKILLS_DIR must identify clean upstream Git checkout
+      at upstream (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:19:52)
+      at syncCase (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:56:27)
+      at TestContext.<anonymous> (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/governance.test.mjs:20:22)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at tools\agents\tests\governance.test.mjs:37:1
+✖ AS060-AC02-02 runtime binding and independent read-only QC (0.3671ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  + actual - expected
+  
+  + 'gemini-4-hydrogen-xhigh'
+  - 'gemini-4-hydrogen-high'
+                       ^
+  
+      at TestContext.<anonymous> (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/governance.test.mjs:38:114)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 'gemini-4-hydrogen-xhigh',
+    expected: 'gemini-4-hydrogen-high',
+    operator: 'strictEqual',
+    diff: 'simple'
+  }
+
+test at tools\agents\tests\governance.test.mjs:144:1
+✖ AS060-N09 rollback and interrupted sync (8774.5318ms)
+  AssertionError [ERR_ASSERTION]: AS060 Not Run: PBC_AGENT_SKILLS_DIR must identify clean upstream Git checkout
+      at upstream (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:19:52)
+      at syncCase (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/as060-support.mjs:56:27)
+      at TestContext.<anonymous> (PBC/worktree/pbc-devlead-xhigh-20261203/tools/agents/tests/governance.test.mjs:160:2)
+      at Test.runInAsyncScope (node:async_hooks:226:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: undefined,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

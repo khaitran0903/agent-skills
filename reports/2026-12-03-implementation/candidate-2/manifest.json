@@ -1,0 +1,64 @@
+{
+  "task": "IMPLEMENT-COLLAB-070",
+  "candidate": "candidate-2",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "createdAt": "2026-12-03T07:06:13.364Z",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "e6286bc59ed4385cc3d0eabf8d027cb71f5f2dd4872c46a3a6dc63ee3485fb88"
+    },
+    {
+      "path": "README.md",
+      "sha256": "e9610488ec28ff12e1d9a1255eec3b81867e3e8823229c8a9dda9788378f6bdf"
+    },
+    {
+      "path": "catalog.json",
+      "sha256": "564eacbe70acd7c3cce2e37dc97808f0bae49adca26523b8e55ed4661a8f71eb"
+    },
+    {
+      "path": "docs/governance-adoption.md",
+      "sha256": "9b876e83c0a90fb3b54de3e848afd498f4c46ef6d7858a6bba43a237f9f929c2"
+    },
+    {
+      "path": "docs/onboarding-checklist.md",
+      "sha256": "1fc01697169e27c0a7e9236445907c8a89d24cbaa9361f6e68a79072a22dc9b9"
+    },
+    {
+      "path": "docs/roadmap.md",
+      "sha256": "85c7cbb2da37a0053a5673bda7d6d5cad4dd80b1cdcffc62ca8785401ad2af25"
+    },
+    {
+      "path": "docs/source-map.md",
+      "sha256": "d23290d69b3187027269087477e83e196c287f874fc6b20b51656084706306c2"
+    },
+    {
+      "path": "profiles/project-template.md",
+      "sha256": "c54c48d2dc1161186f92795982017a774460323cba9d857b4963a9f8a08bdfbb"
+    },
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede"
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d"
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2"
+    },
+    {
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776"
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878"
+    },
+    {
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "eb3b179e17b5abd4e0d7826ee8cd06d1ffd4973180aa39492ce242535910e8dc"
+    }
+  ]
+}

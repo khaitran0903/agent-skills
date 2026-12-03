@@ -1,0 +1,40 @@
+{
+  "candidate": "candidate-2",
+  "baseline": "8a319d8e326d0957d36f9b624d6a02b6d86a236e",
+  "frozenAt": "2026-12-03T07:07:18.406385+00:00",
+  "manifest": "reports/2026-12-03-implementation/candidate-2/manifest.json",
+  "manifestSha256": "225b602684cbb84de93eff572b0368303e77f35fc7e2fa9a8398a4f49fb69e18",
+  "files": [
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "sha256": "973ff5ca6acb07b17aa318b51e47b86d126895ec89ff072cbc740b472efdeede",
+      "bytes": 7798
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "sha256": "96f0d5b4114a59951cf4cfc50591bf003b62e04cba4666fa799df4886a6c4e6d",
+      "bytes": 3582
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "sha256": "8860239cc3099dc84a5fa09d0bca2598bb1519bbb9cc4a71e1d36909650fd4c2",
+      "bytes": 6400
+    },
+    {
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "sha256": "a2c75300f8e585579c83c3d1f46421a4c3e353a806a78d5a596ae48bec882776",
+      "bytes": 14259
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "sha256": "e5c6e9e8feeab81e5f60c5d5ee24332c1f3442c657cd04a5908c6a44bc0bb878",
+      "bytes": 5734
+    },
+    {
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "sha256": "eb3b179e17b5abd4e0d7826ee8cd06d1ffd4973180aa39492ce242535910e8dc",
+      "bytes": 5928
+    }
+  ],
+  "scope": "six package files; delta retest only; candidate-1 evidence retained"
+}

@@ -1,0 +1,52 @@
+{
+  "task": "PBC-XHIGH-BA-DESIGN-PILOT-002",
+  "role": "ba",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "finishedAt": "2026-12-03T14:57:33.362Z",
+  "exit": 0,
+  "state": "Review",
+  "binding": {
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-high",
+    "effort": "high"
+  },
+  "covered": true,
+  "sourceMatched": true,
+  "implementationAuthorized": false,
+  "changedFiles": [],
+  "nativeUsage": {
+    "input_tokens": 37664,
+    "output_tokens": 3630,
+    "thinking_tokens": 2775,
+    "cache_read_tokens": 86594,
+    "total_tokens": 41294
+  },
+  "actual": {
+    "sourceSpec": "NEUTRAL-COPY-1@1",
+    "requirements": [
+      {
+        "id": "R1",
+        "criterion": "The source name must end in .txt (case sensitive); traced to cases Q1, Q2, Q4, Q5, Q6, Q7 (name \"a.txt\" satisfies R1) and Q3 (name \"a.TXT\" violates R1 and is rejected)."
+      },
+      {
+        "id": "R2",
+        "criterion": "Size in bytes must be an integer from 0 to 4096 inclusive; traced to cases Q1 (bytes 0), Q2 (bytes 4096), Q3, Q5, Q6 (bytes 1) satisfying R2, and Q4 (bytes 4097) and Q7 (bytes 1.5) violating R2 and rejected."
+      },
+      {
+        "id": "R3",
+        "criterion": "Symbolic links are rejected; traced to case Q5 (symlink true rejected) and cases Q1, Q2, Q3, Q4, Q6, Q7 (symlink false)."
+      },
+      {
+        "id": "R4",
+        "criterion": "An existing destination is rejected with no overwrite; traced to case Q6 (destinationExists true rejected, no overwrite) and cases Q1, Q2, Q3, Q4, Q5, Q7 (destinationExists false)."
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Read-only BA requirements/acceptance handoff derived solely from .local/tasks/neutral-copy-design.json (NEUTRAL-COPY-1@1); no target implementation, file modifications, terminal execution, commits, or delegation performed.",
+      "Preserves only source rules R1-R4 and cases Q1-Q7; no extra business policy, unstated defaults, or implementation authority added.",
+      "Status remains Review (not self-accepted Done); implementation and independent verification remain separate unauthorized gates."
+    ]
+  },
+  "limits": "BA criteria semantics require reviewer interpretation; QA checks declared expected only, no runtime copy operation; no cost/quality baseline comparison"
+}

@@ -1,0 +1,9 @@
+2026-12-03T07:59:37.940580Z  WARN codex_core_plugins::manager: remote installed plugin bundle sync failed error=chatgpt authentication required for remote plugin catalog; api key auth is not supported
+2026-12-03T07:59:38.215578Z  WARN codex_skills::interface: ignoring interface.icon_small: icon path with '..' must resolve under plugin assets/
+2026-12-03T07:59:38.215630Z  WARN codex_skills::interface: ignoring interface.icon_large: icon path with '..' must resolve under plugin assets/
+2026-12-03T07:59:38.259547Z  WARN codex_core_plugins::manager: failed to warm featured plugin ids cache error=remote featured plugin request to https://chatgpt.com/backend-api/plugins/featured?platform=codex failed with status 401 Unauthorized: {"detail":"Unauthorized"}
+2026-12-03T07:59:38.263061Z  WARN codex_core::shell_snapshot: Failed to create shell snapshot for powershell: Shell snapshot not supported yet for PowerShell
+2026-12-03T07:59:39.321753Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=file:///[user-root]/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-12-03T07:59:39.342415Z  WARN codex_core_plugins::manifest: ignoring interface.defaultPrompt[0]: prompt must be at most 128 characters path=file:///[user-root]/.codex/.tmp/plugins/plugins/ngs-analysis/.codex-plugin/plugin.json
+2026-12-03T07:59:51.469825Z  WARN sqlx::query: slow statement: execution time exceeded alert threshold summary="DELETE FROM logs WHERE …" db.statement="\n\nDELETE FROM logs WHERE ts < ?\n" rows_affected=1411 rows_returned=0 elapsed=13.9606947s elapsed_secs=13.9606947 slow_threshold=1s
+2026-12-03T08:02:12.727008Z  WARN codex_core::hook_runtime: after_agent hook failed; continuing turn_id=01a23aea-88c4-7fb3-a1bb-7ca6f2f0acf0 hook_name=legacy_notify error=The filename or extension is too long. (os error 206)

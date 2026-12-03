@@ -1,0 +1,15 @@
+{
+  "attempt": "r1-opencode",
+  "nativeSession": "ses_dc5a4f909ffe3Rwsol4icwx8mR",
+  "observedProviderError": "401 Invalid token",
+  "reviewProduced": false,
+  "clientTimedOut": true,
+  "nativeInterrupt": {
+    "operation": "POST /api/session/{sessionID}/interrupt?resume=false",
+    "result": {
+      "interrupted": true
+    }
+  },
+  "round2": "Not Run: no Round 1 output; binding/authentication not changed",
+  "recordedAt": "2026-12-03T05:29:59.403Z"
+}

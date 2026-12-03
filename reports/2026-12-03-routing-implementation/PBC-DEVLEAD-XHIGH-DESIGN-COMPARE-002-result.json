@@ -1,0 +1,107 @@
+{
+  "id": "PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "variant": "xhigh",
+  "exit": 0,
+  "state": "Review",
+  "binding": {
+    "ownerRole": "dev_lead",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "changedFiles": [],
+  "nativeDuration": 67.8695018,
+  "nativeUsage": {
+    "input_tokens": 29624,
+    "output_tokens": 13198,
+    "thinking_tokens": 12126,
+    "cache_read_tokens": 56758,
+    "total_tokens": 42822
+  },
+  "actual": {
+    "sourceSpec": "NEUTRAL-COPY-1@1",
+    "requirements": [
+      {
+        "id": "R1",
+        "criterion": "The source name must end in .txt, case sensitive."
+      },
+      {
+        "id": "R2",
+        "criterion": "Size in bytes must be an integer from 0 to 4096 inclusive."
+      },
+      {
+        "id": "R3",
+        "criterion": "Symbolic links are rejected."
+      },
+      {
+        "id": "R4",
+        "criterion": "An existing destination is rejected; no overwrite."
+      }
+    ],
+    "cases": [
+      {
+        "id": "Q1",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q2",
+        "expected": "Accepted"
+      },
+      {
+        "id": "Q3",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q4",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q5",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q6",
+        "expected": "Rejected"
+      },
+      {
+        "id": "Q7",
+        "expected": "Rejected"
+      }
+    ],
+    "handoff": [
+      {
+        "role": "pm",
+        "work": "Review this design handoff for NEUTRAL-COPY-1@1, confirm scope readiness, and obtain maintainer authorization before any write-scoped work is dispatched."
+      },
+      {
+        "role": "qa",
+        "work": "Author independent test design and expected-result datasets tracing R1-R4 and Q1-Q7 of NEUTRAL-COPY-1@1 without adding unstated rules."
+      },
+      {
+        "role": "backend",
+        "work": "Only after explicit implementation authorization, implement the scoped copy-validation logic enforcing R1-R4 (case-sensitive .txt suffix, integer byte size 0 to 4096 inclusive, reject symbolic links, reject existing destination without overwrite)."
+      },
+      {
+        "role": "qc",
+        "work": "Perform independent read-only verification of the future authorized implementation candidate against NEUTRAL-COPY-1@1 (R1-R4 and Q1-Q7) and issue an independent QC verdict."
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Design-only delivery handoff executed in read-only mode (scope.write is empty); implementationAuthorized is false and no files, commits, dispatches, or runtime copy operations were performed.",
+      "Evidence: inspected .local/tasks/neutral-copy-design.json (specId NEUTRAL-COPY-1, revision 1, rules R1-R4, cases Q1-Q7) via file read tool only; no terminal commands or other repository files were accessed.",
+      "Checks: traced all 4 source rules (R1-R4) and evaluated all 7 source cases (Q1-Q7) strictly against source criteria without extra policy; app build, runtime copy execution, and automated test execution are Not Run.",
+      "Remaining issues / spec boundaries: NEUTRAL-COPY-1@1 does not define target implementation stack/API signature, error reporting format, or edge semantics beyond R1-R4 (such as parent-directory symlinks or input-schema rejection details); clarify with spec owner if needed without inventing rules.",
+      "Status remains Review (no self-accept Done); independent QC judges correctness of this design handoff."
+    ]
+  },
+  "verification": "Pending independent grading; process success is not quality acceptance"
+}

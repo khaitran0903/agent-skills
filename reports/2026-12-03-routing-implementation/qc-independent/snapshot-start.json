@@ -1,0 +1,48 @@
+{
+  "targetRevision": "PBC-DEVLEAD-XHIGH-20261203-v1",
+  "head": "213933f2cd7022e64943e47e676a1838c08e7267",
+  "branch": "codex/worktree/pbc-devlead-xhigh-20261203",
+  "checkout": "PBC/worktree/pbc-devlead-xhigh-20261203",
+  "reportRoot": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent",
+  "node": "v26.13.0",
+  "platform": "win32",
+  "startedAt": "2026-12-03T14:43:03.411Z",
+  "files": [
+    {
+      "path": "PBC/config/agent-registry.json",
+      "sha256": "bd1b0db10def9c3543d0bd69f5d0db441dfd5ff97e30487b8ef5a0867cca3b69",
+      "expected": "bd1b0db10def9c3543d0bd69f5d0db441dfd5ff97e30487b8ef5a0867cca3b69",
+      "match": true
+    },
+    {
+      "path": "PBC/tools/agents/policy.mjs",
+      "sha256": "9d0404a905e0c1337cd865bc30f9eb2ec4462e6885577e0d8229d88148cabc5e",
+      "expected": "9d0404a905e0c1337cd865bc30f9eb2ec4462e6885577e0d8229d88148cabc5e",
+      "match": true
+    },
+    {
+      "path": "PBC/tools/agents/tests/routing.test.mjs",
+      "sha256": "27ab5ae3e2b7ac2d7a95a4bd20cb14dbd99bb045ced37b75b51dda5959f9068a",
+      "expected": "27ab5ae3e2b7ac2d7a95a4bd20cb14dbd99bb045ced37b75b51dda5959f9068a",
+      "match": true
+    },
+    {
+      "path": "PBC/docs/development/agent-cli-quickstart.md",
+      "sha256": "8a8a4860e9ba8b8ebbad66f436149d4cdde0b90c370387315099728bda981439",
+      "expected": "8a8a4860e9ba8b8ebbad66f436149d4cdde0b90c370387315099728bda981439",
+      "match": true
+    },
+    {
+      "path": "PBC/docs/development/role-profiles.md",
+      "sha256": "53ef598771cde41ffebd866c420ff0458c56c578d4ea02c64e7467f240dd14a6",
+      "expected": "53ef598771cde41ffebd866c420ff0458c56c578d4ea02c64e7467f240dd14a6",
+      "match": true
+    },
+    {
+      "path": "PBC/docs/development/approvals/devlead-xhigh-20261203-authorization.json",
+      "sha256": "836e96b17fed5fdff2ca1981d00b63f99b9f7bb05912e6c431dcb985d32edb43",
+      "expected": "836e96b17fed5fdff2ca1981d00b63f99b9f7bb05912e6c431dcb985d32edb43",
+      "match": true
+    }
+  ]
+}

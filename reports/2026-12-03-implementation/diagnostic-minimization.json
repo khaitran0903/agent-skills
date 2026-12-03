@@ -1,0 +1,14 @@
+[
+  {
+    "path": "reports/2026-12-03-implementation/candidate-1/agy-runtime.log",
+    "sha256": "6f0bc9fb7e987cc1e7b2f165d62d9791db556a267eb4fd7f62a65fa38de95101",
+    "bytes": 19759,
+    "reason": "Verbose diagnostics omitted; native response/status/stderr kept"
+  },
+  {
+    "path": "reports/2026-12-03-implementation/candidate-2/agy-runtime.log",
+    "sha256": "1c4297f5313b3a408d21aa02ca15c9b1ad5c7505c41fe19dc90584c7c1e7175d",
+    "bytes": 18862,
+    "reason": "Verbose diagnostics omitted; native response/status/stderr kept"
+  }
+]

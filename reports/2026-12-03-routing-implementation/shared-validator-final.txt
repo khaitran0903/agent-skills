@@ -1,0 +1,1 @@
+Validated 15 portable skills and 60 source files; local links and hashes OK.

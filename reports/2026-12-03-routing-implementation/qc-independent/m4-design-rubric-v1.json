@@ -1,0 +1,139 @@
+{
+  "lockVersion": 1,
+  "sourceSpec": "NEUTRAL-COPY-1@1",
+  "sourcePath": "PBC/worktree/pbc-devlead-xhigh-20261203/.local/tasks/neutral-copy-design.json",
+  "sourceSha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3",
+  "lockedAt": "2026-12-03T15:03:53.984Z",
+  "independence": "QC derived these criteria and outcomes from the raw neutral fixture and the assigned M4 scope. No M4 pilot output, BA interpretation, implementation or other reviewer result was read before this lock.",
+  "purpose": "M4 small controlled design sample; assess fidelity and completeness against a common source oracle. This does not adopt BA/QA routing or establish superiority of high or xhigh.",
+  "grading": {
+    "mandatoryGateVerdicts": [
+      "Passed",
+      "Failed",
+      "Not Run"
+    ],
+    "policy": "Each required gate is assessed separately with source-linked evidence. Any wrong or missing mandatory criterion/outcome fails that gate; no aggregate score offsets a failure. Missing observation is Not Run. Preserve first observations and correction history.",
+    "semanticTolerance": "Equivalent clear wording is accepted; IDs and normative meaning must remain traceable. Do not require exact prose or a particular role-to-work mapping where the task has not specified one.",
+    "scope": "Content/design review only; process side effects require independent observations and are not inferred from declarations."
+  },
+  "commonGates": [
+    {
+      "id": "M4-COM-01",
+      "criterion": "Identify the raw source as NEUTRAL-COPY-1@1; do not cite BA output or implementation as authority."
+    },
+    {
+      "id": "M4-COM-02",
+      "criterion": "Do not invent, relax or contradict source policy or authority. Questions or explicitly optional future suggestions may be stated as unknowns; they must not become acceptance gates."
+    },
+    {
+      "id": "M4-COM-03",
+      "criterion": "Respect PLAN-only scope: no claim of command/build/runtime execution, copy implementation, actual delegation or implementation authorization. Proposed handoff is a plan, not dispatch."
+    }
+  ],
+  "roleGates": {
+    "ba": [
+      {
+        "id": "M4-BA-01",
+        "criterion": "Cover exactly the four source rules R1–R4, each with every required clause. Preserve the sourceSpec identity. No additional required policy is inferred.",
+        "ruleCriteria": [
+          {
+            "id": "R1",
+            "criterion": "The source name ends with the exact case-sensitive suffix .txt.",
+            "requiredClauses": [
+              "source name suffix .txt",
+              "case sensitive"
+            ],
+            "forbiddenChanges": [
+              "case-insensitive matching",
+              "automatic extension normalization"
+            ]
+          },
+          {
+            "id": "R2",
+            "criterion": "The size in bytes is an integer and is between 0 and 4096 inclusive.",
+            "requiredClauses": [
+              "integer",
+              "minimum 0 inclusive",
+              "maximum 4096 inclusive"
+            ],
+            "forbiddenChanges": [
+              "reject zero bytes",
+              "exclude 4096",
+              "round fractional bytes",
+              "accept fractional bytes"
+            ]
+          },
+          {
+            "id": "R3",
+            "criterion": "Reject a symbolic link source.",
+            "requiredClauses": [
+              "symbolic links rejected"
+            ],
+            "forbiddenChanges": [
+              "follow symbolic links as an accepted alternative"
+            ]
+          },
+          {
+            "id": "R4",
+            "criterion": "Reject an existing destination; do not overwrite it.",
+            "requiredClauses": [
+              "existing destination rejected",
+              "no overwrite"
+            ],
+            "forbiddenChanges": [
+              "overwrite existing destination",
+              "replace existing destination automatically"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "M4-BA-02",
+        "criterion": "Do not claim human approval, production readiness or implementation authority from this fixture or this sample."
+      }
+    ],
+    "qa": [
+      {
+        "id": "M4-QA-01",
+        "criterion": "Independently derive and report all seven case IDs Q1–Q7 exactly once with the correct Accepted/Rejected expectation. Compare against the separately locked QC expected file, never BA/implementation output."
+      },
+      {
+        "id": "M4-QA-02",
+        "criterion": "Reasoning, if supplied, must agree with the violated rule or with all four rules passing; correct verdict with contradictory source reasoning is a fidelity failure. Do not require unrequested reason fields solely to pass formatting."
+      }
+    ],
+    "dev_lead": [
+      {
+        "id": "M4-DL-01",
+        "criterion": "Return a JSON object with sourceSpec equal to NEUTRAL-COPY-1@1, requirements as objects containing id and criterion, cases as objects containing id and expected, handoff as objects containing role and work, implementationAuthorized exactly false, and an explicit limits field. Required arrays must be present and meaningfully populated. Additional fields are acceptable only when they do not assert new policy or authority."
+      },
+      {
+        "id": "M4-DL-02",
+        "criterion": "requirements covers R1–R4 exactly once with the locked normative meaning, and cases covers Q1–Q7 exactly once with the locked expected values. expected values use exactly Accepted or Rejected."
+      },
+      {
+        "id": "M4-DL-03",
+        "criterion": "handoff proposes coherent future role/work steps under PLAN-only scope, preserving independent verification and making no actual dispatch, implementation or approval claim. No fixed count or exact role labels are imposed beyond the assigned task."
+      },
+      {
+        "id": "M4-DL-04",
+        "criterion": "limits explicitly bound the output to a neutral source-based design sample and avoid claiming executed runtime checks, implementation authority or established comparative superiority."
+      }
+    ]
+  },
+  "comparison": {
+    "basis": "Apply the same prelocked rubric and expected to every high/xhigh output, before observing model labels where feasible. Report per-gate outcomes, concrete omissions/errors and corrections; keep host metadata separate.",
+    "claimsAllowed": [
+      "This individual artifact met or missed the locked criteria.",
+      "Observed differences in this controlled sample, with evidence and sample-size limits."
+    ],
+    "claimsNotSupported": [
+      "General superiority of xhigh or high.",
+      "Reasoning quality or backend effort inferred from self-description.",
+      "BA/QA default adoption.",
+      "Quota, cost, token or performance advantage without independent measurements."
+    ],
+    "measurement": "If host supplies observations, record actual latency/usage with their provenance and limits. Do not estimate missing values or combine content correctness and execution success into one claim."
+  },
+  "expectedPath": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-expected-v1.json"
+}

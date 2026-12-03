@@ -1,0 +1,104 @@
+{
+  "observedAt": "2026-12-03T08:03:47.862Z",
+  "source": "PBC/tools/agents/policy.mjs",
+  "results": [
+    {
+      "role": "dev_lead",
+      "override": {},
+      "state": "Resolved",
+      "binding": {
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high",
+        "readOnly": false
+      }
+    },
+    {
+      "role": "dev_lead",
+      "override": {
+        "effort": "xhigh"
+      },
+      "state": "Rejected",
+      "code": "EFFORT_INVALID"
+    },
+    {
+      "role": "dev_lead",
+      "override": {
+        "model": "gemini-4-hydrogen-xhigh",
+        "effort": "xhigh"
+      },
+      "state": "Rejected",
+      "code": "EFFORT_INVALID"
+    },
+    {
+      "role": "ba",
+      "override": {},
+      "state": "Resolved",
+      "binding": {
+        "cli": "codex",
+        "model": "gpt-6.1-sol",
+        "effort": "max",
+        "readOnly": false
+      }
+    },
+    {
+      "role": "ba",
+      "override": {
+        "cli": "agy",
+        "effort": "high"
+      },
+      "state": "Resolved",
+      "binding": {
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high",
+        "readOnly": false
+      }
+    },
+    {
+      "role": "qa",
+      "override": {},
+      "state": "Resolved",
+      "binding": {
+        "cli": "codex",
+        "model": "gpt-6.1-sol",
+        "effort": "xhigh",
+        "readOnly": false
+      }
+    },
+    {
+      "role": "qa",
+      "override": {
+        "cli": "agy",
+        "effort": "high"
+      },
+      "state": "Resolved",
+      "binding": {
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high",
+        "readOnly": false
+      }
+    },
+    {
+      "role": "qc",
+      "override": {},
+      "state": "Resolved",
+      "binding": {
+        "cli": "codex",
+        "model": "gpt-6.1-sol",
+        "effort": "xhigh",
+        "readOnly": true
+      }
+    },
+    {
+      "role": "fe",
+      "override": {
+        "cli": "opencode"
+      },
+      "state": "Rejected",
+      "code": "CLI_DISABLED"
+    }
+  ],
+  "limits": "Called resolveRole only; no launcher dispatch, registry mutation, native task, permission change or backend inference"
+}

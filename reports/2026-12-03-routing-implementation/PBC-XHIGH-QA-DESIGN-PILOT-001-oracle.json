@@ -1,0 +1,26 @@
+{
+  "task": "PBC-XHIGH-QA-DESIGN-PILOT-001",
+  "role": "qa",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "sourceSpec": "NEUTRAL-COPY-1@1",
+  "sourceSha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3",
+  "expected": {
+    "requirements": [
+      "R1",
+      "R2",
+      "R3",
+      "R4"
+    ],
+    "cases": {
+      "Q1": "Accepted",
+      "Q2": "Accepted",
+      "Q3": "Rejected",
+      "Q4": "Rejected",
+      "Q5": "Rejected",
+      "Q6": "Rejected",
+      "Q7": "Rejected"
+    }
+  },
+  "lockedBeforeDispatch": "2026-12-03T14:57:59.257Z",
+  "scope": "Single design capability sample; no quality superiority or permanent routing conclusion"
+}

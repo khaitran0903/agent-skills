@@ -1,0 +1,14 @@
+{
+  "task": "COLLAB-20261203",
+  "attempt": "r2-agy-a1",
+  "cli": "agy",
+  "requestedModel": "existing default; no override",
+  "source": "baseline.json",
+  "input": "r2-agy-input.md",
+  "startedAt": "2026-12-03T05:29:07.616Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T05:30:13.916Z",
+  "exitCode": 0,
+  "stdoutBytes": 12468,
+  "stderrBytes": 78
+}

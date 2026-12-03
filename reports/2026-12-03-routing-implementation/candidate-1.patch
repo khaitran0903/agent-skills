@@ -1,0 +1,148 @@
+diff --git a/config/agent-registry.json b/config/agent-registry.json
+index c98f13f..4c8a61b 100644
+--- a/config/agent-registry.json
++++ b/config/agent-registry.json
+@@ -11,7 +11,7 @@
+   "ruflo": { "version": "3.71.4", "runtime": "pbc-ruflo-native-cli", "nativeExecution": false },
+   "roles": {
+     "pm": { "cli": "codex", "effort": "max", "skills": ["pbc-delivery-planning", "delivery-planning"] },
+-    "dev_lead": { "cli": "agy", "skills": ["pbc-delivery-planning", "delivery-planning"] },
++    "dev_lead": { "cli": "agy", "model": "gemini-4-hydrogen-xhigh", "effort": "xhigh", "skills": ["pbc-delivery-planning", "delivery-planning"] },
+     "architect": { "cli": "codex", "skills": ["pbc-dotnet-clean-architecture", "pbc-ui-design-system"] },
+     "ba": { "cli": "codex", "effort": "max", "skills": ["pbc-delivery-planning", "delivery-planning", "pbc-requirements-analysis", "requirements-analysis", "ba-mockup-review"] },
+     "data": { "cli": "codex", "skills": ["pbc-dotnet-clean-architecture", "pbc-qa-test-design", "qa-test-design"] },
+diff --git a/docs/development/agent-cli-quickstart.md b/docs/development/agent-cli-quickstart.md
+index 505cd84..3d160c4 100644
+--- a/docs/development/agent-cli-quickstart.md
++++ b/docs/development/agent-cli-quickstart.md
+@@ -164,7 +164,15 @@ Các mã lỗi kiểm soát chính tại `policy.mjs`: `APPROVAL_REQUIRED_MISSIN
+ 
+ Codex dùng `codex.exe exec --model <model> -c model_reasoning_effort=<effort> --sandbox <mode> --ephemeral --json -o <report> -` và đọc prompt bằng stdin trên runner CMD. Không dùng `.ps1`, provider prefix `9router/`, variant hoặc cờ bỏ sandbox.
+ 
+-agy dùng `agy.exe --dangerously-skip-permissions --model <model> --effort high --mode plan|accept-edits --output-format json --print-timeout <task-timeout-seconds>s -p <chỉ dẫn đọc task>`. Cờ `--dangerously-skip-permissions` cho agy headless đã được tiếp nhận tại commit `b2287b0`; không áp dụng cho Codex. Thời hạn print đồng bộ ngân sách task, mặc định 1800s; không còn giới hạn riêng 180s. Plan dùng cho read-only nhưng vẫn phải đối chiếu output và hành vi; không coi exit0/JSON SUCCESS là công cụ đã được cấp. `denied_actions` làm task Failed. Không tự thêm cờ quyền khác hoặc sửa permissions để vượt denial.
++agy dùng `agy.exe --dangerously-skip-permissions --model <resolved-model> --effort <resolved-effort> --mode plan|accept-edits --output-format json --print-timeout <task-timeout-seconds>s -p <chỉ dẫn đọc task>`. Dev Lead dùng riêng `gemini-4-hydrogen-xhigh/xhigh`; FE/UX/UI/Docs và mặc định CLI AGY vẫn `gemini-4-hydrogen-high/high`. Không kết hợp model `-high` với effort `xhigh` hoặc ngược lại. Cờ `--dangerously-skip-permissions` cho agy headless đã được tiếp nhận tại commit `b2287b0`; không áp dụng cho Codex. Thời hạn print đồng bộ ngân sách task, mặc định 1800s; không còn giới hạn riêng 180s. Plan dùng cho read-only nhưng vẫn phải đối chiếu output và hành vi; không coi exit0/JSON SUCCESS là công cụ đã được cấp. `denied_actions` làm task Failed. Không tự thêm cờ quyền khác hoặc sửa permissions để vượt denial.
++
++### Dev Lead xhigh và task đã tồn tại
++
++Model/effort có thứ tự task override → role nếu vẫn cùng CLI → default của CLI đích. Đổi CLI không mang model/effort role cũ. Chỉ cặp Hydrogen xhigh/xhigh của `dev_lead` được thêm vào policy; BA/QA chưa đổi mặc định, OpenCode vẫn disabled. Pilot BA hoặc QA design/oracle bằng AGY/high dùng `task.execution` được giao, không giả có role/schema QA mới. Expected phải có nguồn độc lập cả diễn giải BA lẫn implementation; execution/terminal cần capability riêng.
++
++Không tự suy variant từ effort: muốn Dev Lead về baseline high phải override **cả** `model: gemini-4-hydrogen-high` và `effort: high`. Override mỗi effort high hoặc mỗi model high khi nửa còn lại kế thừa xhigh bị từ chối `EFFORT_INVALID` trước spawn. Không hạ effort/fallback để vượt lỗi. Task đã dispatch giữ binding/argv/policyHash trong record, không resolve lại bằng default mới khi reconcile; task legacy chưa dispatch cần pin cặp từ revision nguồn nếu muốn giữ baseline. Thiếu nguồn thì giữ câu hỏi migration có owner, không tự đoán.
++
++Nghiệm thu routing gồm regression/argv và smoke read-only qua launcher, đúng candidate và fixture hư cấu có mã ngoài prompt. Chuỗi bằng chứng: yêu cầu → resolver → argv → native response/metadata; CLI nhận cờ không chứng minh backend reasoning thực tế hoặc chất lượng tăng. Probe write/command/build/DB chỉ khi cần và có quyền; đọc/ghi file không chứng minh terminal. Rollback chỉ delta đã review, phục hồi cả cặp high/high cùng policy/tests/docs; giữ ledger/task đang chạy và không replay Unknown trước reconcile. Không dùng số vai trò hoặc exit 0 làm bằng chứng tiết kiệm quota; benchmark có rubric/ngân sách/observer trước chạy.
+ 
+ ## Kiểm chứng
+ 
+diff --git a/docs/development/role-profiles.md b/docs/development/role-profiles.md
+index 7f474f4..8b8a55f 100644
+--- a/docs/development/role-profiles.md
++++ b/docs/development/role-profiles.md
+@@ -5,7 +5,7 @@
+ **Ranh giới `Host` vs `dev_lead` vs `pm` vs `maintainer` (`humanOnly`):**
+ - **`Host`** là tác nhân điều hành ngoài CLI chạy launcher (`scripts\pbc-agent.cmd` / `scripts\ruflo.cmd`, gồm `lease-init`, `renew`, `reconcile`, `handoff`, `qc-verdict`, `accept`), kiểm đích thật ngoài `.codex`, duy trì lease TTL 2 giờ (`7200000` ms, `khaitran0903-primary`/`khaitran0903-backup`, activator `khaitran0903`, không daemon) theo [lease policy](policies/lease-policy-v1.json), đối soát inventory nghiệm thu/hồ sơ và gọi `accept` khi đủ gate; không phải một AI role trong registry và tách biệt với `dev_lead`.
+ - **`pm`** (`codex` / `max`) tiếp nhận, phân loại, rà trước có cấu trúc (`pmPreReview` khi được bật theo [authority policy](policies/authority-policy-v1.json): `pmPreReviewThenHumanGate: true`) trước khi trình `khaitran0903`, chốt phạm vi/acceptance/Ready trong quyền được giao, chủ trì xử lý khi chạm ngưỡng escalation **3/1/2** theo [escalation policy](policies/escalation-policy-v1.json) (lịch **24/7 liên tục UTC+7**, cùng quorum theo tác động) và thẩm định kết quả trước khi Host gọi `accept`; không tự ký thay gate con người hoặc thay quyền nghiệp vụ/D5 (vẫn giữ 2 cấp Hiệu trưởng → Chủ tịch HĐQT).
+-- **`dev_lead`** (`agy` / `gemini-4-hydrogen-high`) điều phối kỹ thuật, chốt phương án/bước chẩn đoán, thứ tự task và readiness; tách biệt với `Host`, không giả định headless agy có quyền command và **không** tự nâng quyền để dispatch/accept/release hoặc vượt trạng thái `Blocked` khi thiếu authority/lease hoặc chạm escalation. Nhãn chữ ký AI CLI trong Markdown (`PM (Codex CLI)`, `Lead (agy CLI)`) không thay xác nhận của con người tại human gate.
++- **`dev_lead`** (`agy` / `gemini-4-hydrogen-xhigh`, effort `xhigh` riêng role) điều phối kỹ thuật, chốt phương án/bước chẩn đoán, thứ tự task và readiness; tách biệt với `Host`, không giả định headless agy có quyền command và **không** tự nâng quyền để dispatch/accept/release hoặc vượt trạng thái `Blocked` khi thiếu authority/lease hoặc chạm escalation. FE/UX/UI/Docs và default AGY giữ Hydrogen-high/high; nâng reasoning không mở thêm quyền. Nhãn chữ ký AI CLI trong Markdown (`PM (Codex CLI)`, `Lead (agy CLI)`) không thay xác nhận của con người tại human gate.
+ - **`maintainer`** (`humanOnly: true`, `khaitran0903`, `actorType: "human"`) duyệt các cửa nhạy cảm (`governance`, `business`, `delivery`), chấp nhận rủi ro từng ca UAT hợp lệ theo [waiver policy](policies/waiver-policy-v1.json) (`Production`/`main` cấm cứng `allowWaiver: false`), làm activator/backup policy của lease và giữ quyền merge/phát hành (`release` gate), tách biệt hoàn toàn với `accept`; không dispatch qua CLI.
+ 
+ ## pm
+diff --git a/tools/agents/policy.mjs b/tools/agents/policy.mjs
+index 522f1b3..e320af2 100644
+--- a/tools/agents/policy.mjs
++++ b/tools/agents/policy.mjs
+@@ -25,10 +25,17 @@ export function resolveRole(role, override = {}) {
+   if (registry.disabledClis.includes(cli)) fail('CLI_DISABLED');
+   const base = registry.clis[cli];
+   if (!base) fail('CLI_NOT_CONFIGURED');
+-  const model = override.model ?? base.model;
++  const model = override.model ?? (cli === item.cli ? item.model : undefined) ?? base.model;
+   const effort = override.effort ?? (cli === item.cli ? item.effort : undefined) ?? base.effort;
+   if (!/^[a-z0-9][a-z0-9._/-]{0,99}$/iu.test(model)) fail('MODEL_INVALID');
+-  if (!(cli === 'codex' ? ['none', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'] : ['high']).includes(effort)) fail('EFFORT_INVALID');
++  if (cli === 'codex') {
++    if (!['none', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max'].includes(effort)) fail('EFFORT_INVALID');
++  } else if (cli === 'agy') {
++    // Only the reviewed Hydrogen pairs are enabled; CLI support alone is not policy.
++    const baseline = model === 'gemini-4-hydrogen-high' && effort === 'high';
++    const leadXhigh = role === 'dev_lead' && model === 'gemini-4-hydrogen-xhigh' && effort === 'xhigh';
++    if (!baseline && !leadXhigh) fail('EFFORT_INVALID');
++  } else fail('CLI_NOT_CONFIGURED');
+   return { ownerRole: role, cli, model, effort, executable: base.executable, readOnly: !!item.readOnly, skills: item.skills };
+ }
+ export function shellPath(value) {
+diff --git a/tools/agents/tests/routing.test.mjs b/tools/agents/tests/routing.test.mjs
+index 236c2a1..8957af6 100644
+--- a/tools/agents/tests/routing.test.mjs
++++ b/tools/agents/tests/routing.test.mjs
+@@ -12,16 +12,43 @@ test('prefix selects the actual runtime and keeps the requested work', () => {
+   for (const input of ['Ruflo:', 'ITS: sửa', 'tài liệu ghi Ruflo: sửa']) assert.throws(() => routeRequest(input));
+ });
+ 
+-test('every active role uses the adopted ITS CLI and effort', () => {
+-  const expected = { pm: ['codex', 'max'], ba: ['codex', 'max'], be: ['codex', 'high'], platform: ['codex', 'high'], architect: ['codex', 'xhigh'], data: ['codex', 'xhigh'], qa: ['codex', 'xhigh'], qc: ['codex', 'xhigh'], security: ['codex', 'xhigh'], dev_lead: ['agy', 'high'], ux_ui: ['agy', 'high'], fe: ['agy', 'high'], docs: ['agy', 'high'] };
++test('Dev Lead alone uses Hydrogen xhigh; other adopted bindings stay unchanged', () => {
++  const expected = { pm: ['codex', 'max'], ba: ['codex', 'max'], be: ['codex', 'high'], platform: ['codex', 'high'], architect: ['codex', 'xhigh'], data: ['codex', 'xhigh'], qa: ['codex', 'xhigh'], qc: ['codex', 'xhigh'], security: ['codex', 'xhigh'], dev_lead: ['agy', 'xhigh'], ux_ui: ['agy', 'high'], fe: ['agy', 'high'], docs: ['agy', 'high'] };
+   for (const [role, values] of Object.entries(expected)) {
+     const binding = resolveRole(role);
+     assert.deepEqual([binding.cli, binding.effort], values, role);
+-    assert.equal(binding.model, binding.cli === 'codex' ? 'gpt-6.1-sol' : 'gemini-4-hydrogen-high');
++    assert.equal(binding.model, binding.cli === 'codex' ? 'gpt-6.1-sol' : role === 'dev_lead' ? 'gemini-4-hydrogen-xhigh' : 'gemini-4-hydrogen-high');
+   }
+   assert.throws(() => resolveRole('maintainer'), { code: 'ROLE_HUMAN_ONLY' });
+ });
+ 
++test('role model and effort apply only on the same CLI; task overrides must form a supported pair', () => {
++  const lead = resolveRole('dev_lead');
++  assert.deepEqual([lead.cli, lead.model, lead.effort], ['agy', 'gemini-4-hydrogen-xhigh', 'xhigh']);
++  const baseline = resolveRole('dev_lead', { model: 'gemini-4-hydrogen-high', effort: 'high' });
++  assert.deepEqual([baseline.model, baseline.effort], ['gemini-4-hydrogen-high', 'high']);
++  const codex = resolveRole('dev_lead', { cli: 'codex' });
++  assert.deepEqual([codex.cli, codex.model, codex.effort], ['codex', 'gpt-6.1-sol', 'xhigh']);
++  const taskOverride = resolveRole('dev_lead', { cli: 'codex', model: 'gpt-6.1-sol', effort: 'high' });
++  assert.deepEqual([taskOverride.model, taskOverride.effort], ['gpt-6.1-sol', 'high']);
++  for (const role of ['ba', 'qa']) {
++    const pilot = resolveRole(role, { cli: 'agy' });
++    assert.deepEqual([pilot.model, pilot.effort], ['gemini-4-hydrogen-high', 'high']);
++  }
++  for (const override of [
++    { effort: 'high' }, { model: 'gemini-4-hydrogen-high' },
++    { model: 'gemini-4-hydrogen-high', effort: 'xhigh' },
++    { model: 'gemini-4-hydrogen-xhigh', effort: 'high' },
++    { model: 'gemini-4-hydrogen-medium', effort: 'medium' },
++    { model: 'unsupported-model', effort: 'high' }, { effort: 'max' },
++  ]) assert.throws(() => resolveRole('dev_lead', override), { code: 'EFFORT_INVALID' });
++  for (const role of ['ux_ui', 'fe', 'docs', 'ba', 'qa', 'platform']) {
++    assert.throws(() => resolveRole(role, { cli: 'agy', model: 'gemini-4-hydrogen-xhigh', effort: 'xhigh' }), { code: 'EFFORT_INVALID' });
++  }
++  assert.throws(() => resolveRole('dev_lead', { cli: 'opencode' }), { code: 'CLI_DISABLED' });
++  assert.throws(() => resolveRole('dev_lead', { model: 'gpt&whoami' }), { code: 'MODEL_INVALID' });
++});
++
+ test('an explicit CLI uses defaults of that CLI, not overrides for the old CLI', () => {
+   assert.equal(resolveRole('be', { cli: 'agy' }).effort, 'high');
+   assert.equal(resolveRole('docs', { cli: 'codex' }).effort, 'xhigh');
+@@ -61,6 +88,8 @@ test('commands pass resolved model and effort as actual CLI flags with file-base
+   assert.match(codex, /- < "D:\\PBC space\\task.md"/u);
+   const agy = commandLine(resolveRole('fe'), files);
+   assert.match(agy, /--model gemini-4-hydrogen-high --effort high --mode plan/u);
++  assert.match(commandLine(resolveRole('dev_lead'), files), /--model gemini-4-hydrogen-xhigh --effort xhigh --mode plan/u);
++  assert.match(commandLine(resolveRole('dev_lead'), { ...files, mode: 'workspace-write' }), /--model gemini-4-hydrogen-xhigh --effort xhigh --mode accept-edits/u);
+   // b2287b0 adopted this flag for agy headless only; Codex keeps its sandbox.
+   for (const role of Object.keys(registry.roles).filter(role => !registry.roles[role].humanOnly)) {
+     const binding = resolveRole(role);
+@@ -80,6 +109,16 @@ test('commands pass resolved model and effort as actual CLI flags with file-base
+   assert.throws(() => commandLine(resolveRole('be'), { ...files, promptFile: 'D:\\%injection%\\file' }), { code: 'UNSAFE_SHELL_PATH' });
+ });
+ 
++test('a recorded high binding stays pinned when rendering an existing attempt after the default changes', () => {
++  const recorded = { ownerRole: 'dev_lead', cli: 'agy', model: 'gemini-4-hydrogen-high', effort: 'high', executable: 'agy.exe', readOnly: false, skills: [] };
++  const before = structuredClone(recorded);
++  const command = commandLine(recorded, files);
++  assert.match(command, /--model gemini-4-hydrogen-high --effort high --mode plan/u);
++  assert.doesNotMatch(command, /xhigh/u);
++  assert.deepEqual(recorded, before);
++  assert.equal(resolveRole('dev_lead').effort, 'xhigh');
++});
++
+ test('denied actions and sibling paths cannot pass verification', () => {
+   assert.equal(hasDeniedActions({ status: 'SUCCESS', result: { denied_actions: ['command'] } }), true);
+   assert.equal(hasDeniedActions({ denied_actions: [] }), false);

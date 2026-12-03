@@ -1,0 +1,14 @@
+[
+  {
+    "path": "reports/2026-12-03-implementation/validate-candidate.py",
+    "sha256Executed": "b83e87bf049e3b1e292c1dd0cf1c1e98bc40da465a263ddd0cb00635e7e63252",
+    "sha256Published": "81f64ecdba785a408485ea7df5a8a2440e1979f595349bf9e38f2363676808f0",
+    "change": "Publication portability only: external validation dependency directory is supplied by AGENT_SKILLS_VALIDATION_DEPS. Historical test results were produced with the executed version; this edit is not a rerun."
+  },
+  {
+    "path": "reports/2026-12-03-implementation/validate-delta.py",
+    "sha256Executed": "5467c4d9f01d553a46c7862da86108c62cd7e86870328b90b997027c863d7789",
+    "sha256Published": "282f040f39d7523efa11c4659cfd264030401621be2352cb785dfab3b76d33c9",
+    "change": "Publication portability only: external validation dependency directory is supplied by AGENT_SKILLS_VALIDATION_DEPS. Historical test results were produced with the executed version; this edit is not a rerun."
+  }
+]

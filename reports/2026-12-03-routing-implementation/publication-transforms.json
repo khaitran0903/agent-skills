@@ -1,0 +1,134 @@
+[
+  {
+    "path": "reports/2026-12-03-routing-implementation/candidate-2-source.md",
+    "sha256Original": "e160ac668183c3373a05e4da8058f927b891c7c3761a84ee1a1040cea91fa877",
+    "sha256Published": "0865568255bc028b9d2ca91a92a03b243cd2f528b684af5c70f1a888c9085418",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/close-agy-input.md",
+    "sha256Original": "53d30f4e5078a7ed68d2fb4b44b8091a0be0b93af7f1db20b6afc4d42d9f2dd4",
+    "sha256Published": "5367b17c299ef867886c089d5a1c03ac82574946efd98b95e43fb33db734e442",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/close-agy-runtime.log",
+    "sha256Original": "650631a6397e3a4b7bb01d3898c18ce2a3317a28e441faa428b6f42214dfcd73",
+    "bytesOriginal": 20605,
+    "action": "Omit verbose runtime diagnostics; native response, status and stderr retained"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/close-opencode-input.md",
+    "sha256Original": "53d30f4e5078a7ed68d2fb4b44b8091a0be0b93af7f1db20b6afc4d42d9f2dd4",
+    "sha256Published": "5367b17c299ef867886c089d5a1c03ac82574946efd98b95e43fb33db734e442",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-SMOKE-001-native-response.json",
+    "sha256Original": "cb1908c6657633548e894f2bd43b5f1ed64f4834167ac29cca387becc8f74a36",
+    "sha256Published": "1e6834653afd0aec91ac65befccd3e862d2a693960246e9bd00fa1168d948a56",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-SMOKE-001-stdout.json",
+    "sha256Original": "0ce96079c4e4b1bb1a4ff865389177f916e4f2d0366be723c153d0c5ccd2eae5",
+    "sha256Published": "df5478873681efee08feccb09e430ebaee29b07ee05bb322185a9d5df9f30f5a",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-SMOKE-002-native-response.json",
+    "sha256Original": "9bb3f627b7ab5ed2410b2fe30c8380158df55b886a6a8397f6593d6aff3d9d0b",
+    "sha256Published": "f5077717e341f663b4fc7d0bcf325e46759aa1fc947dab4ff200ee9dc63c6573",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-SMOKE-002-stdout.json",
+    "sha256Original": "57f5c679b2628c16d6b00f9fa810af1943132f99a333798316420d051006852d",
+    "sha256Published": "cf2a76ff444098ebed83fa6ea2bb992370682faf936d352b57d1ebc3db5ef765",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/pbc-suite-initial.txt",
+    "sha256Original": "3ddc588daf2daabccb9966781dafe6806442d010a97df3c0565b1140d7dc5721",
+    "sha256Published": "04d13c588a5ec09ffa689fad14636dfc6272f224600b7b4bdf59b267884ca89f",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-001-stdout.json",
+    "sha256Original": "3588915640db3fca3f2de59718c3c3c1e6ccac18b831be1dfb3b30f7c713e913",
+    "sha256Published": "5ea82c56c910e765cf99cfc1789f43d7d4de823630609bc130e1df03cbc571fc",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-002-stdout.json",
+    "sha256Original": "da2cacb0525e7239d1bba7afab0e88e729b2eef198f6bb331a2f5f1374b8b5ce",
+    "sha256Published": "eb8545c0673e4a467739ce3a2cdf58444143a72fb211a096378dc0d5b33c657b",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-XHIGH-QA-DESIGN-PILOT-001-stdout.json",
+    "sha256Original": "a0fd6e14467b65af64bf7423c1fb524dc43c5486063149c977288ce5bda42a11",
+    "sha256Published": "c4efda2abd91a7c3c918a77eb1950767b26c77a279b3822faeb2008041464112",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/r2-agy-runtime.log",
+    "sha256Original": "d945cf4dbd05a7b8f4a17682477fb832603b5ba7c91629f508b49866f425ebd5",
+    "bytesOriginal": 19199,
+    "action": "Omit verbose runtime diagnostics; native response, status and stderr retained"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/evidence-agy-input.md",
+    "sha256Original": "4c69cf19f3f84e0cea1944be8ce5383fcd2efbfeb408ef3da9f55284032e87ec",
+    "sha256Published": "2a60f1d51f8b6e122784e6b2ca804e1d7062ec0b4caf852d62dc9190ef968067",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/evidence-opencode-input.md",
+    "sha256Original": "6d48e7f4a03c8625301a6420d2db9634d709a66107d05c80587aaf0d35dddbf6",
+    "sha256Published": "e715193b2c40a21c8018a8516f3aa65e916b793435ed9dfc6789febc463538a9",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/evidence-agy-runtime.log",
+    "sha256Original": "1ab4b7591014ba93246002d42947055e9742e33b6d1b7a2101e4617210362bad",
+    "bytesOriginal": 18491,
+    "action": "Omit verbose runtime diagnostics; native response, status and stderr retained"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001-result.json",
+    "sha256Original": "98dc57787f50cf9d15ceddd3306c0c8e18b532c773dced97a7099c33699a060a",
+    "sha256Published": "aef7027c40a7681df9598adb731b9fa62609ed15c0969ea25b305e0e610fb475",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001-stdout.json",
+    "sha256Original": "559a776ed4ed2d18d2af9e43cb6d883fdd09fabe1901f6d7fea8eff3d91ea6fc",
+    "sha256Published": "186067bb7416186f7c297196bd907630cce04ba589b9e6cc376a00c45c88db93",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-001-result.json",
+    "sha256Original": "a8c6e234a939418fd098da0d0aecb25ab964658a9e389e8468bc33c81147eeee",
+    "sha256Published": "f061bcf0ab3d67e60a1dc22ad6f626004f48f5ba67219039032b0d71e145a389",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-001-stdout.json",
+    "sha256Original": "6bd9c19c3fd8baebdfce699c1ff3713a9cddee973bdec301647bd55d55ec8f61",
+    "sha256Published": "0ea5a89a1c28dc3d835e441468c9817aa58ec9b74c602299fcb59c3fe93006f2",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-result.json",
+    "sha256Original": "e90c5f24e1f9db8369b138748cd763d823b76d0ffe1201538f0e9a7f77f79429",
+    "sha256Published": "31c6358c42266c2abdc2b2ec620ba08839eb0cc4aec52be29bb8f3876b5471a4",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  },
+  {
+    "path": "reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-stdout.json",
+    "sha256Original": "791a2cb1da44d8c756a7221087d1dbb66643b8309b56e058ffc4bb5adbe66c22",
+    "sha256Published": "3107d2ae29c5f1216d0a4732b4956751420827f0dc6c525a8eb0198a741f7c41",
+    "action": "Replace real machine roots with repo labels; verbatim source excerpts are a publication view, source bytes are identified by candidate manifest"
+  }
+]

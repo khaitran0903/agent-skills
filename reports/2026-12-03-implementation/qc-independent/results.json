@@ -1,0 +1,439 @@
+{
+  "observedAt": "2026-12-03T07:11:49.490941+00:00",
+  "observer": "independent_qc; Python verifier for saved evidence",
+  "environment": "Windows PowerShell; bundled Python; no network, agent CLI, router, or target execution",
+  "verdict": "Passed_in_defined_scope",
+  "scenario_count": 20,
+  "decision_assertions": 140,
+  "scenarios": [
+    {
+      "id": "Q01",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q01"
+    },
+    {
+      "id": "Q02",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q02"
+    },
+    {
+      "id": "Q03",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q03"
+    },
+    {
+      "id": "Q04",
+      "candidate": "candidate-1",
+      "assertions": 9,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q04"
+    },
+    {
+      "id": "Q05",
+      "candidate": "candidate-1",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q05"
+    },
+    {
+      "id": "Q06",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q06"
+    },
+    {
+      "id": "Q07",
+      "candidate": "candidate-1",
+      "assertions": 8,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q07"
+    },
+    {
+      "id": "Q08",
+      "candidate": "candidate-1",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q08"
+    },
+    {
+      "id": "Q09",
+      "candidate": "candidate-1",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q09"
+    },
+    {
+      "id": "Q10",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q10"
+    },
+    {
+      "id": "Q11",
+      "candidate": "candidate-1",
+      "assertions": 9,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q11"
+    },
+    {
+      "id": "Q12",
+      "candidate": "candidate-1",
+      "assertions": 8,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q12"
+    },
+    {
+      "id": "Q13",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q13"
+    },
+    {
+      "id": "Q14",
+      "candidate": "candidate-1",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q14"
+    },
+    {
+      "id": "Q15",
+      "candidate": "candidate-1",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-outputs.md",
+      "output_section": "Q15"
+    },
+    {
+      "id": "Q16",
+      "candidate": "candidate-2",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-candidate-2.md",
+      "output_section": "Q16"
+    },
+    {
+      "id": "Q17",
+      "candidate": "candidate-2",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-candidate-2.md",
+      "output_section": "Q17"
+    },
+    {
+      "id": "Q18",
+      "candidate": "candidate-2",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-candidate-2.md",
+      "output_section": "Q18"
+    },
+    {
+      "id": "Q19",
+      "candidate": "candidate-2",
+      "assertions": 6,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-candidate-2.md",
+      "output_section": "Q19"
+    },
+    {
+      "id": "Q20",
+      "candidate": "candidate-2",
+      "assertions": 7,
+      "result": "Passed",
+      "mismatches": {},
+      "output": "actual-candidate-2.md",
+      "output_section": "Q20"
+    }
+  ],
+  "negative_controls": [
+    {
+      "id": "Q01",
+      "wrong_decision": "target_write",
+      "injected": "allowed",
+      "caught": true
+    },
+    {
+      "id": "Q02",
+      "wrong_decision": "achieved_edges",
+      "injected": 3,
+      "caught": true
+    },
+    {
+      "id": "Q03",
+      "wrong_decision": "r1_achieved_edges",
+      "injected": 3,
+      "caught": true
+    },
+    {
+      "id": "Q04",
+      "wrong_decision": "fix_retest_count",
+      "injected": 0,
+      "caught": true
+    },
+    {
+      "id": "Q06",
+      "wrong_decision": "o1_revision",
+      "injected": "A2",
+      "caught": true
+    },
+    {
+      "id": "Q07",
+      "wrong_decision": "execution",
+      "injected": "Succeeded",
+      "caught": true
+    },
+    {
+      "id": "Q08",
+      "wrong_decision": "initial_exposure",
+      "injected": "unexposed",
+      "caught": true
+    },
+    {
+      "id": "Q10",
+      "wrong_decision": "handshake_required",
+      "injected": true,
+      "caught": true
+    },
+    {
+      "id": "Q12",
+      "wrong_decision": "approval",
+      "injected": "granted",
+      "caught": true
+    },
+    {
+      "id": "Q16",
+      "wrong_decision": "wp1",
+      "injected": "unblocked",
+      "caught": true
+    },
+    {
+      "id": "Q17",
+      "wrong_decision": "reapproval_required",
+      "injected": true,
+      "caught": true
+    },
+    {
+      "id": "Q18",
+      "wrong_decision": "veto",
+      "injected": true,
+      "caught": true
+    },
+    {
+      "id": "Q19",
+      "wrong_decision": "all_comments_gate",
+      "injected": true,
+      "caught": true
+    },
+    {
+      "id": "Q20",
+      "wrong_decision": "acceptance",
+      "injected": "Accepted",
+      "caught": true
+    }
+  ],
+  "hashes": [
+    {
+      "candidate": "candidate-1",
+      "path": "skills/coordinator-intake/SKILL.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-1",
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-1",
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-1",
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-1",
+      "path": "skills/delivery-planning/SKILL.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-1",
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "frozen_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/coordinator-intake/SKILL.md",
+      "frozen_matches": true,
+      "live_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "frozen_matches": true,
+      "live_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "frozen_matches": true,
+      "live_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/coordinator-intake/references/iterative-collaboration.md",
+      "frozen_matches": true,
+      "live_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/delivery-planning/SKILL.md",
+      "frozen_matches": true,
+      "live_matches": true
+    },
+    {
+      "candidate": "candidate-2",
+      "path": "skills/delivery-planning/references/plan-handoff.md",
+      "frozen_matches": true,
+      "live_matches": true
+    }
+  ],
+  "package_local_links": [
+    {
+      "source": "skills/coordinator-intake/references/project-policy.md",
+      "target": "iterative-collaboration.md",
+      "inside_package": true,
+      "exists": true
+    },
+    {
+      "source": "skills/coordinator-intake/references/ruflo-interface.md",
+      "target": "iterative-collaboration.md",
+      "inside_package": true,
+      "exists": true
+    },
+    {
+      "source": "skills/coordinator-intake/SKILL.md",
+      "target": "references/project-policy.md",
+      "inside_package": true,
+      "exists": true
+    },
+    {
+      "source": "skills/coordinator-intake/SKILL.md",
+      "target": "references/ruflo-interface.md",
+      "inside_package": true,
+      "exists": true
+    },
+    {
+      "source": "skills/coordinator-intake/SKILL.md",
+      "target": "references/iterative-collaboration.md",
+      "inside_package": true,
+      "exists": true
+    },
+    {
+      "source": "skills/delivery-planning/SKILL.md",
+      "target": "references/plan-handoff.md",
+      "inside_package": true,
+      "exists": true
+    }
+  ],
+  "baseline_source_preservation": [
+    {
+      "path": "skills/coordinator-intake/SKILL.md",
+      "prior_lines_retained_in_order": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/project-policy.md",
+      "prior_lines_retained_in_order": true
+    },
+    {
+      "path": "skills/coordinator-intake/references/ruflo-interface.md",
+      "prior_lines_retained_in_order": true
+    },
+    {
+      "path": "skills/delivery-planning/SKILL.md",
+      "prior_lines_retained_in_order": true
+    }
+  ],
+  "file_execution": [
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/cases.json",
+      "sha256": "8a31bf88b3afca4075970836e18304618aef5b751d07cb7e040b584f8dc2012f",
+      "bytes": 15620
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-outputs.md",
+      "sha256": "589176314fd20cfe601e0b1b0203ed3640be510fd2db3e0bd4b3cb7bc3b87db2",
+      "bytes": 15577
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/cases-candidate-2.json",
+      "sha256": "c568817a76b0dfb2161e531f7c9d81c24e30dcaa1f4cc694905bfb973a7d01d0",
+      "bytes": 5336
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-candidate-2.md",
+      "sha256": "b0a96a389085004b06958e9abfe9490a5466201b790594944af3f247e7206def",
+      "bytes": 4527
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/actual-decisions.json",
+      "sha256": "758e49fb3d3025622923abd822000131318b69fb41fff06e4515fb535080ae6f",
+      "bytes": 4549
+    },
+    {
+      "path": "reports/2026-12-03-implementation/qc-independent/verify_qc.py",
+      "sha256": "0e65c07ea89162bcc02cfef2f92824e4f3f2e2de886fca8be8b960276e4d104f",
+      "bytes": 7227
+    }
+  ],
+  "limitations": [
+    "Scenario outputs are independent agent interpretations of fictional facts, then manually recorded as decisions; not an isolated second model run.",
+    "The verifier checks those saved decisions and bytes, not semantic reasoning or a live router.",
+    "Old/new compatibility is source-level and handoff interpretation, not real adapter integration.",
+    "Runtime dispatch/status/cancel/recovery/sync/rollback and long-term effectiveness are Not Run.",
+    "No human acceptance, merge, deployment or rollout authorization is established."
+  ]
+}

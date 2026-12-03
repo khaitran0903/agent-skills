@@ -1,0 +1,13 @@
+{
+  "task": "ROUTING-IMPLEMENT-20261203",
+  "attempt": "r1-codex-a1",
+  "cli": "codex",
+  "requestedEffort": "xhigh",
+  "requestedModel": "existing model; effort override only",
+  "input": "reports/2026-12-03-routing-implementation/r1-codex-input.md",
+  "startedAt": "2026-12-03T14:35:26.977Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T14:36:31.678Z",
+  "exitCode": 0,
+  "stdoutBytes": 4139
+}

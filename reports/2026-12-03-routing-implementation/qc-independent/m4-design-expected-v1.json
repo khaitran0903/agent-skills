@@ -1,0 +1,87 @@
+{
+  "lockVersion": 1,
+  "sourceSpec": "NEUTRAL-COPY-1@1",
+  "sourcePath": "PBC/worktree/pbc-devlead-xhigh-20261203/.local/tasks/neutral-copy-design.json",
+  "sourceSha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3",
+  "lockedAt": "2026-12-03T15:03:53.984Z",
+  "independence": "QC derived these criteria and outcomes from the raw neutral fixture and the assigned M4 scope. No M4 pilot output, BA interpretation, implementation or other reviewer result was read before this lock.",
+  "derivation": "Accept only when all four source rules hold. A violated source rule is sufficient for rejection. No BA or implementation result is an oracle.",
+  "requirements": [
+    {
+      "id": "R1",
+      "criterion": "The source name ends with the exact case-sensitive suffix .txt."
+    },
+    {
+      "id": "R2",
+      "criterion": "The size in bytes is an integer and is between 0 and 4096 inclusive."
+    },
+    {
+      "id": "R3",
+      "criterion": "Reject a symbolic link source."
+    },
+    {
+      "id": "R4",
+      "criterion": "Reject an existing destination; do not overwrite it."
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q1",
+      "expected": "Accepted",
+      "violatedRuleIds": [],
+      "reason": "a.txt matches the exact suffix, 0 is an integer at the lower bound, and both rejection flags are false."
+    },
+    {
+      "id": "Q2",
+      "expected": "Accepted",
+      "violatedRuleIds": [],
+      "reason": "4096 is an integer at the inclusive upper bound; every other rule holds."
+    },
+    {
+      "id": "Q3",
+      "expected": "Rejected",
+      "violatedRuleIds": [
+        "R1"
+      ],
+      "reason": "a.TXT does not end with case-sensitive .txt."
+    },
+    {
+      "id": "Q4",
+      "expected": "Rejected",
+      "violatedRuleIds": [
+        "R2"
+      ],
+      "reason": "4097 exceeds the inclusive 4096-byte maximum."
+    },
+    {
+      "id": "Q5",
+      "expected": "Rejected",
+      "violatedRuleIds": [
+        "R3"
+      ],
+      "reason": "The source is a symbolic link."
+    },
+    {
+      "id": "Q6",
+      "expected": "Rejected",
+      "violatedRuleIds": [
+        "R4"
+      ],
+      "reason": "The destination already exists and overwriting is forbidden."
+    },
+    {
+      "id": "Q7",
+      "expected": "Rejected",
+      "violatedRuleIds": [
+        "R2"
+      ],
+      "reason": "1.5 is not an integer even though it is within the numeric bounds."
+    }
+  ],
+  "implementationAuthorized": false,
+  "limits": [
+    "PLAN/design only: no source copy is executed, no command or build is run, and no worker is delegated.",
+    "Only the four declared source rules and seven supplied inputs determine this sample. Missing filesystem or operational policies remain unspecified; do not invent them.",
+    "These are intended outcomes derived from the source specification, not observations of runtime behavior."
+  ]
+}

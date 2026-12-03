@@ -1,0 +1,18 @@
+{
+  "lockedAt": "2026-12-03T08:05:16.573Z",
+  "artifacts": [
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-agy.md",
+      "sha256": "3013ad64518392cde290146a7736d5f4f3fdd47815ce997d14b97637e0aa8f9c"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-opencode.md",
+      "sha256": "0618fb1d59b090b4ca0f93e9c49d5e3018203f9ab72ce1b729cdb330462bd068"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r1-codex.md",
+      "sha256": "918a6112dbdfa5d1f61970beb8dbb225ae76d64a421172f3447bea617f472bf4"
+    }
+  ],
+  "exposure": "No peer outputs in Round 1; AGY a2 additionally saw new pre-inference variant-conflict observation before others; all receive it in Round 2"
+}

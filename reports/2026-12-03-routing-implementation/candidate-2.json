@@ -1,0 +1,42 @@
+{
+  "revision": "candidate-2",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "files": [
+    {
+      "path": "config/agent-registry.json",
+      "sha256": "bd1b0db10def9c3543d0bd69f5d0db441dfd5ff97e30487b8ef5a0867cca3b69"
+    },
+    {
+      "path": "docs/development/agent-cli-quickstart.md",
+      "sha256": "c117203574b959419f30be79fba914d20b6d9b357a9ca6908fc4ce74e46dc6b9"
+    },
+    {
+      "path": "docs/development/agent-orchestration.md",
+      "sha256": "ef794fbfc31e2ae546104fbf6c5b2e1575a28788f34327e5d140111910469144"
+    },
+    {
+      "path": "docs/development/approvals/devlead-xhigh-20261203-authorization.json",
+      "sha256": "bcfd64492aa46077f7ac3e69df67a11c3ca6f7b98bc532170663c1d0fdeb5528"
+    },
+    {
+      "path": "docs/development/rbac-matrix-execution-evaluation-acceptance-plan.md",
+      "sha256": "083d1ea7030fae63ba0a51be66287ea3535b39a354dbc12c1f2900d1598a12fd"
+    },
+    {
+      "path": "docs/development/role-profiles.md",
+      "sha256": "53ef598771cde41ffebd866c420ff0458c56c578d4ea02c64e7467f240dd14a6"
+    },
+    {
+      "path": "tools/agents/policy.mjs",
+      "sha256": "c8baaedce4103875208a282782ed74cd57e7f2ef28258e213368f8393f03db1f"
+    },
+    {
+      "path": "tools/agents/tests/governance.test.mjs",
+      "sha256": "cf0fd486d7ea8fdf1a55d96b4cc6d9d9875ff7c130cbc26879a754812c536da2"
+    },
+    {
+      "path": "tools/agents/tests/routing.test.mjs",
+      "sha256": "12fe2ea34064eb7647b1c5e55bc84fb68cc62efad74f7a58c08c1b45e3825de6"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "task": "ROUTING-IMPLEMENT-20261203",
+  "attempt": "close-agy-a1",
+  "cli": "agy",
+  "requestedEffort": "xhigh",
+  "requestedModel": "gemini-4-hydrogen-xhigh",
+  "input": "reports/2026-12-03-routing-implementation/close-agy-input.md",
+  "startedAt": "2026-12-03T14:51:25.542Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T14:53:58.338Z",
+  "exitCode": 0,
+  "stdoutBytes": 5805
+}

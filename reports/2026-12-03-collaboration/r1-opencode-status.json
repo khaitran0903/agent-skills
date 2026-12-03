@@ -1,0 +1,14 @@
+{
+  "task": "COLLAB-20261203",
+  "attempt": "r1-opencode",
+  "cli": "opencode",
+  "requestedModel": "existing default; no override",
+  "source": "baseline.json",
+  "input": "r1-opencode-input.md",
+  "startedAt": "2026-12-03T05:22:53.374Z",
+  "state": "TimedOut",
+  "finishedAt": "2026-12-03T05:27:53.683Z",
+  "exitCode": 1,
+  "stdoutBytes": 2741,
+  "stderrBytes": 0
+}

@@ -1,0 +1,17 @@
+{
+  "lockedAt": "2026-12-03T08:09:00.139Z",
+  "artifacts": [
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-agy.md",
+      "sha256": "8c984f3afccc4a1fe7b436bf0c8ce3f7fb9b68099acf63010772c7b09cb3aa2c"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-opencode.md",
+      "sha256": "8a4480c9f3f05265091e48b63603fa742236c56967ec5c8484c4090af71fe0c5"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-cli-routing-meeting/r2-codex.md",
+      "sha256": "355866f9650ff86325674765d971ea3d5ef68abea77898cb102bd42a11a74598"
+    }
+  ]
+}

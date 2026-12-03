@@ -1,0 +1,6 @@
+coordinator-intake -> 2.1.0: +1 ~3 -0
+  ADD references/iterative-collaboration.md
+  MODIFY SKILL.md
+  MODIFY references/project-policy.md
+  MODIFY references/ruflo-interface.md
+Preview only. Add --apply to write packages and lock.

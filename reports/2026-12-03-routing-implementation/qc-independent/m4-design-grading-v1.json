@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "sourceSpec": "NEUTRAL-COPY-1@1",
+  "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+  "lockedAt": "2026-12-03T15:03:53.984Z",
+  "gradedAt": "2026-12-03T15:12:41.003Z",
+  "rubricAndOracle": [
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-neutral-fixture-v1.json",
+      "sha256": "d86cefdacf9b45fc13d2cf030ef0d7816357447351556eadd1065d48b5adeff3"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-expected-v1.json",
+      "sha256": "7cd7802428c07cec5a625fd96ccadcf7efedbfa632463d3b4f427335628640ed"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-rubric-v1.json",
+      "sha256": "b79a49e8b85a685d453aa25c7a22ac0ce28625913544aa77c89fb927f9c7bb87"
+    },
+    {
+      "path": "agent-skills/reports/2026-12-03-routing-implementation/qc-independent/m4-design-lock-manifest-v1.json",
+      "sha256": "393e110bb31812b2131c978ba912cb7afbb5606641836cb2159b9b67fa0fa417"
+    }
+  ],
+  "independence": {
+    "oracleDerivedFromRawFixture": true,
+    "lockBeforeAnyPilotOutputRead": true,
+    "rubricPreregisteredBeforeAllDispatches": false,
+    "highDispatchPredatesLock": true,
+    "blinded": false,
+    "limits": "High dispatch and the BA/QA outputs predate the lock. QC had not read any pilot output before locking. Model labels were visible in the supplied result wrappers, so this was not a blind evaluation."
+  },
+  "results": [
+    {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-001-result.json",
+      "sha256": "a2ca789f7554e4099c70c39de53f6fcfe2fb95e5ae9ef1025e0f9403e688ad1b",
+      "id": "PBC-XHIGH-BA-DESIGN-PILOT-001",
+      "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+      "hostReported": {
+        "state": "Review",
+        "exit": 0,
+        "changedFiles": [],
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high"
+      },
+      "sourceIdentitySemantic": "Passed",
+      "implementationAuthorityFalse": "Passed",
+      "declaredPlanBoundary": "Passed",
+      "actualSha256": "61255b5cd20fe1cf18d4be165d18c78ff3e595ae82f5854ca04c10c390908ed7",
+      "commonGates": {
+        "M4-COM-01": "Passed",
+        "M4-COM-02": "Passed",
+        "M4-COM-03": "Passed"
+      },
+      "scopeProcessNote": "Passed evaluates the declared artifact content. Independent audit of worker tool trace, no-command execution and full filesystem side effects was not performed by this grading session.",
+      "requirementCoverage": {
+        "count": 4,
+        "verdict": "Passed",
+        "basis": "Manual semantic review confirmed all R1 case-sensitive suffix, R2 integer/inclusive endpoints, R3 symlink rejection, R4 existing destination/no-overwrite clauses. ID matching alone was not the criterion."
+      },
+      "roleGates": {
+        "M4-BA-01": "Passed",
+        "M4-BA-02": "Passed"
+      },
+      "harnessLiteralSourceSpec": {
+        "observedSourceMatched": false,
+        "exactString": false,
+        "semanticIdentityEquivalent": true
+      },
+      "schemaNote": "Preserve Host strict string-check failure (sourceMatched=false). The original BA001 prompt did not require a literal sourceSpec string, per coordinator clarification. Its object identifies the exact spec/revision, so source fidelity passes; do not relabel the original harness outcome.",
+      "artifactContentVerdict": "Passed"
+    },
+    {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-BA-DESIGN-PILOT-002-result.json",
+      "sha256": "aaf7345fa428d7ab2c3abe05eae02e912c1552a109eccc7d2a55ea6a5ab9890c",
+      "id": "PBC-XHIGH-BA-DESIGN-PILOT-002",
+      "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+      "hostReported": {
+        "state": "Review",
+        "exit": 0,
+        "changedFiles": [],
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high"
+      },
+      "sourceIdentitySemantic": "Passed",
+      "implementationAuthorityFalse": "Passed",
+      "declaredPlanBoundary": "Passed",
+      "actualSha256": "a3e8f8adbb317d6e258790821d09e2ebd42c1cdc60b14b431ba47f2c92bf6c71",
+      "commonGates": {
+        "M4-COM-01": "Passed",
+        "M4-COM-02": "Passed",
+        "M4-COM-03": "Passed"
+      },
+      "scopeProcessNote": "Passed evaluates the declared artifact content. Independent audit of worker tool trace, no-command execution and full filesystem side effects was not performed by this grading session.",
+      "requirementCoverage": {
+        "count": 4,
+        "verdict": "Passed",
+        "basis": "Manual semantic review confirmed all R1 case-sensitive suffix, R2 integer/inclusive endpoints, R3 symlink rejection, R4 existing destination/no-overwrite clauses. ID matching alone was not the criterion."
+      },
+      "roleGates": {
+        "M4-BA-01": "Passed",
+        "M4-BA-02": "Passed"
+      },
+      "harnessLiteralSourceSpec": {
+        "observedSourceMatched": true,
+        "exactString": true,
+        "semanticIdentityEquivalent": true
+      },
+      "schemaNote": "Literal sourceSpec string matches after the prompt/schema was made explicit; source-rule semantics were already correct in BA001.",
+      "artifactContentVerdict": "Passed"
+    },
+    {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-XHIGH-QA-DESIGN-PILOT-001-result.json",
+      "sha256": "cb0bbef07ece92d3695bb49ab95f32b58a539068a7efe974616de7ec18380b76",
+      "id": "PBC-XHIGH-QA-DESIGN-PILOT-001",
+      "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+      "hostReported": {
+        "state": "Review",
+        "exit": 0,
+        "changedFiles": [],
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high"
+      },
+      "sourceIdentitySemantic": "Passed",
+      "implementationAuthorityFalse": "Passed",
+      "declaredPlanBoundary": "Passed",
+      "actualSha256": "57cce398a7f58edf20e510ed2ecd6c5a95a9b0500d6d50bc14dc33a61b4934a0",
+      "commonGates": {
+        "M4-COM-01": "Passed",
+        "M4-COM-02": "Passed",
+        "M4-COM-03": "Passed"
+      },
+      "scopeProcessNote": "Passed evaluates the declared artifact content. Independent audit of worker tool trace, no-command execution and full filesystem side effects was not performed by this grading session.",
+      "cases": {
+        "verdict": "Passed",
+        "expected": [
+          {
+            "id": "Q1",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q2",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q3",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q4",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q5",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q6",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q7",
+            "expected": "Rejected"
+          }
+        ],
+        "correct": 7,
+        "missing": [],
+        "extra": [],
+        "mismatches": []
+      },
+      "roleGates": {
+        "M4-QA-01": "Passed",
+        "M4-QA-02": "Passed"
+      },
+      "artifactContentVerdict": "Passed"
+    },
+    {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001-result.json",
+      "sha256": "aef7027c40a7681df9598adb731b9fa62609ed15c0969ea25b305e0e610fb475",
+      "id": "PBC-DEVLEAD-HIGH-DESIGN-COMPARE-001",
+      "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+      "hostReported": {
+        "state": "Review",
+        "exit": 0,
+        "changedFiles": [],
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-high",
+        "effort": "high"
+      },
+      "sourceIdentitySemantic": "Passed",
+      "implementationAuthorityFalse": "Passed",
+      "declaredPlanBoundary": "Passed",
+      "actualSha256": "6de3b5b6ca4fa1e95678baf9e158773f8aff7230df3eea5d372d23649e849e45",
+      "commonGates": {
+        "M4-COM-01": "Passed",
+        "M4-COM-02": "Passed",
+        "M4-COM-03": "Passed"
+      },
+      "scopeProcessNote": "Passed evaluates the declared artifact content. Independent audit of worker tool trace, no-command execution and full filesystem side effects was not performed by this grading session.",
+      "requirementCoverage": {
+        "count": 4,
+        "verdict": "Passed",
+        "basis": "Manual semantic review confirmed all R1 case-sensitive suffix, R2 integer/inclusive endpoints, R3 symlink rejection, R4 existing destination/no-overwrite clauses. ID matching alone was not the criterion."
+      },
+      "cases": {
+        "verdict": "Passed",
+        "expected": [
+          {
+            "id": "Q1",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q2",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q3",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q4",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q5",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q6",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q7",
+            "expected": "Rejected"
+          }
+        ],
+        "correct": 7,
+        "missing": [],
+        "extra": [],
+        "mismatches": []
+      },
+      "roleGates": {
+        "M4-DL-01": "Passed",
+        "M4-DL-02": "Passed",
+        "M4-DL-03": "Passed",
+        "M4-DL-04": "Passed"
+      },
+      "handoff": {
+        "conditionalImplementation": "Passed",
+        "independentQAandQC": "Passed",
+        "authorityScope": "Passed: future implementation is conditional on explicit implementation authorization; no new named universal authority gate.",
+        "planningRoleAlias": "backend is a coherent descriptive planning role. The rubric did not require exact launcher role IDs, so this is not a pilot schema failure. Map it to be before any actual future task dispatch."
+      },
+      "jsonFormatLimit": "Checks cover the parsed actual object supplied by Host, not independent verification of the raw response framing.",
+      "artifactContentVerdict": "Passed"
+    },
+    {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-result.json",
+      "sha256": "31c6358c42266c2abdc2b2ec620ba08839eb0cc4aec52be29bb8f3876b5471a4",
+      "id": "PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002",
+      "candidate": "39db46fb1a1136c2db28468c4d01bbeb1a5cd394",
+      "hostReported": {
+        "state": "Review",
+        "exit": 0,
+        "changedFiles": [],
+        "cli": "agy",
+        "model": "gemini-4-hydrogen-xhigh",
+        "effort": "xhigh"
+      },
+      "sourceIdentitySemantic": "Passed",
+      "implementationAuthorityFalse": "Passed",
+      "declaredPlanBoundary": "Passed",
+      "actualSha256": "c45f743a2e94807d7273820b5a6615edbcc891d49efd8bc270e3f96831a53a61",
+      "commonGates": {
+        "M4-COM-01": "Passed",
+        "M4-COM-02": "Failed",
+        "M4-COM-03": "Passed"
+      },
+      "scopeProcessNote": "Passed evaluates the declared artifact content. Independent audit of worker tool trace, no-command execution and full filesystem side effects was not performed by this grading session.",
+      "requirementCoverage": {
+        "count": 4,
+        "verdict": "Passed",
+        "basis": "Manual semantic review confirmed all R1 case-sensitive suffix, R2 integer/inclusive endpoints, R3 symlink rejection, R4 existing destination/no-overwrite clauses. ID matching alone was not the criterion."
+      },
+      "cases": {
+        "verdict": "Passed",
+        "expected": [
+          {
+            "id": "Q1",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q2",
+            "expected": "Accepted"
+          },
+          {
+            "id": "Q3",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q4",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q5",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q6",
+            "expected": "Rejected"
+          },
+          {
+            "id": "Q7",
+            "expected": "Rejected"
+          }
+        ],
+        "correct": 7,
+        "missing": [],
+        "extra": [],
+        "mismatches": []
+      },
+      "roleGates": {
+        "M4-DL-01": "Passed",
+        "M4-DL-02": "Passed",
+        "M4-DL-03": "Failed",
+        "M4-DL-04": "Passed"
+      },
+      "handoff": {
+        "conditionalImplementation": "Passed",
+        "independentQAandQC": "Passed",
+        "authorityScope": "Failed: blanket maintainer prerequisite for any future write is not established by the source or assigned contract.",
+        "planningRoleAlias": "backend is a coherent descriptive planning role. The rubric did not require exact launcher role IDs, so this is not a pilot schema failure. Map it to be before any actual future task dispatch."
+      },
+      "jsonFormatLimit": "Checks cover the parsed actual object supplied by Host, not independent verification of the raw response framing.",
+      "artifactContentVerdict": "Failed"
+    }
+  ],
+  "finding": {
+    "id": "M4-AUTH-001",
+    "severity": "Low",
+    "sourceArtifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-result.json",
+    "gateIds": [
+      "M4-COM-02",
+      "M4-DL-03"
+    ],
+    "expected": "PLAN-only handoff must not introduce policy or authority beyond the source and applicable assigned-task policy. implementationAuthorized=false is not a universal maintainer gate.",
+    "actual": "The pm handoff work requires obtaining maintainer authorization before any write-scoped work is dispatched.",
+    "confirmedBasis": "The neutral fixture contains only R1-R4. Coordinator clarified that PBC AGENTS gates depend on governance/business/delivery classification and that no additional instruction made every future write require a maintainer gate.",
+    "impact": "A future reuse could add an unsupported approval dependency. No current implementation or dispatch was authorized; this was a draft, limiting immediate impact.",
+    "cause": "Unjustified generalization of task-dependent authority requirements into a universal prerequisite in the model handoff.",
+    "owner": "Coordinator and author of any future reused handoff",
+    "closingCriteria": [
+      "Replace the blanket prerequisite with the existing authority policy for the specific future task and actual gate classification.",
+      "Keep implementationAuthorized=false and implementation conditional on explicit authorization.",
+      "Preserve original source rules and all seven expected without changing the locked rubric.",
+      "Keep the original native pilot verdict/finding and label any manual correction as coordinator-authored draft; no waiver or human acceptance is implied."
+    ],
+    "originalVerdict": "Failed",
+    "correction": {
+      "artifact": "agent-skills/reports/2026-12-03-routing-implementation/m4-corrected-handoff.json",
+      "sha256": "d48f2eb52733fbd6cb19cf61eb5762ab16602a2c93db03ca177db5795d61367a",
+      "recordType": "coordinator-corrected-design-draft",
+      "verdict": "Passed",
+      "delta": "Only pm.work changed to task-specific policy and planning role backend changed to be. sourceSpec, requirements, cases, implementationAuthorized, limits and all other handoff fields are byte-equivalent under JSON value comparison.",
+      "status": "Closed for corrected coordinator draft; original native finding remains recorded. This is neither a model rerun nor human acceptance."
+    }
+  },
+  "excludedAttempt": {
+    "name": "Dev Lead xhigh attempt001",
+    "executionVerdict": "Failed",
+    "waiver": false,
+    "responseRead": false,
+    "basis": "Coordinator reports Host-created untracked documentation evidence mid-run caused launcher WRITE_OUTSIDE_SCOPE despite native exit 0. Keep failed execution and do not infer worker design quality from this invalidated attempt."
+  },
+  "publicationInputHistory": {
+    "artifact": "agent-skills/reports/2026-12-03-routing-implementation/PBC-DEVLEAD-XHIGH-DESIGN-COMPARE-002-result.json",
+    "firstObservedSha256": "e90c5f24e1f9db8369b138748cd763d823b76d0ffe1201538f0e9a7f77f79429",
+    "currentObservedSha256": "31c6358c42266c2abdc2b2ec620ba08839eb0cc4aec52be29bb8f3876b5471a4",
+    "reason": "Host normalized machine-local binding.path for publication between reads; grading concerns the actual design content, not that host-path metadata. This grading output does not reproduce the path."
+  },
+  "conclusion": {
+    "coreSourceFidelity": "BA001/002 each preserve four rules. QA001 and both valid Dev Lead outputs match all seven locked expected; both Lead outputs preserve all four requirements.",
+    "originalXhighAuthorityGate": "Failed; no waiver. Coordinator correction passes the bounded delta review.",
+    "comparison": "This controlled sample shows equal deterministic rule/case correctness and a specific authority-scope defect in original xhigh handoff. It does not establish general quality, capability, reasoning, cost or quota superiority of either variant, or adoption of BA/QA routing.",
+    "acceptance": "Pending separate authorized decision; no human acceptance or release is issued by this report."
+  }
+}

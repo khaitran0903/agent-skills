@@ -35,6 +35,8 @@ Hành động cải tiến được chọn cần owner, mốc kiểm, reviewer v
 
 Trả backlog theo phụ thuộc, tiêu chí Ready/Done tương xứng nhiệm vụ, quyết định chờ, rủi ro, checkpoint và điều kiện bàn giao/UAT/rollback khi áp dụng. Ghi rõ kế hoạch nào chưa triển khai hoặc chưa kiểm thử; một plan hoàn chỉnh không chứng minh ứng dụng đã chạy.
 
+Khi cần kế hoạch trình duyệt hoặc nối ý kiến review với work package, dùng [mẫu kế hoạch và bàn giao](references/plan-handoff.md). Mẫu có đủ trường trong package này; không yêu cầu Coordinator/router hoặc metadata vòng/CLI để lập một kế hoạch độc lập. Chỉ đề xuất vẫn được ghi artifact được giao, không tự cấp quyền thực hiện thay đổi vào target.
+
 ## Tình huống thử
 
 | Trigger/dữ liệu hư cấu | Expected |

@@ -1,0 +1,14 @@
+{
+  "task": "CLI-ROUTING-MEETING-20261203",
+  "attempt": "r1-opencode-a1",
+  "cli": "opencode",
+  "requestedEffort": "xhigh",
+  "requestedModel": "9router/gpt-6.1-sol#xhigh",
+  "input": "reports/2026-12-03-cli-routing-meeting/r1-opencode-input.md",
+  "startedAt": "2026-12-03T07:59:37.241Z",
+  "state": "Succeeded",
+  "finishedAt": "2026-12-03T08:01:32.938Z",
+  "exitCode": 0,
+  "sessionID": "ses_dc5157c03ffeG07o1lJt3jJV4D",
+  "stdoutBytes": 8384
+}

@@ -1,0 +1,14 @@
+{
+  "task": "COLLAB-20261203",
+  "attempt": "r1-codex",
+  "cli": "codex",
+  "requestedModel": "existing default; no override",
+  "source": "baseline.json",
+  "input": "r1-codex-input.md",
+  "startedAt": "2026-12-03T05:22:53.368Z",
+  "state": "Failed",
+  "finishedAt": "2026-12-03T05:22:53.377Z",
+  "exitCode": -4058,
+  "stdoutBytes": 0,
+  "stderrBytes": 85
+}

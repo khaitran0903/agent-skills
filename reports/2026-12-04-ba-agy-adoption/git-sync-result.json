@@ -1,0 +1,45 @@
+{
+  "recordType": "verified-main-synchronization-receipt",
+  "observedAt": "2026-12-04T07:21:26.058Z",
+  "scope": "Owner-authorized BA AGY Hydrogen-xhigh/xhigh operating trial adoption; source and evidence main sync",
+  "repositories": [
+    {
+      "repository": "PBC",
+      "remote": "https://github.com/khaitran0903/PBC.git",
+      "baseline": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+      "pushedCommit": "48b19314082c7ebecc2da60a28048fea98b15c86",
+      "trackingCommit": "48b19314082c7ebecc2da60a28048fea98b15c86",
+      "remoteCommit": "48b19314082c7ebecc2da60a28048fea98b15c86",
+      "ahead": 0,
+      "behind": 0,
+      "trackedDiff": "",
+      "status": "?? current_date.txt\n?? docs/development/approvals/20261203-01-khaitran0903-gate1.json\n?? docs/development/approvals/20261203-01-khaitran0903-gate2.json\n?? docs/development/approvals/20261203-01-khaitran0903-ui-r5-approval.json\n?? docs/development/approvals/20261203-01-pm-pre-review-gate2.json\n?? docs/development/approvals/20261203-01-pm-pre-review.json\n?? task/"
+    },
+    {
+      "repository": "agent-skills",
+      "remote": "https://github.com/khaitran0903/agent-skills.git",
+      "baseline": "739503e4882a6db5a85c8cefc6deff983fddcfbe",
+      "pushedCommit": "ffcc64dd34877541d6e331270742cacc7a729dc7",
+      "trackingCommit": "ffcc64dd34877541d6e331270742cacc7a729dc7",
+      "remoteCommit": "ffcc64dd34877541d6e331270742cacc7a729dc7",
+      "ahead": 0,
+      "behind": 0,
+      "trackedDiff": "",
+      "status": "Clean"
+    }
+  ],
+  "checks": {
+    "sourceCandidate": "3ff7a72408ac13c01e63bedf499754f04699345a",
+    "mergedSourceNineHashesIdentical": true,
+    "fullAgentsSuite": "77/77 Passed; no skipped",
+    "routingSuite": "18/18 Passed",
+    "hostAcceptance": "37/37 Passed; baseline negative control exit1",
+    "independentSourceQC": "Passed",
+    "independentEvidenceQC": "Passed",
+    "nativeBaLauncher": "SUCCESS/exit0/Review/defaultnooverride;14checks Passed",
+    "publishedInventories": "35 adoption +74 trial hashes verified"
+  },
+  "integration": "PBC task branch fast-forward into canonical main; explicit normal pushes to origin main, no force",
+  "preservation": "PBC preexisting untracked current_date.txt, six approvals and task/ retained; no app deploy, permission expansion or worker lifecycle rewrite",
+  "limitations": "This receipt captures verified published source/evidence heads before its own documentation-only commit. Receipt commit is a descendant, not a new tested source candidate. No acceptance or provider-reasoning audit claimed."
+}

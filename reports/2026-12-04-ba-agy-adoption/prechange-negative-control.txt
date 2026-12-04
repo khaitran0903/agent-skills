@@ -1,0 +1,27 @@
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: ba
++ actual - expected
+
+  [
++   'codex',
++   'gpt-6.1-sol',
++   'max'
+-   'agy',
+-   'gemini-4-hydrogen-xhigh',
+-   'xhigh'
+  ]
+
+    at check (agent-skills/reports/2026-12-04-ba-agy-adoption/routing-acceptance.mjs:8:51)
+    at agent-skills/reports/2026-12-04-ba-agy-adoption/routing-acceptance.mjs:9:77 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [ 'codex', 'gpt-6.1-sol', 'max' ],
+  expected: [ 'agy', 'gemini-4-hydrogen-xhigh', 'xhigh' ],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.13.0

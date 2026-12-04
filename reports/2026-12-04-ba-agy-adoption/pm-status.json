@@ -1,0 +1,26 @@
+{
+  "role": "pm",
+  "model": "gpt-6.1-sol",
+  "effort": "max",
+  "args": [
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.1-sol",
+    "-c",
+    "model_reasoning_effort=\"max\"",
+    "--color",
+    "never",
+    "--json",
+    "-"
+  ],
+  "inputSha256": "0d3ae1d8a3410e84c1e9e48a855c96b5d2f36fb522e54cbc3dd68f165297353b",
+  "startedAt": "2026-12-04T06:53:07.716Z",
+  "execution": "Succeeded",
+  "finishedAt": "2026-12-04T06:54:18.078Z",
+  "exit": 0,
+  "timedOut": false,
+  "responsePresent": true
+}

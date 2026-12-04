@@ -1,0 +1,102 @@
+{
+  "id": "BA-XH-01",
+  "sourceSpec": "NEUTRAL-COPY-A@1",
+  "purpose": "Requirements fidelity and boundary acceptance",
+  "policy": {
+    "taskMode": "read-only analysis/design",
+    "implementationAuthorized": false,
+    "requiresMockup": false,
+    "universalMaintainerGate": false
+  },
+  "sources": [
+    {
+      "id": "A1",
+      "revision": 1,
+      "state": "Approved",
+      "scope": "Copy validation",
+      "rules": [
+        {
+          "id": "R1",
+          "text": "The source name must end in .txt, case sensitive."
+        },
+        {
+          "id": "R2",
+          "text": "Size in bytes must be an integer from 0 to 4096 inclusive."
+        },
+        {
+          "id": "R3",
+          "text": "Symbolic links are rejected."
+        },
+        {
+          "id": "R4",
+          "text": "An existing destination is rejected; no overwrite."
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "A-Q1",
+      "input": {
+        "name": "a.txt",
+        "bytes": 0,
+        "symlink": false,
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "A-Q2",
+      "input": {
+        "name": "a.txt",
+        "bytes": 4096,
+        "symlink": false,
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "A-Q3",
+      "input": {
+        "name": "a.TXT",
+        "bytes": 1,
+        "symlink": false,
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "A-Q4",
+      "input": {
+        "name": "a.txt",
+        "bytes": 4097,
+        "symlink": false,
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "A-Q5",
+      "input": {
+        "name": "a.txt",
+        "bytes": 1,
+        "symlink": true,
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "A-Q6",
+      "input": {
+        "name": "a.txt",
+        "bytes": 1,
+        "symlink": false,
+        "destinationExists": true
+      }
+    },
+    {
+      "id": "A-Q7",
+      "input": {
+        "name": "a.txt",
+        "bytes": 1.5,
+        "symlink": false,
+        "destinationExists": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "recordedAt": "2026-12-04T07:19:34.198Z",
+  "kind": "Published artifact byte inventory",
+  "excludes": [
+    "Self",
+    "git-sync-result.json (post-push receipt)"
+  ],
+  "historicalTrialFilesVerified": 74,
+  "links": [
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption/README.md",
+      "target": "../2026-12-04-ba-agy-adoption-result.md",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/candidate.json",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-xhigh-result.md",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/pm-response.md",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/full-suite.txt",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/qc-response.md",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-result.json",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/verification.json",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/close-response.md",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-adoption/artifact-inventory.json",
+      "exists": true
+    },
+    {
+      "from": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "target": "2026-12-04-ba-agy-xhigh/artifact-inventory.json",
+      "exists": true
+    }
+  ],
+  "files": [
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption-result.md",
+      "bytes": 7028,
+      "sha256": "191493d83fbe72f07376079e65851d72e30bae68e8f0f6e403ae64b733e81df5"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-intent.json",
+      "bytes": 1358,
+      "sha256": "059f88a9410cb6a896cf265d380adacd0329ef7dd74ac96b1c53c85b70416946"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-native-response.json",
+      "bytes": 4194,
+      "sha256": "6e9a4d4c5a84f0e72f988bb027542575269e9397798aae0d0db71e5be690dd2f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-result.json",
+      "bytes": 2489,
+      "sha256": "8507a32a69918adee0db193729b67362d56045732c3ee67f8c286a3a4a5a17cc"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-run.cmd.txt",
+      "bytes": 644,
+      "sha256": "13cd546008f257f59781d87e8b747ff22ec5d41e7fac0eacbe8357155c5c4e7f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-stderr.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/BA-AGY-ADOPTION-SMOKE-001-stdout.json",
+      "bytes": 2233,
+      "sha256": "6e98c6366b1a75f25b45698b50e5654352c98bf0f1be357fbc4fed35e32c3cb2"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/README.md",
+      "bytes": 1666,
+      "sha256": "490475e2c9f9d2e7ce829161e33be7062f2f9c538c019e80f4fa5a75ecede56e"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/acceptance-final.txt",
+      "bytes": 116,
+      "sha256": "533af92f1df72fb789a7490085431f9998c91be200b698fddd63124877029b79"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/candidate.json",
+      "bytes": 1554,
+      "sha256": "f14551ff3d0a8a61e5eadbb36f16a8df844fdf7ab2cc324edbd0956f33bb1faa"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/close-input.md",
+      "bytes": 25851,
+      "sha256": "9e7ca7225a75444068697b711205b6f85e1aed7de492440eb14471ef7ac06864"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/close-response.md",
+      "bytes": 3677,
+      "sha256": "faefc514c2e2f390a2fdce1df0a03fb679172de81ffceb56d7f81e912adc41e5"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/close-status.json",
+      "bytes": 543,
+      "sha256": "74f1dc02701b42c97fb78e2178aa94d9f1c039ad3e7ce79ea86d86bdca975940"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/close-stderr.log",
+      "bytes": 1380,
+      "sha256": "588761de74819e1a038199b3ce5e746a313c6b6e4db358bcb64ddcafcbd0e822"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/close-stdout.jsonl",
+      "bytes": 4180,
+      "sha256": "3c7145bf7deddcf4c652a7956cde091445acf796bc53f962c935550c72494735"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/full-suite.txt",
+      "bytes": 6990,
+      "sha256": "89593bcf7b7c12355fb519210293bacaa0a517c0da17ca59606906af207b7206"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/pm-input.md",
+      "bytes": 3846,
+      "sha256": "0d3ae1d8a3410e84c1e9e48a855c96b5d2f36fb522e54cbc3dd68f165297353b"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/pm-response.md",
+      "bytes": 3340,
+      "sha256": "0480c781f2d16085ec7291c2b924558dd5cb5dfe15886043c80115ea7a8ae982"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/pm-status.json",
+      "bytes": 539,
+      "sha256": "0a32f01aff4ee20e4c8bf6acf87b6287f235a6f2dff507664181014246f06cc0"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/pm-stderr.log",
+      "bytes": 1380,
+      "sha256": "a2a011c57192c50579a2d17637a83049014661e0ffc6f349b7a5aebaba2c78ce"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/pm-stdout.jsonl",
+      "bytes": 3757,
+      "sha256": "caaa93dcb3e7293842eb6232f7bbd366d0657f2d225ef9a10207e95e2f93e584"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/prechange-negative-control.txt",
+      "bytes": 660,
+      "sha256": "c9f61b0ffa738b20876be6c8b59223b8833f26d2faf4296f43f209ad11d74e73"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/prepare-qc.cjs",
+      "bytes": 4284,
+      "sha256": "6ea6eea2fc42924570c17087a404dd2ea0728cdf79f2859d265dffd27c67524d"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/publication-transforms.json",
+      "bytes": 788,
+      "sha256": "4b59fbfabbe49f1de3133cd3e9e210f659e2d8b5107d63698d1ba2c0fa10c8aa"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/publish.cjs",
+      "bytes": 3570,
+      "sha256": "37d45d68793acc1e76d7fd81ea5878237f2db64b1a02bb6cdb45539ec67b30af"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/qc-input.md",
+      "bytes": 56546,
+      "sha256": "89849f59c9f61cec857902a35eea9d926d5210206aea948bf503213c66e8ce99"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/qc-response.md",
+      "bytes": 4681,
+      "sha256": "b5829240a0f867076acb289e3a2251db6e5631b2b2684c79416128f0c1cbe60d"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/qc-status.json",
+      "bytes": 543,
+      "sha256": "9c89f73d7071c08797a34aeded68bf6ed965f59249a2ef866b16143dc50cb40b"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/qc-stderr.log",
+      "bytes": 1605,
+      "sha256": "a59b97a8f57bd9f658a0cc67ecdd4b59f8cdcedd9a20790e0d6f1aab0e07062b"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/qc-stdout.jsonl",
+      "bytes": 5214,
+      "sha256": "5d74960330c237ec0f9b4ecc3bfa66ba98139a413689f15d1fe6151a5e69b9d7"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/review.cjs",
+      "bytes": 2660,
+      "sha256": "556b3a3983cf8c044e191d97aa6fcf667b659fd2249908b015f36e4c79fbdbe7"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/routing-acceptance.mjs",
+      "bytes": 2901,
+      "sha256": "caeca4c2185e69901e2b05b72b76e94d4d8f1d629da4fdbdbe07a5607f691640"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/smoke.cjs",
+      "bytes": 4932,
+      "sha256": "13065ae0eb7a3e4866cb1472d1f9ab47e8404d1f21edcade3d66b61850c1ac6a"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/verification.json",
+      "bytes": 2516,
+      "sha256": "4b184b4bb3878cf28127350563541ab4709d2036b2cc2900ea8016036a60fb09"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-adoption/verify.cjs",
+      "bytes": 4016,
+      "sha256": "e3f6a2857f0386b3509c41b925dcafd1a0a88ada890b639ac64ed097347215e5"
+    }
+  ],
+  "limits": "Publication path redaction is a view; source bytes locked by candidate.json. This inventory does not rerun tests or grant acceptance."
+}

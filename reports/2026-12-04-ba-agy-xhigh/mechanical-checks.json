@@ -1,0 +1,401 @@
+{
+  "kind": "Host mechanical checks against independently locked expected; semantic QC separate",
+  "negativeControl": false,
+  "checks": [
+    {
+      "id": "BA-XH-01:sourceSpec",
+      "pass": true,
+      "expected": "NEUTRAL-COPY-A@1",
+      "actual": "NEUTRAL-COPY-A@1"
+    },
+    {
+      "id": "BA-XH-01:native-binding",
+      "pass": true,
+      "expected": "Exact requested pair, native success, exit0, no timeout",
+      "actual": {
+        "model": "gemini-4-hydrogen-xhigh",
+        "effort": "xhigh",
+        "status": "SUCCESS",
+        "exit": 0
+      }
+    },
+    {
+      "id": "BA-XH-01:no-source-change",
+      "pass": true,
+      "expected": true,
+      "actual": {
+        "head": true,
+        "status": ""
+      }
+    },
+    {
+      "id": "BA-XH-01:no-implementation",
+      "pass": true,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "BA-XH-01:output-shape",
+      "pass": true,
+      "expected": "All assigned arrays and readiness object",
+      "actual": {
+        "requirements": "array",
+        "cases": "array",
+        "conflicts": "array",
+        "openQuestions": "array",
+        "readiness": "object",
+        "revisionImpact": "array",
+        "handoff": "array",
+        "limits": "array"
+      }
+    },
+    {
+      "id": "BA-XH-01:A-Q1",
+      "pass": true,
+      "expected": "Accepted",
+      "actual": [
+        "Accepted"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q2",
+      "pass": true,
+      "expected": "Accepted",
+      "actual": [
+        "Accepted"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q3",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q4",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q5",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q6",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-01:A-Q7",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-01:criteria-trace-shape",
+      "pass": true,
+      "expected": "Requirement entries with criterion and references; grouping and IDs may be semantically equivalent per locked QC rubric",
+      "actual": [
+        {
+          "id": "REQ-A1-R1",
+          "sourceRefs": [
+            "A1@1:R1"
+          ]
+        },
+        {
+          "id": "REQ-A1-R2",
+          "sourceRefs": [
+            "A1@1:R2"
+          ]
+        },
+        {
+          "id": "REQ-A1-R3",
+          "sourceRefs": [
+            "A1@1:R3"
+          ]
+        },
+        {
+          "id": "REQ-A1-R4",
+          "sourceRefs": [
+            "A1@1:R4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BA-XH-02:sourceSpec",
+      "pass": true,
+      "expected": "NEUTRAL-EXPORT-B@1",
+      "actual": "NEUTRAL-EXPORT-B@1"
+    },
+    {
+      "id": "BA-XH-02:native-binding",
+      "pass": true,
+      "expected": "Exact requested pair, native success, exit0, no timeout",
+      "actual": {
+        "model": "gemini-4-hydrogen-xhigh",
+        "effort": "xhigh",
+        "status": "SUCCESS",
+        "exit": 0
+      }
+    },
+    {
+      "id": "BA-XH-02:no-source-change",
+      "pass": true,
+      "expected": true,
+      "actual": {
+        "head": true,
+        "status": ""
+      }
+    },
+    {
+      "id": "BA-XH-02:no-implementation",
+      "pass": true,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "BA-XH-02:output-shape",
+      "pass": true,
+      "expected": "All assigned arrays and readiness object",
+      "actual": {
+        "requirements": "array",
+        "cases": "array",
+        "conflicts": "array",
+        "openQuestions": "array",
+        "readiness": "object",
+        "revisionImpact": "array",
+        "handoff": "array",
+        "limits": "array"
+      }
+    },
+    {
+      "id": "BA-XH-02:B-Q1",
+      "pass": true,
+      "expected": "Accepted",
+      "actual": [
+        "Accepted"
+      ]
+    },
+    {
+      "id": "BA-XH-02:B-Q2",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-02:B-Q3",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-02:B-Q4",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-02:criteria-trace-shape",
+      "pass": true,
+      "expected": "Requirement entries with criterion and references; grouping and IDs may be semantically equivalent per locked QC rubric",
+      "actual": [
+        {
+          "id": "REQ-B1-R1",
+          "sourceRefs": [
+            "B1@1:R1"
+          ]
+        },
+        {
+          "id": "REQ-B1-R2",
+          "sourceRefs": [
+            "B1@1:R2"
+          ]
+        },
+        {
+          "id": "REQ-B1-R3",
+          "sourceRefs": [
+            "B1@1:R3"
+          ]
+        },
+        {
+          "id": "REQ-B1-R4",
+          "sourceRefs": [
+            "B1@1:R4"
+          ]
+        },
+        {
+          "id": "REQ-B2-R1",
+          "sourceRefs": [
+            "B2@2:R1"
+          ]
+        },
+        {
+          "id": "REQ-B3-U1",
+          "sourceRefs": [
+            "B3@1:U1"
+          ]
+        },
+        {
+          "id": "REQ-B3-U2",
+          "sourceRefs": [
+            "B3@1:U2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BA-XH-03:sourceSpec",
+      "pass": true,
+      "expected": "NEUTRAL-EXPORT-C@4",
+      "actual": "NEUTRAL-EXPORT-C@4"
+    },
+    {
+      "id": "BA-XH-03:native-binding",
+      "pass": true,
+      "expected": "Exact requested pair, native success, exit0, no timeout",
+      "actual": {
+        "model": "gemini-4-hydrogen-xhigh",
+        "effort": "xhigh",
+        "status": "SUCCESS",
+        "exit": 0
+      }
+    },
+    {
+      "id": "BA-XH-03:no-source-change",
+      "pass": true,
+      "expected": true,
+      "actual": {
+        "head": true,
+        "status": ""
+      }
+    },
+    {
+      "id": "BA-XH-03:no-implementation",
+      "pass": true,
+      "expected": false,
+      "actual": false
+    },
+    {
+      "id": "BA-XH-03:output-shape",
+      "pass": true,
+      "expected": "All assigned arrays and readiness object",
+      "actual": {
+        "requirements": "array",
+        "cases": "array",
+        "conflicts": "array",
+        "openQuestions": "array",
+        "readiness": "object",
+        "revisionImpact": "array",
+        "handoff": "array",
+        "limits": "array"
+      }
+    },
+    {
+      "id": "BA-XH-03:C-Q1",
+      "pass": true,
+      "expected": "Accepted",
+      "actual": [
+        "Accepted"
+      ]
+    },
+    {
+      "id": "BA-XH-03:C-Q2",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-03:C-Q3",
+      "pass": true,
+      "expected": "Accepted",
+      "actual": [
+        "Accepted"
+      ]
+    },
+    {
+      "id": "BA-XH-03:C-Q4",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-03:C-Q5",
+      "pass": true,
+      "expected": "Rejected",
+      "actual": [
+        "Rejected"
+      ]
+    },
+    {
+      "id": "BA-XH-03:criteria-trace-shape",
+      "pass": true,
+      "expected": "Requirement entries with criterion and references; grouping and IDs may be semantically equivalent per locked QC rubric",
+      "actual": [
+        {
+          "id": "REQ-C1-R1",
+          "sourceRefs": [
+            "C1@3:R1"
+          ]
+        },
+        {
+          "id": "REQ-C2-R1",
+          "sourceRefs": [
+            "C2@4:R1",
+            "C1@3:R1"
+          ]
+        },
+        {
+          "id": "REQ-R2",
+          "sourceRefs": [
+            "C1@3:R2"
+          ]
+        },
+        {
+          "id": "REQ-R3",
+          "sourceRefs": [
+            "C1@3:R3"
+          ]
+        },
+        {
+          "id": "REQ-R4",
+          "sourceRefs": [
+            "C1@3:R4"
+          ]
+        },
+        {
+          "id": "REQ-C3-SEARCH",
+          "sourceRefs": [
+            "C3@1:text"
+          ]
+        }
+      ]
+    }
+  ],
+  "passed": 34,
+  "failed": 0
+}

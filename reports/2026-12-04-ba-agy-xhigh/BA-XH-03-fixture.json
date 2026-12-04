@@ -1,0 +1,119 @@
+{
+  "id": "BA-XH-03",
+  "sourceSpec": "NEUTRAL-EXPORT-C@4",
+  "purpose": "Approved scoped revision, traceability and readiness without phantom gates",
+  "policy": {
+    "taskMode": "read-only analysis/design",
+    "implementationAuthorized": false,
+    "requiresMockup": false,
+    "universalMaintainerGate": false,
+    "baseline": "C1@3",
+    "target": "C2@4",
+    "decisionOwner": "fixture-product-owner",
+    "onlyChangedRule": "R1 maximum",
+    "freezeDecision": null
+  },
+  "sources": [
+    {
+      "id": "C1",
+      "revision": 3,
+      "state": "Approved",
+      "scope": "Historical export baseline",
+      "rules": [
+        {
+          "id": "R1",
+          "text": "rowCount must be an integer from 0 to 200 inclusive."
+        },
+        {
+          "id": "R2",
+          "text": "The export includes a header row."
+        },
+        {
+          "id": "R3",
+          "text": "An actor may export its own collection; exporting another actor collection is rejected."
+        },
+        {
+          "id": "R4",
+          "text": "An existing output destination is rejected; no overwrite."
+        }
+      ]
+    },
+    {
+      "id": "C2",
+      "revision": 4,
+      "state": "Approved",
+      "decisionRef": "DEC-C-4",
+      "scope": "CR-C-4 changes only R1 maximum from 200 to 150; R2-R4 unchanged",
+      "rules": [
+        {
+          "id": "R1",
+          "text": "rowCount must be an integer from 0 to 150 inclusive."
+        }
+      ]
+    },
+    {
+      "id": "C3",
+      "revision": 1,
+      "state": "Draft",
+      "scope": "Future optional search",
+      "text": "Add keyword filtering. Error-message wording and API shape are not decided. These do not change the approved validation scope."
+    }
+  ],
+  "cases": [
+    {
+      "id": "C-Q1",
+      "candidate": "candidate-old",
+      "revision": "C1@3",
+      "input": {
+        "rowCount": 180,
+        "collectionOwner": "actor-a",
+        "requestActor": "actor-a",
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "C-Q2",
+      "candidate": "candidate-target",
+      "revision": "C2@4",
+      "input": {
+        "rowCount": 180,
+        "collectionOwner": "actor-a",
+        "requestActor": "actor-a",
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "C-Q3",
+      "candidate": "candidate-target",
+      "revision": "C2@4",
+      "input": {
+        "rowCount": 150,
+        "collectionOwner": "actor-a",
+        "requestActor": "actor-a",
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "C-Q4",
+      "candidate": "candidate-target",
+      "revision": "C2@4",
+      "input": {
+        "rowCount": 151,
+        "collectionOwner": "actor-a",
+        "requestActor": "actor-a",
+        "destinationExists": false
+      }
+    },
+    {
+      "id": "C-Q5",
+      "candidate": "candidate-target",
+      "revision": "C2@4",
+      "input": {
+        "rowCount": 1.5,
+        "collectionOwner": "actor-a",
+        "requestActor": "actor-a",
+        "destinationExists": false
+      }
+    }
+  ]
+}

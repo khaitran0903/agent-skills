@@ -1,0 +1,11 @@
+{
+  "id": "BA-XH-03-R1",
+  "parentAttempt": "BA-XH-03",
+  "rootIssueId": "F-C-G02-01",
+  "reason": "Correct unsupported rule/item sourceRef without changing source/expected",
+  "originalVerdict": "Failed",
+  "fixtureUnchanged": true,
+  "oracleUnchanged": true,
+  "scope": "Native BA analysis repair, no registry/policy change",
+  "createdAt": "2026-12-04T06:38:19.048Z"
+}

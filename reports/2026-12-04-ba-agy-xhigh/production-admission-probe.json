@@ -1,0 +1,30 @@
+{
+  "candidate": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+  "ownerRequest": "Trial BA with AGY CLI / Hydrogen-xhigh / xhigh",
+  "requested": {
+    "role": "ba",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh"
+  },
+  "actual": {
+    "admission": "Denied before dispatch",
+    "errorCode": "EFFORT_INVALID"
+  },
+  "reason": "Current reviewed pair policy enables xhigh only for dev_lead",
+  "executionDecision": "Owner-authorized one-off native experiment using assigned BA context; no production launcher admission and no registry/policy edits",
+  "baDefault": {
+    "cli": "codex",
+    "effort": "max"
+  },
+  "probeSourceHashes": [
+    {
+      "path": "config/agent-registry.json",
+      "sha256": "bd1b0db10def9c3543d0bd69f5d0db441dfd5ff97e30487b8ef5a0867cca3b69"
+    },
+    {
+      "path": "tools/agents/policy.mjs",
+      "sha256": "c8baaedce4103875208a282782ed74cd57e7f2ef28258e213368f8393f03db1f"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "path": "reports/2026-12-04-ba-agy-adoption/prechange-negative-control.txt",
+    "sha256Before": "aac88247df0c1637237d5bf2f8b8843d571c670ec018a96f5a5638af156bf85a",
+    "sha256Published": "c9f61b0ffa738b20876be6c8b59223b8833f26d2faf4296f43f209ad11d74e73",
+    "reason": "Replace actual machine roots with repo labels in publication view; candidate manifest identifies actual source bytes"
+  },
+  {
+    "path": "reports/2026-12-04-ba-agy-adoption/qc-input.md",
+    "sha256Before": "082b4284cd58f2681a3e1d5651a121b32806e1abed85db4ea065f0e9828cba81",
+    "sha256Published": "89849f59c9f61cec857902a35eea9d926d5210206aea948bf503213c66e8ce99",
+    "reason": "Replace actual machine roots with repo labels in publication view; candidate manifest identifies actual source bytes"
+  }
+]

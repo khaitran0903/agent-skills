@@ -1,0 +1,9 @@
+{
+  "oracleVersion": "BA-XHIGH-ORACLE@1",
+  "lockedAt": "2026-12-04T06:28:54.942Z",
+  "oracleSha256": "598c8c7aae05845e0f1be4228b096cb6a06d8351b1a7e2cd221828924e85d1e4",
+  "contractSha256": "f110286d68874003ee465fc7d0e45e3ba53ac034bdfbb7b4717ffdd57e4121f6",
+  "fixtureLockSha256": "576dc20f13c927f7486d5034c691517c50c2091ce4a0720dd78f41479b7fd67e",
+  "qcProcessCompletedBeforeBaDispatch": true,
+  "scopeReview": "Independent oracle grounded in fixtures; no added role/gate. Semantically equivalent grouping and IDs accepted. Host mechanical checker only validates representation and cases; semantic judgment remains QC."
+}

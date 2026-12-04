@@ -1,0 +1,26 @@
+{
+  "role": "qc",
+  "model": "gpt-6.1-sol",
+  "effort": "xhigh",
+  "args": [
+    "exec",
+    "--ephemeral",
+    "--sandbox",
+    "read-only",
+    "--model",
+    "gpt-6.1-sol",
+    "-c",
+    "model_reasoning_effort=\"xhigh\"",
+    "--color",
+    "never",
+    "--json",
+    "-"
+  ],
+  "inputSha256": "082b4284cd58f2681a3e1d5651a121b32806e1abed85db4ea065f0e9828cba81",
+  "startedAt": "2026-12-04T06:59:37.090Z",
+  "execution": "Succeeded",
+  "finishedAt": "2026-12-04T07:01:44.196Z",
+  "exit": 0,
+  "timedOut": false,
+  "responsePresent": true
+}

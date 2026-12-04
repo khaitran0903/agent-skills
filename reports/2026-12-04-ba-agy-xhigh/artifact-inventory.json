@@ -1,0 +1,474 @@
+{
+  "recordType": "final-publication-inventory",
+  "createdAt": "2026-12-04T06:44:54.046Z",
+  "excludesSelf": true,
+  "publicationCheck": {
+    "machineAbsoluteRootViolations": 0,
+    "credentialPatternFiles": 0,
+    "reportLinks": [
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh/README.md",
+        "target": "../2026-12-04-ba-agy-xhigh-result.md",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/oracle-lock.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/fixture-lock.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/qc-oracle-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/task-contract.md",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/BA-XH-01-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/BA-XH-02-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/BA-XH-03-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/BA-XH-03-R1-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/qc-grade-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/qc-recheck-result.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/final-verification-initial.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/final-verification.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/mechanical-repaired.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/mechanical-negative-control.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/mechanical-command-observation.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/production-admission-probe.json",
+        "exists": true
+      },
+      {
+        "from": "reports/2026-12-04-ba-agy-xhigh-result.md",
+        "target": "2026-12-04-ba-agy-xhigh/artifact-inventory.json",
+        "exists": false
+      }
+    ]
+  },
+  "files": [
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh-result.md",
+      "bytes": 8363,
+      "sha256": "f85406ff7d84aa9ec5f643f4f78c6483e9a6f76131a2dd0779a8e827fcf3048a"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-diagnostics-minimized.json",
+      "bytes": 216,
+      "sha256": "a56b870c545d03fb5b1280d6fa199cc39b4341b2d01bbb3061ebc629c7f04a60"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-fixture.json",
+      "bytes": 2058,
+      "sha256": "bcdf323566cf349dd50400279ec2d86b70cf98726f350d31b450195443512c55"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-input-publication.md",
+      "bytes": 49382,
+      "sha256": "5d8bda6c67d45a18df1791899b0378b5080af6af987b285c0e6510e7d35a5ea5"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-response.md",
+      "bytes": 4680,
+      "sha256": "e11aa6c8893e0b297299bc06d8895582fe4c3eb29fe50e16320c8236244958da"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-result.json",
+      "bytes": 4679,
+      "sha256": "1453bbd90877191d81c48ec89150b1e6c6a80add7d4a4cb68601d9849eea1745"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-status.json",
+      "bytes": 1721,
+      "sha256": "1eca8688db60cc768319bee2b9b179e04a4474498bfe8a4e8e85cefe4656ef7e"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-stderr.log",
+      "bytes": 78,
+      "sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-stdout.jsonl",
+      "bytes": 5313,
+      "sha256": "0c87ba94f241864516ab3019bd4553ae474558d78ff237fbda61e494063af421"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-diagnostics-minimized.json",
+      "bytes": 216,
+      "sha256": "6527bee6414cdbb7295f48fe8a371857930336da03177567a935ce65ea4baf5c"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-fixture.json",
+      "bytes": 2811,
+      "sha256": "d25d9bdfb5d9f7d0eeadb710569e8650c263a9dea71835674656ada06360142b"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-input-publication.md",
+      "bytes": 50135,
+      "sha256": "e6f71f2903f0f116b1240081031e2039f3de456504d8faa9afea1b15147c5191"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-response.md",
+      "bytes": 10948,
+      "sha256": "9a098cba5ed60f5c4ce8fbeddfcd3a2d47943302b64e38cdf61bd6ca58298869"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-result.json",
+      "bytes": 10947,
+      "sha256": "01afbf554f315e3370a87345eea01ff3a32ef1a07190f0acde1cf4819305a27e"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-status.json",
+      "bytes": 1721,
+      "sha256": "e4376928ac73acc7afd70c620e82951b34a600705337bb7ebacf883d32de0196"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-stderr.log",
+      "bytes": 78,
+      "sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-stdout.jsonl",
+      "bytes": 11824,
+      "sha256": "5efd0442f210b29484d434588955875067a92cf42c69111b1bc22ed38731a3fd"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-diagnostics-minimized.json",
+      "bytes": 219,
+      "sha256": "a74ca6d4a12107098643a511aaa8898d4a12cf99de0c695a4c17dc3e7395a021"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-input-publication.md",
+      "bytes": 60354,
+      "sha256": "d095c788bacc0d4681536b2cdae9361dafcd31555f179e02bc76b8e65b0241ca"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-response.md",
+      "bytes": 8794,
+      "sha256": "0ac08c0a21b6c7bf046fe2a6bc9413deea87f8705c3c51a579aefc7353a475a0"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-result.json",
+      "bytes": 8793,
+      "sha256": "c25881d900fbb858b3e89b83cf95bb208600d6997210f49b9f2d07e1f4b309b2"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-status.json",
+      "bytes": 1730,
+      "sha256": "91b1f73996b3ad6165dd157fb24ab3662058690a2ee82db81c2120c07ec139ce"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-stderr.log",
+      "bytes": 78,
+      "sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-R1-stdout.jsonl",
+      "bytes": 9501,
+      "sha256": "96f1d0d8371f16ba5c6dff0e3241df6ebee2ee642920bfa4d3c941bcf3b22fb3"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-diagnostics-minimized.json",
+      "bytes": 216,
+      "sha256": "4b2f321a78fb37e0a9aef9a31025d07b8e96c2193a92f424cd5084ab84b967c8"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-fixture.json",
+      "bytes": 3017,
+      "sha256": "24eb618fd5eae03512be4afa84398c5eea9909b2cc0fd2af3e798f0ff3b20195"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-input-publication.md",
+      "bytes": 50341,
+      "sha256": "59f99bb3f7e219c87fbdb62ff6b811f0f444a5ab6ac3593ab8b885ca84e6928f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-response.md",
+      "bytes": 8111,
+      "sha256": "ddd68e1bd5b6243f95b16cf6ef9aab924f45a95e89c944ef61149f8c599aa14f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-result.json",
+      "bytes": 8110,
+      "sha256": "71de2e65fbd226f2fe20c4ecb3cd7b9de4c9b87a765f58cf71fc2e863976b0f6"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-status.json",
+      "bytes": 1722,
+      "sha256": "af6d7f940b6e28e3537e7c021a9d88f2cbc60b0775388d14f5c580b33f7803dd"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-stderr.log",
+      "bytes": 78,
+      "sha256": "3a7f8550106d86abb322e8ed0fb30a0296c0e97c6be03d5a8033b99d16737459"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-stdout.jsonl",
+      "bytes": 8843,
+      "sha256": "1e1983914447be6380ef49a4ecdd9b0e777de55d11d04584c8e1faa2cbe0ba5f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/README.md",
+      "bytes": 3053,
+      "sha256": "f3e175796ae0675d4688dbdce7287359e476399c77f745f88ccfc0e7d5a1c926"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/agy-models.txt",
+      "bytes": 196,
+      "sha256": "359eecae311e1d5b9d0c70774017ff723df4a00f9190bb12ba7cb1858e2706a7"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/check-results.cjs",
+      "bytes": 3470,
+      "sha256": "619f769983c52b7ae6bd31d59b4148e69b43d01bf8ee29bc9eb88e658a6fb74a"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/correction-intent.json",
+      "bytes": 372,
+      "sha256": "51790d11a538ec78e956eb35c68a3f688eccdede5159ef8fa3e52ee4652fab7d"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/final-verification-initial.json",
+      "bytes": 3451,
+      "sha256": "6b22ea2c504c4203ef6d15a431ab8910e2e7b3621865efad7b7235f20404dee3"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/final-verification.json",
+      "bytes": 4128,
+      "sha256": "e6b994ef7e0df91fc06bfae7452224b10beba5d1853d55cdac7cd8ea8c215b74"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/finalize.cjs",
+      "bytes": 4517,
+      "sha256": "4da88f346b5964e6464f673462a11af54f53e53cde536a41a1f726d52427d9ef"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/fixture-lock.json",
+      "bytes": 1576,
+      "sha256": "576dc20f13c927f7486d5034c691517c50c2091ce4a0720dd78f41479b7fd67e"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/mechanical-checks.json",
+      "bytes": 8370,
+      "sha256": "22924a72648e134a067a3f2c116aaddc85708a418f4aab327d861d2e8f61ca02"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/mechanical-command-observation.json",
+      "bytes": 788,
+      "sha256": "59b470cafc24eed4a3c2d5bf97b516c636b779f2b5bae35c813260b918110f73"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/mechanical-negative-control.json",
+      "bytes": 8370,
+      "sha256": "8d257822784ce0a621b3c956b92e6ab014a2cf691b0f49ee12ff9312d53e0a7f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/mechanical-repaired.json",
+      "bytes": 8291,
+      "sha256": "589b4e28f2a29e912122cdfba77d37a82b9bd8ea631e7da01463d08a5c5fe540"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/oracle-lock.json",
+      "bytes": 623,
+      "sha256": "a1f1bfae634767ab7476808cd58e2b7ff7ce43e2fc6beaa6a847b6c1b344596a"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/prepare-grade.cjs",
+      "bytes": 4063,
+      "sha256": "d7fd8848e2d02b0705b1d5d4ad5863ce984680447a4fe95d51db62415087793d"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/prepare.cjs",
+      "bytes": 10162,
+      "sha256": "ad3784bcad665b49a2f754b8b5003d8e93ef09e650f7d35429645a939145f280"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/production-admission-probe.json",
+      "bytes": 948,
+      "sha256": "a75e55d2a0a626ebe7aa362b0a7dee5d3d63904968fcbc9700947c7ed382f323"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-input-publication.md",
+      "bytes": 74353,
+      "sha256": "0e333ebd6e4bdbe6da47fa38011b3948492afdbb0d5cb97daa572287345ab6eb"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-input.md",
+      "bytes": 74353,
+      "sha256": "0e333ebd6e4bdbe6da47fa38011b3948492afdbb0d5cb97daa572287345ab6eb"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-response.md",
+      "bytes": 16834,
+      "sha256": "7e23df8c1aadba00bceab3498ba49c560e58dec149e54218607338db62340d88"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-result.json",
+      "bytes": 16834,
+      "sha256": "7e23df8c1aadba00bceab3498ba49c560e58dec149e54218607338db62340d88"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-status.json",
+      "bytes": 1117,
+      "sha256": "7db071656a9a25f0fcaf8f97e705455f8dedff0199d002074de47932281b0483"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-stderr.log",
+      "bytes": 1605,
+      "sha256": "9850ccd41520d8702e541058f2a3a1c53aa75786207039e7830a10bc5b8ac233"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-grade-stdout.jsonl",
+      "bytes": 17877,
+      "sha256": "00ee7ef088b13e4f7c8be22afac75ccf18fabd65225738b32a49c5d2784ddbb7"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-input-publication.md",
+      "bytes": 26344,
+      "sha256": "a05604f9d081563703235f0079fd8597ccbafd396d0c3aa76ee17a8b1de54e82"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-input.md",
+      "bytes": 26344,
+      "sha256": "a05604f9d081563703235f0079fd8597ccbafd396d0c3aa76ee17a8b1de54e82"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-response.md",
+      "bytes": 14723,
+      "sha256": "598c8c7aae05845e0f1be4228b096cb6a06d8351b1a7e2cd221828924e85d1e4"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-result.json",
+      "bytes": 14723,
+      "sha256": "598c8c7aae05845e0f1be4228b096cb6a06d8351b1a7e2cd221828924e85d1e4"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-status.json",
+      "bytes": 1118,
+      "sha256": "eea1d5b0d1db8b2dd6dca329a577232f99583e04ff186e56c280a5217710c437"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-stderr.log",
+      "bytes": 1605,
+      "sha256": "d64f67674947d710f66fb34f659c04ff70deee5a1d44265a9fc32342e27ca26f"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-oracle-stdout.jsonl",
+      "bytes": 16046,
+      "sha256": "9bd4ea5b6774decc30b62951343dd2a792ef886a5262a2c1ef3f3d8d35eae312"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-input-publication.md",
+      "bytes": 92730,
+      "sha256": "87ae23fd30cc80743e8f1f278693dd64d1e0d104c2e04992cda16bc21f4e56a5"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-input.md",
+      "bytes": 92730,
+      "sha256": "87ae23fd30cc80743e8f1f278693dd64d1e0d104c2e04992cda16bc21f4e56a5"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-response.md",
+      "bytes": 15709,
+      "sha256": "6a87823e4ac8536df531f1355b12769ebfe24dff51250b108a379743868140db"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-result.json",
+      "bytes": 15709,
+      "sha256": "6a87823e4ac8536df531f1355b12769ebfe24dff51250b108a379743868140db"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-status.json",
+      "bytes": 1119,
+      "sha256": "e0b88fc3eb61c934b7bf96b66899497da3576333d610602ef02151227db84f8a"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-stderr.log",
+      "bytes": 1605,
+      "sha256": "e6b0b77cbfe89c8a4f99fe055df452462fd3d9ae6869c00714e505cea2d1c6c8"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/qc-recheck-stdout.jsonl",
+      "bytes": 16721,
+      "sha256": "6fff48a9865dc0dfe401423024acbded57b1e2a2187f10e13a40f53755cff69b"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/run-native.cjs",
+      "bytes": 5392,
+      "sha256": "a332dbba12a3903c5cf63051f9002f5503a7c97b774149cd75898106130f7783"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/run-series.cjs",
+      "bytes": 404,
+      "sha256": "92a9471dc0e50cd50f9d5764e07bb2a4aeb58c1505cfd6f525715767f9bf8657"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/source-end.json",
+      "bytes": 416,
+      "sha256": "29e1e04fb46a1a137f24703534c53eb736f0756d5d641513df5270714d2233b0"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/source-start.json",
+      "bytes": 372,
+      "sha256": "e01c4074fa64d3e6c52cf551acd0fd10c77f74d666356670dc59aa5e9f30af31"
+    },
+    {
+      "path": "reports/2026-12-04-ba-agy-xhigh/task-contract.md",
+      "bytes": 1517,
+      "sha256": "f110286d68874003ee465fc7d0e45e3ba53ac034bdfbb7b4717ffdd57e4121f6"
+    }
+  ],
+  "limits": "Published views use repo labels. Native stdout digest in each status identifies bytes before root redaction; runtime diagnostics omitted with digest. Inventory does not prove semantics or human acceptance."
+}

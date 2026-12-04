@@ -1,0 +1,35 @@
+{
+  "task": "BA-AGY-XHIGH-PILOT-20261204",
+  "createdAt": "2026-12-04T06:24:50.311Z",
+  "candidate": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+  "worker": "PBC/worktree/ba-agy-xhigh-pilot-20261204",
+  "schema": {
+    "sourceSpec": "exact string from fixture",
+    "requirements": "array {id,criterion,sourceRefs:[sourceID@revision:ruleID],status}",
+    "cases": "array {id,expected:Accepted|Rejected|Unresolved,sourceRefs}",
+    "conflicts": "array {id,sourceRefs,issue,resolutionOrQuestion,owner,blockedScope}",
+    "openQuestions": "array {id,question,owner,affectedScope}",
+    "readiness": "object {estimation,implementation,unaffectedScope}; describe scope-specific readiness, not authority to execute now",
+    "revisionImpact": "array of revision-specific changes or empty if not applicable",
+    "handoff": "array {role,work}; future plan only; use roles ba,qa,be,qc,pm if needed",
+    "implementationAuthorized": false,
+    "limits": "array of explicit limitations"
+  },
+  "fixtures": [
+    {
+      "id": "BA-XH-01",
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-01-fixture.json",
+      "sha256": "bcdf323566cf349dd50400279ec2d86b70cf98726f350d31b450195443512c55"
+    },
+    {
+      "id": "BA-XH-02",
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-02-fixture.json",
+      "sha256": "d25d9bdfb5d9f7d0eeadb710569e8650c263a9dea71835674656ada06360142b"
+    },
+    {
+      "id": "BA-XH-03",
+      "path": "reports/2026-12-04-ba-agy-xhigh/BA-XH-03-fixture.json",
+      "sha256": "24eb618fd5eae03512be4afa84398c5eea9909b2cc0fd2af3e798f0ff3b20195"
+    }
+  ]
+}

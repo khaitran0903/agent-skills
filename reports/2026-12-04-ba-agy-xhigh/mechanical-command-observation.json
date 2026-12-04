@@ -1,0 +1,21 @@
+{
+  "recordType": "host-transcription-of-observed-command-results",
+  "commands": [
+    {
+      "command": "node reports/2026-12-04-ba-agy-xhigh/check-results.cjs",
+      "observedExit": 0,
+      "actual": "34 checks Passed"
+    },
+    {
+      "command": "node reports/2026-12-04-ba-agy-xhigh/check-results.cjs --negative-control",
+      "observedExit": 1,
+      "actual": "Only BA-XH-01:A-Q2 Failed after changing expected in memory"
+    },
+    {
+      "command": "node reports/2026-12-04-ba-agy-xhigh/check-results.cjs",
+      "observedExit": 0,
+      "actual": "34 checks Passed after removing injection"
+    }
+  ],
+  "limits": "Original BA artifacts and locked oracle unchanged; semantic QC separate. This file transcribes results observed by Host; it is not a new test execution."
+}

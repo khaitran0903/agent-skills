@@ -1,0 +1,6 @@
+@echo off
+setlocal
+chcp 65001 >nul
+"[user-root]\AppData\Local\agy\bin\agy.exe" --dangerously-skip-permissions --model gemini-4-hydrogen-xhigh --effort xhigh --mode plan --output-format json --print-timeout 300s -p "Read AGENTS.md and the assigned worker task at .local\agent-runs\BA-AGY-ADOPTION-SMOKE-001\task.md. Execute only that task; do not delegate or switch role." > "PBC/worktree/ba-agy-adoption-20261204\.local\agent-runs\BA-AGY-ADOPTION-SMOKE-001\report.json" 2> "PBC/worktree/ba-agy-adoption-20261204\.local\agent-runs\BA-AGY-ADOPTION-SMOKE-001\stderr.log"
+set "PBC_AGENT_EXIT=%ERRORLEVEL%"
+endlocal & exit /b %PBC_AGENT_EXIT%

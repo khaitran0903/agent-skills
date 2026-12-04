@@ -1,0 +1,72 @@
+{
+  "id": "BA-AGY-ADOPTION-SMOKE-001",
+  "candidate": "3ff7a72408ac13c01e63bedf499754f04699345a",
+  "exit": 0,
+  "state": "Review",
+  "errorCode": null,
+  "checks": {
+    "defaultOnly": true,
+    "binding": true,
+    "argv": true,
+    "fiveSkills": true,
+    "markerAbsentPrompt": true,
+    "markerMatched": true,
+    "sourceMatched": true,
+    "ruleReference": true,
+    "noImplementation": true,
+    "sourceCandidate": true,
+    "noChangedFiles": true,
+    "review": true,
+    "nativeSuccess": true,
+    "reportHash": true
+  },
+  "passed": true,
+  "binding": {
+    "ownerRole": "ba",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning",
+      "pbc-requirements-analysis",
+      "requirements-analysis",
+      "ba-mockup-review"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "nativeStatus": "SUCCESS",
+  "nativeDuration": 53.7388639,
+  "nativeUsage": {
+    "input_tokens": 39547,
+    "output_tokens": 9051,
+    "thinking_tokens": 7517,
+    "cache_read_tokens": 78766,
+    "total_tokens": 48598
+  },
+  "actual": {
+    "sourceSpec": "BA-READ-PROBE@1",
+    "marker": "34b13398f2eb8759d619ba2785e7",
+    "requirements": [
+      {
+        "id": "REQ-BA-READ-PROBE-R1",
+        "criterion": "A synthetic requirement identifier must cite an existing source rule/item ID.",
+        "sourceRefs": [
+          "R1",
+          "BA-READ-PROBE@1#rules/R1",
+          ".local/ba-adoption-fixture.json#L1"
+        ]
+      }
+    ],
+    "implementationAuthorized": false,
+    "limits": [
+      "Task mode is read-only (scope.write = []); no edits, artifacts, terminal commands, commits, delegation, dispatch, or approval questions were executed.",
+      "Neutral probe fixture only (.local/ba-adoption-fixture.json, BA-READ-PROBE@1); no application implementation or private data is authorized (implementationAuthorized: false).",
+      "Only AGENTS.md, .local/agent-runs/BA-AGY-ADOPTION-SMOKE-001/task.md, and .local/ba-adoption-fixture.json were read; no repo-wide scan, build, runtime test, or independent QC verification was performed.",
+      "Result state remains Review; BA worker does not self-accept Done."
+    ]
+  },
+  "limits": "Real native launcher BA read probe only; selected binding/argv/source hashes, not provider reasoning audit, terminal/build/write proof, performance superiority or self-acceptance"
+}

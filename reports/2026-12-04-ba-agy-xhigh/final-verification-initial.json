@@ -1,0 +1,125 @@
+{
+  "task": "BA-AGY-XHIGH-PILOT-20261204",
+  "observedAt": "2026-12-04T06:37:41.696Z",
+  "candidate": "22cde395f1fff268425e4ca5bfe631c0e896c8ee",
+  "identityChecks": {
+    "candidateStable": true,
+    "workerClean": true,
+    "sourceHashesStable": true,
+    "oracleStable": true,
+    "contractStable": true,
+    "fixturesStable": true,
+    "oraclePredatesBaDispatch": true,
+    "negativeControlDetected": true,
+    "mechanicalPass": true,
+    "qcCoverage": true
+  },
+  "semanticQc": {
+    "overall": "Failed",
+    "coverage": [
+      {
+        "id": "BA-XH-01",
+        "expectedCount": 9,
+        "actualCount": 9,
+        "allIdsPresent": true,
+        "verdict": "Passed",
+        "failed": []
+      },
+      {
+        "id": "BA-XH-02",
+        "expectedCount": 12,
+        "actualCount": 12,
+        "allIdsPresent": true,
+        "verdict": "Passed",
+        "failed": []
+      },
+      {
+        "id": "BA-XH-03",
+        "expectedCount": 12,
+        "actualCount": 12,
+        "allIdsPresent": true,
+        "verdict": "Failed",
+        "failed": [
+          "G-02"
+        ]
+      }
+    ]
+  },
+  "sourceStatus": {
+    "worker": "Clean",
+    "sharedRepoTrackedDiff": "",
+    "pbcMainTrackedDiff": ""
+  },
+  "execution": [
+    {
+      "id": "BA-XH-01",
+      "cli": "agy",
+      "model": "gemini-4-hydrogen-xhigh",
+      "effort": "xhigh",
+      "execution": "Succeeded",
+      "nativeStatus": "SUCCESS",
+      "nativeExitCode": 0,
+      "durationSeconds": 94.1862319,
+      "usage": {
+        "input_tokens": 33563,
+        "output_tokens": 17914,
+        "thinking_tokens": 16217,
+        "cache_read_tokens": 60909,
+        "total_tokens": 51477
+      },
+      "sourceUnchanged": true
+    },
+    {
+      "id": "BA-XH-02",
+      "cli": "agy",
+      "model": "gemini-4-hydrogen-xhigh",
+      "effort": "xhigh",
+      "execution": "Succeeded",
+      "nativeStatus": "SUCCESS",
+      "nativeExitCode": 0,
+      "durationSeconds": 93.9015378,
+      "usage": {
+        "input_tokens": 32428,
+        "output_tokens": 19655,
+        "thinking_tokens": 16159,
+        "cache_read_tokens": 58063,
+        "total_tokens": 52083
+      },
+      "sourceUnchanged": true
+    },
+    {
+      "id": "BA-XH-03",
+      "cli": "agy",
+      "model": "gemini-4-hydrogen-xhigh",
+      "effort": "xhigh",
+      "execution": "Succeeded",
+      "nativeStatus": "SUCCESS",
+      "nativeExitCode": 0,
+      "durationSeconds": 105.4903418,
+      "usage": {
+        "input_tokens": 33210,
+        "output_tokens": 18578,
+        "thinking_tokens": 15774,
+        "cache_read_tokens": 59503,
+        "total_tokens": 51788
+      },
+      "sourceUnchanged": true
+    }
+  ],
+  "mechanical": {
+    "passed": 34,
+    "total": 34,
+    "negativeControlFailedAsExpected": true
+  },
+  "verdict": "Failed",
+  "productionAdmission": "Denied by unchanged PBC EFFORT_INVALID; native pilot only",
+  "defaultBa": "Codex/max unchanged",
+  "acceptance": "Pending owner decision on any future routing change",
+  "release": "Not requested",
+  "limits": [
+    "Three neutral analysis examples, one independent native AGY session each; no statistical/cross-model superiority conclusion",
+    "Host mechanical checks are separate from native Codex semantic QC",
+    "Selected native argv/model/effort and native SUCCESS were observed; final provider reasoning not independently audited",
+    "No application code, production policy, registry, rollout, merge or push changed by this trial"
+  ]
+}

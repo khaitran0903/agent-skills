@@ -1,0 +1,64 @@
+{
+  "intentId": "BA-AGY-ADOPTION-SMOKE-001",
+  "attemptId": "BA-AGY-ADOPTION-SMOKE-001",
+  "runToken": "3c8d6901-dd59-4abe-b641-54d1950bb9e5",
+  "controllerRoot": "PBC/worktree/ba-agy-adoption-20261204\\",
+  "fix": false,
+  "branch": "codex/worktree/ba-agy-adoption-20261204",
+  "rootIssueId": "BA-AGY-ADOPTION-SMOKE-001",
+  "parentAttemptId": null,
+  "scope": {
+    "read": [
+      ".local/ba-adoption-fixture.json"
+    ],
+    "write": []
+  },
+  "lifecycle": {
+    "execution": "Succeeded",
+    "verification": "Not Run",
+    "acceptance": "Pending",
+    "release": "Not requested"
+  },
+  "id": "BA-AGY-ADOPTION-SMOKE-001",
+  "runtime": "native-cli",
+  "binding": {
+    "ownerRole": "ba",
+    "cli": "agy",
+    "model": "gemini-4-hydrogen-xhigh",
+    "effort": "xhigh",
+    "executable": "agy.exe",
+    "readOnly": false,
+    "skills": [
+      "pbc-delivery-planning",
+      "delivery-planning",
+      "pbc-requirements-analysis",
+      "requirements-analysis",
+      "ba-mockup-review"
+    ],
+    "path": "[user-root]\\AppData\\Local\\agy\\bin\\agy.exe"
+  },
+  "inputCommit": "3ff7a72408ac13c01e63bedf499754f04699345a",
+  "workdir": "PBC/worktree/ba-agy-adoption-20261204",
+  "artifactDirectory": "PBC/worktree/ba-agy-adoption-20261204\\.local\\agent-runs\\BA-AGY-ADOPTION-SMOKE-001",
+  "promptFile": "PBC/worktree/ba-agy-adoption-20261204\\.local\\agent-runs\\BA-AGY-ADOPTION-SMOKE-001\\task.md",
+  "mode": "read-only",
+  "timeoutMs": 300000,
+  "state": "Review",
+  "startedAt": "2026-12-04T06:58:41.254Z",
+  "promptHash": "e25fde44aaf6fcacda118c750322aa38fcf36eb9b0ac19878d56b971b5ebbc17",
+  "policyHash": "87bc5f335084c96c48b622fd4a59ff6fb9634fb4871624e6cf59fb9f2122537e",
+  "pid": 14360,
+  "exitCode": 0,
+  "timedOut": false,
+  "outputCommit": "3ff7a72408ac13c01e63bedf499754f04699345a",
+  "changedFiles": [],
+  "reportFile": "PBC/worktree/ba-agy-adoption-20261204\\.local\\agent-runs\\BA-AGY-ADOPTION-SMOKE-001\\report.json",
+  "reportHash": "4ac630d5b8475e2aa73fdf1f58ec27a637c4eb710e1c6025f6975b3b70b14f2e",
+  "errorCode": null,
+  "finishedAt": "2026-12-04T06:59:43.595Z",
+  "counters": {
+    "failedFixCount": 0,
+    "blockedCount": 0,
+    "escalationPolicyRef": "docs/development/policies/escalation-policy-v1.json"
+  }
+}

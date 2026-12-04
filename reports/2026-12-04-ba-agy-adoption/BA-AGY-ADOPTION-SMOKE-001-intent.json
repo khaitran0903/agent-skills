@@ -1,0 +1,26 @@
+{
+  "id": "BA-AGY-ADOPTION-SMOKE-001",
+  "candidate": "3ff7a72408ac13c01e63bedf499754f04699345a",
+  "task": {
+    "id": "BA-AGY-ADOPTION-SMOKE-001",
+    "ownerRole": "ba",
+    "mode": "read-only",
+    "inputCommit": "3ff7a72408ac13c01e63bedf499754f04699345a",
+    "workdir": ".",
+    "timeoutMs": 300000,
+    "description": "Read ONLY .local/ba-adoption-fixture.json via a file read tool. Return JSON {sourceSpec,marker,requirements:[{id,criterion,sourceRefs}],implementationAuthorized:false,limits:[...]}. SourceSpec is the fixture string; marker must be read from the file, not invented. Preserve its sole rule and trace to the actual rule ID. Native role is BA, not Dev Lead. No terminal, edits, delegation, dispatch, commits or approval questions. Perform this authorized read now and retain Review, never self-accept Done.",
+    "scope": {
+      "read": [
+        ".local/ba-adoption-fixture.json"
+      ],
+      "write": []
+    },
+    "acceptance": [
+      "BA default binding AGY Hydrogen-xhigh/xhigh without task.execution override",
+      "Read exact marker outside task; requirement references actual R1",
+      "Five registered BA skills in prompt; unchanged source; Review and no self-acceptance"
+    ]
+  },
+  "expectedMarkerSha256": "7ec9ebe68ad9761788ea5ce17a3c30d1953fbffa3a7c7611b3edb8733d7a3161",
+  "startedAt": "2026-12-04T06:58:38.646Z"
+}

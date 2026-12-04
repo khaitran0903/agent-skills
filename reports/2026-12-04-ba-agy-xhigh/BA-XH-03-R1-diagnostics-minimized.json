@@ -1,0 +1,6 @@
+{
+  "path": "BA-XH-03-R1-runtime.log",
+  "sha256": "bd26965a3cde1a5915442f922f05f9534d6095227873ef28c595f3b129a3a0b2",
+  "bytes": 20956,
+  "reason": "Omit verbose runtime diagnostics; response/status/stderr retained"
+}

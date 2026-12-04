@@ -1,0 +1,17 @@
+Bạn là PM reviewer độc lập, binding registry Codex/gpt-6.1-sol/max. Chỉ đọc stdin này, không tools/writes/delegate. Trả JSON role, decision Approved hoặc Changes requested, targetRevision BA-AGY-ADOPTION-20261204-v1, scope, requiredChecks, limits. Review trước sửa source, không phải human acceptance hoặc signature.
+
+Owner yêu cầu thử BA AGY/Hydrogen-xhigh/xhigh. Ba bài synthetic: 16/16 expected đúng; lần đầu QC 32/33 checks, lỗi Low sourceRefs C3@1:text không phải rule ID theo contract. Chính BA sửa, QC phiên mới chấm lại 33/33 Passed; original Failed giữ nguyên. Đây là nội dung phân tích neutral, không chứng minh cost/superiority/build/terminal.
+
+Coordinator đề xuất chuyển BA sang AGY/Hydrogen-xhigh/xhigh trong giai đoạn vận hành thử các task phân tích yêu cầu/spec/acceptance; QC giữ Codex độc lập; Codex/max là phương án quay lại tường minh. User đã trả lời trực tiếp: “Anh đồng ý! Em cập nhật và merge lên git luôn nha”. Đây là quyền triển khai routing và commit/merge/push main, không cần hỏi lặp lại hoặc mượn approval app khác.
+
+Baseline PBC22cde395f1fff268425e4ca5bfe631c0e896c8ee; registry BA hiện Codex/max; policy chỉ role dev_lead cho AGY xhigh. Delta dự kiến:
+- config/agent-registry.json: BA đổi cli agy, model gemini-4-hydrogen-xhigh, effort xhigh; skills giữ đúng5; các role khác/default AGY không đổi.
+- tools/agents/policy.mjs: nới allow-list cặp Hydrogen-xhigh/xhigh chính xác từ dev_lead sang dev_lead hoặc ba; không nới mọi role/model/effort. Renderer vẫn validate pinned binding và không re-resolve defaults; precedence hiện có không đổi.
+- routing.test.mjs + đúng expected governance: BA mới đúng default/argv, mismatch fail trước spawn, Codex fallback explicit {cli:codex, model:gpt-6.1-sol, effort:max}; CLI-only Codex nhận defaultxhigh; old BA Codex/max binding/high AGY vẫn pin và render theo record. QA/QC Codex, QCread-only, các role khác AGYhigh, human-only, disabledOpenCode đều giữ.
+- docs hiện hành quickstart/orchestration/role-profiles/RBAC-plan: cập nhật BA vận hành thử, scope design, kỹ năng source-refs và kiểm độc lập, fallback/candidate cũ; không sửa hồ sơ lịch sử hay thêm gate mới.
+- approval transcription mới ghi đúng câu human ở trên và scope/revision, không tự tạo decidedAt hoặc chữ ký. Evidence report source/smoke/tests riêng.
+- Launcher BA smoke read-only thật ở candidate đã commit, task không execution override, đọc fixture neutral nonce không nằm trong prompt; result ở Review, model/effort/argv/role/skills/hash và thay đổi file đối soát ngoài CLI. Không sửa source/report tracked trong worker đang chạy.
+- Full PBC agents suite và independent QC source review trên exactcandidate. Không runtime app/build/DB hoặc rollout shared package.
+- Commit/push evidence BA trial trong agent-skills (không đổi portable skills); merge nhánh task PBC vào canonicalmain, fetch trước push, push originmain bình thường, hậu kiểm local/tracking/remoteSHA bằng nhau. Không stash/reset/stage các file untracked PBC/task khác.
+
+Đích report agent-skills/reports và PBC/docs/development/evidence trong checkout ngoài .codex. Không đổi argv permissions hiện có, không bật OpenCode, không auto-fallback khi deny/timeout. Timeout Unknown cần reconcile trước retry. Real task follow-up về tài liệu/mockup để theo dõi hiệu quả chưa được ghi Passed từ fixture. Human authorization trực tiếp đủ cho scope này; giữ những policy app/cấp duyệt khác tách biệt, không giả nhật ký lifecycle worker thành Done.
